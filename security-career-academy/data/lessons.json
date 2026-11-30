@@ -305,46 +305,74 @@
     {
       "id": "gb-l2",
       "courseId": "guard-basics-001",
-      "durationMinutes": 12,
+      "durationMinutes": 22,
       "title": {
-        "en": "Gate Duty: Visitor Checking and Register",
-        "hi": "गेट ड्यूटी: आगंतुक जाँच और रजिस्टर"
+        "en": "Gate Duty: Visitor Verification, Access Control and Entry Register",
+        "hi": "गेट ड्यूटी: आगंतुक सत्यापन, प्रवेश नियंत्रण और रजिस्टर प्रबंधन"
       },
       "body": {
         "en": [
-          "Every visitor must be asked for the purpose of the visit, the person to be met and a valid photo identity. Confirm with the host before allowing entry and issue a visitor pass.",
-          "Record the name, time in, time out, vehicle number and the person visited in the register. Neat and truthful entries are legal records and may be needed later."
+          "The gate is a controlled access point, not simply a place where people sign a book. Your job is to help ensure that only people with a valid reason and the required authorisation enter. Follow the site's current post orders and SOP. A hospital, residential society, office, factory and school may have different visitor rules. Never create your own rule or make an exception because someone appears important.",
+          "Before starting duty, check which entrances are open, which areas are restricted, who can approve a visitor, how approval must be confirmed, which identity documents are accepted, how badges are issued and whom to call if the phone or access system fails. Understand the separate arrangements for emergency services, deliveries, contractors, staff and visitors who need assistance. Ask the supervisor if an instruction is unclear.",
+          "Use a consistent sequence. Greet the visitor, ask whom they have come to meet and the purpose of the visit, then request the identity verification required by site policy. Check that the details reasonably match the person presenting the document. Do not judge by appearance, language, clothing or status. Do not retain an original identity document unless a lawful, approved procedure specifically requires it. Collect only information the approved register or system needs.",
+          "Confirm the visit with the host, department or authorised contact through the official channel. A visitor's claim that a senior person knows them is not approval. Use the site's contact directory or access-control system; do not rely on an unknown number supplied by the visitor when policy requires an official number. If the host cannot be reached, keep the visitor in the designated waiting area and follow escalation instructions. Do not allow entry merely to avoid an argument or queue.",
+          "After approval, complete the visitor record and issue the correct pass. Depending on policy, record the visitor's name, organisation, purpose, host or department, limited identity-verification reference, entry time, pass number and relevant vehicle details. Do not write unnecessary sensitive identity numbers in an open register. Make the entry at arrival in clear writing or the approved digital system. Never pre-sign a blank entry, guess a time, backdate a record or let someone enter another person's details.",
+          "Explain the site rules before entry: destination, escort requirement, restricted areas, photography or phone restrictions, and how to display and return the pass. Do not promise access that the host has not authorised. Arrange reasonable assistance through the approved contact when needed, while keeping the access point, vehicle lane and emergency route clear.",
+          "Apply the correct process to different categories. For deliveries, confirm the receiving person or department and follow parcel handover rules; do not assume every delivery worker may enter. For contractors, check work authorisation, work location, validity period and any escort or safety clearance. Staff should use the staff-access process. Do not delay urgent ambulance, fire-service or police assistance for routine visitor formalities; alert the control room and follow the emergency-entry protocol, recording details when immediate safety needs are addressed.",
+          "If a visitor has no accepted identity document, refuses a required check, has no confirmed host, presents an invalid pass or tries to follow another person through the gate, remain calm and explain the procedure. Keep the access point controlled, notify the supervisor or authorised control room and follow the refusal or escalation process. Do not threaten, touch, search or detain anyone beyond your legal authority and training. If the person becomes aggressive, keep a safe distance, protect others and call authorised assistance.",
+          "Vehicle entry must follow the site's vehicle policy. Confirm the purpose, driver or occupant authorisation, registration number and destination where required. Use the designated lane and approved checking method. Do not stand in a vehicle's path, reach inside it or conduct a search outside your authority and training. Keep pedestrian movement separate where possible and never block ambulance access or a fire-tender route.",
+          "When a visitor leaves, record the actual exit time, recover the visitor pass or badge, check the return of temporary access cards or keys and update the register or system. If a pass is missing, a visitor has not returned as expected or an entry has no matching exit, inform the supervisor and follow the reconciliation process. Never alter an earlier entry to make the record appear complete.",
+          "The visitor register is a controlled record. Keep it at the designated desk or in the approved system, prevent unauthorised viewing or photography, and never share visitor details in personal messaging groups. Correct entries only through the approved method so the change remains traceable. At shift change, hand over pending visitors, unreturned badges, expected deliveries, denied-entry cases, system faults and unusual incidents. A reliable routine is: greet, establish purpose, verify, obtain approval, record, issue pass, explain rules, monitor and complete the exit record."
         ],
         "hi": [
-          "हर आगंतुक से मिलने का उद्देश्य, जिससे मिलना है उसका नाम और वैध फ़ोटो पहचान पत्र माँगें। प्रवेश देने से पहले संबंधित व्यक्ति से पुष्टि करें और विज़िटर पास जारी करें।",
-          "रजिस्टर में नाम, प्रवेश का समय, निकलने का समय, वाहन नंबर और जिससे मिलने आए हैं उसका नाम दर्ज करें। साफ़ और सच्ची प्रविष्टियाँ कानूनी रिकॉर्ड होती हैं और बाद में काम आ सकती हैं।"
+          "गेट केवल वह जगह नहीं है जहाँ लोग रजिस्टर में हस्ताक्षर करते हैं। यह परिसर का नियंत्रित प्रवेश-बिंदु है। आपकी जिम्मेदारी यह सुनिश्चित करने में मदद करना है कि उचित कारण और आवश्यक अनुमति वाले व्यक्ति ही अंदर जाएँ। साइट के वर्तमान पोस्ट ऑर्डर और मानक संचालन प्रक्रिया (SOP) का पालन करें। अस्पताल, आवासीय सोसायटी, कार्यालय, फैक्टरी और स्कूल के नियम अलग हो सकते हैं। अपनी ओर से नया नियम न बनाएँ और किसी व्यक्ति को प्रभावशाली देखकर छूट न दें।",
+          "ड्यूटी शुरू करने से पहले जानें कि कौन-से प्रवेश द्वार खुले हैं, कौन-से क्षेत्र प्रतिबंधित हैं, आगंतुक को कौन अनुमति दे सकता है, पुष्टि किस माध्यम से करनी है, कौन-से पहचान दस्तावेज स्वीकार हैं, बैज कैसे जारी होगा और फोन या सिस्टम बंद होने पर किससे संपर्क करना है। आपातकालीन सेवाओं, डिलीवरी, ठेकेदारों, कर्मचारियों और सहायता चाहने वाले आगंतुकों की अलग प्रक्रिया भी समझें। निर्देश स्पष्ट न हो तो सुपरवाइज़र से पूछें।",
+          "हर आगंतुक के लिए एक समान क्रम अपनाएँ। अभिवादन करें, पूछें कि वे किससे और किस उद्देश्य से मिलने आए हैं, फिर साइट नीति के अनुसार पहचान सत्यापन माँगें। दस्तावेज़ की जानकारी और उसे प्रस्तुत करने वाले व्यक्ति का उचित मिलान करें। रूप, भाषा, पहनावे या पद के आधार पर अनुमान न लगाएँ। मूल पहचान-पत्र अपने पास न रखें, जब तक कोई वैध और स्वीकृत प्रक्रिया ऐसा स्पष्ट रूप से न कहती हो। केवल वही जानकारी लें जिसकी स्वीकृत रजिस्टर या सिस्टम में जरूरत है।",
+          "आधिकारिक माध्यम से निवासी, कर्मचारी, विभाग या अधिकृत संपर्क से पुष्टि करें। आगंतुक का यह कहना कि कोई वरिष्ठ अधिकारी उन्हें जानता है, अनुमति नहीं है। साइट की संपर्क सूची या एक्सेस-कंट्रोल सिस्टम का उपयोग करें। जहाँ नीति आधिकारिक नंबर अनिवार्य करती है, वहाँ आगंतुक के बताए अनजान नंबर पर भरोसा न करें। संपर्क न हो पाए तो आगंतुक को निर्धारित प्रतीक्षा क्षेत्र में रखें और एस्केलेशन निर्देश अपनाएँ। बहस या कतार से बचने के लिए बिना अनुमति प्रवेश न दें।",
+          "अनुमति मिलने के बाद आगंतुक की प्रविष्टि पूरी करें और सही पास जारी करें। नीति के अनुसार नाम, संस्था, उद्देश्य, मेज़बान या विभाग, सीमित पहचान-सत्यापन संदर्भ, प्रवेश समय, पास नंबर और जरूरत होने पर वाहन विवरण दर्ज करें। खुले रजिस्टर में अनावश्यक संवेदनशील पहचान संख्या न लिखें। आगमन के समय ही साफ लिखावट या स्वीकृत डिजिटल सिस्टम में प्रविष्टि करें। खाली रजिस्टर पर पहले से हस्ताक्षर न करें, समय का अनुमान न लगाएँ, पिछली तारीख न डालें और किसी को दूसरे व्यक्ति का विवरण भरने न दें।",
+          "प्रवेश से पहले परिसर के नियम समझाएँ: कहाँ जाना है, एस्कॉर्ट जरूरी है या नहीं, कौन-से क्षेत्र प्रतिबंधित हैं, फोटो या मोबाइल उपयोग कहाँ मना है और पास कैसे दिखाना या लौटाना है। मेज़बान की अनुमति के बिना किसी क्षेत्र में जाने का आश्वासन न दें। किसी आगंतुक को उचित सहायता चाहिए तो स्वीकृत संपर्क से व्यवस्था करें, लेकिन प्रवेश-बिंदु, वाहन लेन और आपातकालीन रास्ता खुला रखें।",
+          "अलग श्रेणियों के लिए सही प्रक्रिया अपनाएँ। डिलीवरी के लिए सामान प्राप्त करने वाले व्यक्ति या विभाग की पुष्टि करें और पार्सल सौंपने का नियम अपनाएँ; हर डिलीवरी कर्मचारी को अंदर जाने की अनुमति न मानें। ठेकेदार के लिए कार्य अनुमति, काम की जगह, वैध अवधि और जरूरी एस्कॉर्ट या सुरक्षा मंजूरी जाँचें। कर्मचारी कर्मचारी-प्रवेश प्रक्रिया अपनाएँ। एम्बुलेंस, दमकल या पुलिस की जरूरी आपातकालीन सहायता को सामान्य आगंतुक औपचारिकताओं के कारण न रोकें; कंट्रोल रूम को सूचित करें और आपातकालीन प्रवेश प्रक्रिया अपनाएँ। तत्काल सुरक्षा जरूरत पूरी होने के बाद विवरण दर्ज करें।",
+          "यदि आगंतुक के पास स्वीकार्य पहचान-पत्र न हो, वह जरूरी जाँच से मना करे, मेज़बान की पुष्टि न हो, पास अमान्य हो या वह किसी दूसरे व्यक्ति के पीछे से अंदर जाने की कोशिश करे, तो शांत रहकर प्रक्रिया समझाएँ। प्रवेश-बिंदु नियंत्रित रखें, सुपरवाइज़र या अधिकृत कंट्रोल रूम को सूचित करें और प्रवेश अस्वीकार करने या मामला आगे भेजने की प्रक्रिया अपनाएँ। अपने अधिकार से बाहर धमकी, छूना, तलाशी या हिरासत में लेना न करें। व्यक्ति आक्रामक हो तो सुरक्षित दूरी रखें, दूसरों की सुरक्षा करें और अधिकृत सहायता बुलाएँ।",
+          "वाहन प्रवेश साइट की वाहन नीति के अनुसार करें। जहाँ जरूरी हो, प्रवेश का उद्देश्य, चालक या सवारों की अनुमति, वाहन पंजीकरण नंबर और गंतव्य की पुष्टि करें। निर्धारित लेन और स्वीकृत जाँच-पद्धति अपनाएँ। वाहन के रास्ते में खड़े न हों, अंदर हाथ न डालें और अपने अधिकार या प्रशिक्षण से बाहर तलाशी न करें। जहाँ संभव हो पैदल और वाहन की आवाजाही अलग रखें। एम्बुलेंस या दमकल वाहन का रास्ता कभी बंद न करें।",
+          "आगंतुक के बाहर जाते समय वास्तविक निकास समय दर्ज करें, पास या बैज वापस लें, अस्थायी एक्सेस कार्ड या चाबी लौटाई गई है या नहीं जाँचें और रजिस्टर या सिस्टम अपडेट करें। पास वापस न मिले, आगंतुक अपेक्षित समय तक न लौटे या प्रवेश का निकास दर्ज न हो, तो सुपरवाइज़र को बताएँ और रिकॉर्ड मिलान प्रक्रिया अपनाएँ। रिकॉर्ड पूरा दिखाने के लिए पुरानी प्रविष्टि न बदलें।",
+          "आगंतुक रजिस्टर नियंत्रित रिकॉर्ड है। उसे निर्धारित डेस्क या स्वीकृत सिस्टम में सुरक्षित रखें, अनधिकृत व्यक्ति को देखने या फोटो लेने न दें और विवरण निजी मैसेजिंग ग्रुप में साझा न करें। प्रविष्टि में सुधार केवल स्वीकृत तरीके से करें ताकि बदलाव का पता रहे। शिफ्ट बदलते समय लंबित आगंतुक, वापस न आए बैज, अपेक्षित डिलीवरी, प्रवेश से मना किए गए मामले, सिस्टम खराबी और असामान्य घटनाएँ अगली शिफ्ट को बताएँ। भरोसेमंद क्रम है: अभिवादन, उद्देश्य, पहचान सत्यापन, अनुमति, प्रविष्टि, पास, नियम, निगरानी और निकास रिकॉर्ड।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Ask purpose, host and ID for every visitor.",
-          "Confirm with the host before entry.",
-          "Fill the register at the time, not later."
+          "Know the site's visitor, contractor, delivery, staff, vehicle and emergency-entry procedures.",
+          "Ask the purpose and host; verify identity only as required by approved policy.",
+          "Confirm approval through the official channel. A visitor's claim of knowing a senior person is not authorisation.",
+          "Record accurate arrival details at the time, issue the correct pass and explain site restrictions.",
+          "Collect only necessary personal data; protect the register and never share visitor details through unauthorised channels.",
+          "Use the correct process for deliveries, contractors, staff and emergency responders; do not delay urgent emergency access for routine formalities.",
+          "If entry requirements are not met, remain calm, keep the access point controlled and escalate. Do not act beyond your authority.",
+          "Record the actual exit time, recover passes and cards, reconcile missing items and complete a clear shift handover."
         ],
         "hi": [
-          "हर आगंतुक से उद्देश्य, मेज़बान और पहचान पत्र पूछें।",
-          "प्रवेश से पहले मेज़बान से पुष्टि करें।",
-          "रजिस्टर उसी समय भरें, बाद में नहीं।"
+          "ड्यूटी से पहले आगंतुक, ठेकेदार, डिलीवरी, कर्मचारी, वाहन और आपातकालीन प्रवेश की प्रक्रिया समझें।",
+          "आने का उद्देश्य और मेज़बान पूछें; पहचान केवल स्वीकृत नीति के अनुसार सत्यापित करें।",
+          "आधिकारिक माध्यम से अनुमति की पुष्टि करें। किसी वरिष्ठ को जानने का दावा अनुमति नहीं है।",
+          "आगमन के समय सही विवरण दर्ज करें, पास दें और परिसर के प्रतिबंध समझाएँ।",
+          "केवल आवश्यक व्यक्तिगत जानकारी लें; रजिस्टर सुरक्षित रखें और विवरण अनधिकृत माध्यम से साझा न करें।",
+          "डिलीवरी, ठेकेदार, कर्मचारी और आपातकालीन दल के लिए सही अलग प्रक्रिया अपनाएँ; जरूरी सहायता न रोकें।",
+          "प्रवेश की शर्तें पूरी न हों तो शांत रहें, प्रवेश-बिंदु नियंत्रित रखें और मामला आगे भेजें। अपने अधिकार से बाहर कार्रवाई न करें।",
+          "वास्तविक निकास समय दर्ज करें, पास और कार्ड वापस लें, लंबित वस्तुओं का मिलान करें और स्पष्ट हैंडओवर दें."
         ]
       },
       "scenario": {
         "title": {
-          "en": "A delivery person without an ID",
-          "hi": "बिना पहचान पत्र वाला डिलीवरी व्यक्ति"
+          "en": "A visitor insists on entering without host confirmation",
+          "hi": "मेज़बान की पुष्टि के बिना अंदर जाने की ज़िद"
         },
         "text": {
-          "en": "A delivery person has no ID card. You politely explain the rule, call the resident for approval and keep the parcel at the gate desk if the resident agrees. You note this in the register.",
-          "hi": "एक डिलीवरी व्यक्ति के पास पहचान पत्र नहीं है। आप विनम्रता से नियम समझाते हैं, निवासी से अनुमति के लिए फ़ोन करते हैं और निवासी की सहमति पर पार्सल गेट डेस्क पर रखवाते हैं। आप यह रजिस्टर में लिखते हैं।"
+          "en": "At a residential society gate, a person says they are a resident's relative and that the resident is expecting them. They refuse to wait for confirmation and ask you to open the barrier because it is raining. You acknowledge the inconvenience, explain that approval is required for every visitor, and contact the resident through the society's approved directory or intercom. The resident does not answer. You keep the barrier closed, direct the visitor to the designated waiting area if available, and inform the supervisor according to the escalation procedure. You do not accept a phone handed over as proof, use an unverified number when policy requires the official directory, or allow entry to avoid pressure. When the resident confirms, you complete the visitor record, issue a pass and explain the route. At exit, you record the actual time and recover the pass.",
+          "hi": "एक आवासीय सोसायटी के गेट पर व्यक्ति कहता है कि वह निवासी का रिश्तेदार है और निवासी उसकी प्रतीक्षा कर रहे हैं। वह पुष्टि होने तक रुकने से मना करता है और बारिश के कारण बैरियर खोलने को कहता है। आप उसकी असुविधा समझते हुए बताते हैं कि हर आगंतुक के लिए अनुमति जरूरी है। सोसायटी की स्वीकृत संपर्क सूची या इंटरकॉम से निवासी से संपर्क करते हैं, लेकिन जवाब नहीं मिलता। आप बैरियर बंद रखते हैं, उपलब्ध होने पर निर्धारित प्रतीक्षा स्थान बताते हैं और एस्केलेशन प्रक्रिया के अनुसार सुपरवाइज़र को सूचित करते हैं। दबाव में प्रवेश नहीं देते, आगंतुक द्वारा दिया गया फोन अनुमति का प्रमाण नहीं मानते और आधिकारिक सूची जरूरी होने पर बताए गए अप्रमाणित नंबर पर भरोसा नहीं करते। निवासी की पुष्टि मिलने पर प्रविष्टि पूरी करते हैं, पास देते हैं और रास्ता समझाते हैं। बाहर जाते समय वास्तविक समय दर्ज करके पास वापस लेते हैं।"
         }
       },
       "summary": {
-        "en": "Check, confirm, issue a pass and record. The same rule applies to everybody.",
-        "hi": "जाँचें, पुष्टि करें, पास दें और दर्ज करें। यही नियम सब पर लागू होता है।"
+        "en": "Effective gate duty combines consistent identity checks, verified host approval, accurate entry and exit records, controlled pass management, privacy protection and calm escalation. Follow the site's approved procedure, treat everyone fairly and never exceed your authority.",
+        "hi": "अच्छी गेट ड्यूटी में समान पहचान-जाँच, मेज़बान की पुष्टि, प्रवेश और निकास का सही रिकॉर्ड, पास का नियंत्रण, व्यक्तिगत जानकारी की सुरक्षा और शांत तरीके से मामला आगे भेजना शामिल है। साइट की स्वीकृत प्रक्रिया अपनाएँ, सभी के साथ निष्पक्ष व्यवहार करें और अपने अधिकार से बाहर न जाएँ।"
       }
     },
     {
