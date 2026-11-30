@@ -126,7 +126,7 @@
       "id": "supervisor-001",
       "category": "security-supervisor",
       "level": "advanced",
-      "durationMinutes": 44,
+      "durationMinutes": 66,
       "featured": true,
       "icon": "users",
       "gradient": [
@@ -150,7 +150,8 @@
           },
           "lessons": [
             "sv-l1",
-            "sv-l2"
+            "sv-l2",
+            "sv-l3"
           ]
         }
       ]
