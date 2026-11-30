@@ -2402,6 +2402,97 @@
         "en": "Use polite, precise English at every access point. Identify the entrant, request the required ID, verify the purpose and authorisation, and then give the correct instruction. Never share cards or PINs, permit tailgating, bypass a barrier or invent approval. If equipment fails or a person disputes the decision, follow the site's manual process and contact the supervisor.",
         "hi": "हर प्रवेश बिंदु पर विनम्र और स्पष्ट अंग्रेज़ी बोलें। व्यक्ति की श्रेणी पहचानें, जरूरी पहचान पत्र मांगें, उद्देश्य और अनुमति की पुष्टि करें और फिर सही निर्देश दें। कार्ड या PIN साझा न करें, अनधिकृत व्यक्ति को पीछे से प्रवेश न दें, बैरियर बायपास न करें और अनुमति का अनुमान न लगाएं। उपकरण खराब हो या कोई निर्णय पर आपत्ति करे तो साइट की मैनुअल प्रक्रिया अपनाएं और सुपरवाइज़र से संपर्क करें।"
       }
+    },
+    {
+      "id": "es-l4",
+      "courseId": "english-speaking-001",
+      "durationMinutes": 20,
+      "title": {
+        "en": "Telephone and Walkie-Talkie Communication",
+        "hi": "टेलीफोन और वॉकी-टॉकी पर बातचीत"
+      },
+      "body": {
+        "en": [
+          "Telephone and walkie-talkie communication are essential tools in security work. A short, accurate message can help a team respond quickly, while unclear or incomplete communication can create confusion. The purpose is to share the right information with the right person at the right time, using calm and professional language.",
+          "Before making a call, know what you need to communicate. Identify the location, the person or team you need, and the main reason for calling. Keep important details ready, such as the gate number, floor, post, incident type or assistance required. Do not begin a radio call with a long explanation.",
+          "Answer a work telephone politely. Use a standard greeting such as 'Good morning, Security Office' or 'Security Desk. How may I help you?' If your site has a prescribed telephone greeting, follow it exactly. Speak clearly, identify your department and avoid slang or personal remarks.",
+          "When calling someone, introduce yourself and state your purpose. For example: 'Good afternoon. This is Amit from the main gate. May I speak to the duty supervisor, please?' If the person is unavailable, ask for the correct contact or offer to leave a brief message. Do not disclose sensitive incident details to an unknown caller.",
+          "Listen carefully and do not interrupt. If you miss a name, number or location, ask politely: 'Could you please repeat that?' or 'May I confirm the location?' Repeat critical details back to the caller so both sides know the message is understood.",
+          "For walkie-talkie use, first check that the device is switched on, charged and set to the correct authorised channel. Hold the radio in the recommended position and press the push-to-talk button only when ready to speak. Wait for the channel to be clear and release the button after speaking.",
+          "Use the site's call-signs or post names if they are prescribed. A radio message can begin with the person or post being called, followed by your own post identification. For example: 'Control Room, this is Main Gate. Do you copy?' Wait for the response before giving a longer message.",
+          "Keep radio messages brief and structured. State who you are calling, who you are, where you are and what you need. For example: 'Control Room, Main Gate. One visitor is waiting for approval. Please contact the host.' Avoid long stories, jokes, arguments or unnecessary conversation on the shared channel.",
+          "Use plain words and standard site-approved codes only. Do not invent codes or assume that every organisation uses the same radio terminology. If a code is unfamiliar, ask the supervisor for the site's approved communication list during a briefing.",
+          "Speak slowly enough to be understood, but do not stretch every word. Keep the microphone at the recommended distance, avoid covering it and speak directly. Background noise, wind and crowd sounds can reduce clarity, so move to a safer quieter position if doing so does not delay an urgent message.",
+          "Confirm important instructions. Say 'Message received', 'Understood' or 'Please confirm the instruction' as appropriate. If you are assigned a task, repeat the key action and location: 'Understood. I will report to the east entrance.' Never say a message is understood if you are unsure what it means.",
+          "Use the phonetic alphabet or a site-approved spelling method when names, vehicle numbers or reference codes are difficult to hear. Speak numbers in clear groups and repeat them for confirmation. For example, distinguish between similar-sounding letters and confirm a vehicle registration rather than guessing.",
+          "Protect privacy and security on open radio channels. Do not broadcast personal medical details, private phone numbers, passwords, access codes or confidential information. For sensitive matters, use the authorised secure communication method or contact the supervisor directly.",
+          "During an incident, communicate facts rather than assumptions. State the exact location, what you can observe, whether anyone appears injured, what assistance is required and whether there is an immediate hazard. For example: 'Control Room, Main Gate. A person has fallen near the entrance. Please send the first-aid responder.' Do not exaggerate or speculate about the cause.",
+          "In an emergency, make the urgent message clear and follow the site's emergency communication protocol. Identify the emergency, exact location and assistance required. Keep the channel available for priority traffic. Do not use the radio for unrelated conversation while emergency coordination is in progress.",
+          "If a call or radio transmission fails, try again according to procedure. Check the channel, volume, battery and coverage area. Move only to a safe position with better reception if necessary. If the radio remains unavailable, use the approved backup method, such as a telephone or sending a colleague, and inform the supervisor.",
+          "End a telephone call courteously after confirming the action or next step. Useful phrases include 'Thank you for the information', 'I will inform the supervisor' and 'Please call again if there is any change.' On the radio, use the site's prescribed sign-off if one exists, then release the channel so another post can communicate.",
+          "After a significant instruction, equipment failure or incident report, make the required written entry in the Daily Occurrence Book or communication log. Record the time, caller or post, essential message, action taken and person informed, according to site policy. A radio message does not replace mandatory written reporting.",
+          "Practise telephone and radio conversations with a colleague. Take turns being the control room and the gate post. Practise requesting assistance, repeating a vehicle number, reporting a medical incident and confirming an instruction. Review whether the message was brief, accurate, audible and respectful.",
+          "The key rule is: think first, speak clearly, keep it brief, confirm understanding and record important information. Follow the site's equipment rules, channel discipline and emergency procedures. Professional communication is not about using complicated English; it is about delivering accurate information without delay."
+        ],
+        "hi": [
+          "टेलीफोन और वॉकी-टॉकी सुरक्षा ड्यूटी के जरूरी साधन हैं। छोटा और सही संदेश टीम को जल्दी कार्रवाई करने में मदद करता है, जबकि अस्पष्ट या अधूरी जानकारी भ्रम पैदा कर सकती है। उद्देश्य है सही जानकारी सही व्यक्ति तक सही समय पर शांत और पेशेवर भाषा में पहुंचाना।",
+          "कॉल करने से पहले तय करें कि क्या बताना है। किस व्यक्ति या टीम से बात करनी है, स्थान क्या है और कॉल का मुख्य कारण क्या है, यह स्पष्ट रखें। गेट नंबर, मंजिल, पोस्ट, घटना का प्रकार या जरूरी सहायता जैसी जानकारी तैयार रखें। रेडियो पर लंबी कहानी से शुरुआत न करें।",
+          "ड्यूटी के टेलीफोन का जवाब विनम्रता से दें। सामान्य अभिवादन हो सकता है 'Good morning, Security Office' या 'Security Desk. How may I help you?' यदि साइट पर फोन उठाने का निर्धारित तरीका है तो उसी का पालन करें। स्पष्ट बोलें, अपने विभाग की पहचान बताएं और स्लैंग या निजी टिप्पणी से बचें।",
+          "किसी को फोन करते समय अपना परिचय और उद्देश्य बताएं। उदाहरण: 'Good afternoon. This is Amit from the main gate. May I speak to the duty supervisor, please?' व्यक्ति उपलब्ध न हो तो सही संपर्क पूछें या छोटा संदेश छोड़ने की पेशकश करें। अज्ञात कॉलर को संवेदनशील घटना की जानकारी न दें।",
+          "ध्यान से सुनें और बीच में न बोलें। नाम, नंबर या स्थान सुनाई न दे तो विनम्रता से कहें 'Could you please repeat that?' या 'May I confirm the location?' जरूरी जानकारी दोहराकर पुष्टि करें ताकि दोनों पक्ष समझ सकें कि संदेश सही मिला है।",
+          "वॉकी-टॉकी उपयोग करने से पहले जांचें कि उपकरण चालू है, चार्ज है और सही अधिकृत चैनल पर है। रेडियो को निर्धारित तरीके से पकड़ें और बोलने के लिए तैयार होने पर ही पुश-टू-टॉक बटन दबाएं। चैनल खाली होने की प्रतीक्षा करें और बोलना समाप्त होने पर बटन छोड़ दें।",
+          "यदि साइट ने कॉल-साइन या पोस्ट के नाम निर्धारित किए हैं तो उनका उपयोग करें। रेडियो संदेश में पहले उस पोस्ट या व्यक्ति को बुलाएं, फिर अपनी पोस्ट की पहचान बताएं। उदाहरण: 'Control Room, this is Main Gate. Do you copy?' लंबा संदेश देने से पहले जवाब की प्रतीक्षा करें।",
+          "रेडियो संदेश छोटा और क्रमबद्ध रखें। बताएं कि किसे बुला रहे हैं, आप कौन हैं, कहां हैं और क्या सहायता चाहिए। उदाहरण: 'Control Room, Main Gate. One visitor is waiting for approval. Please contact the host.' साझा चैनल पर लंबी कहानी, मजाक, बहस या गैरजरूरी बातचीत न करें।",
+          "सरल शब्द और केवल साइट द्वारा स्वीकृत कोड उपयोग करें। अपनी ओर से कोड न बनाएं और यह न मानें कि हर संस्था में रेडियो के शब्द एक जैसे होते हैं। कोई कोड समझ न आए तो ब्रीफिंग के समय सुपरवाइज़र से स्वीकृत सूची पूछें।",
+          "इतनी धीमी गति से बोलें कि बात समझ आए, लेकिन हर शब्द को अनावश्यक रूप से खींचें नहीं। माइक्रोफोन निर्धारित दूरी पर रखें, उसे ढकें नहीं और सीधे बोलें। शोर, हवा और भीड़ से आवाज प्रभावित हो सकती है; जरूरी संदेश में देरी किए बिना सुरक्षित और शांत स्थान चुनें।",
+          "महत्वपूर्ण निर्देश की पुष्टि करें। जरूरत के अनुसार 'Message received', 'Understood' या 'Please confirm the instruction' कहें। काम मिलने पर मुख्य कार्रवाई और स्थान दोहराएं: 'Understood. I will report to the east entrance.' अर्थ स्पष्ट न हो तो समझने का झूठा दावा न करें।",
+          "नाम, वाहन नंबर या संदर्भ कोड सुनने में कठिन हों तो फोनेटिक अल्फाबेट या साइट की स्वीकृत स्पेलिंग पद्धति अपनाएं। नंबर स्पष्ट समूहों में बोलें और पुष्टि के लिए दोहराएं। मिलते-जुलते अक्षरों में अंतर स्पष्ट करें और वाहन नंबर का अनुमान लगाने के बजाय पुष्टि करें।",
+          "खुले रेडियो चैनल पर गोपनीयता और सुरक्षा बनाए रखें। निजी मेडिकल जानकारी, निजी फोन नंबर, पासवर्ड, एक्सेस कोड या गोपनीय विवरण प्रसारित न करें। संवेदनशील बात के लिए अधिकृत सुरक्षित माध्यम अपनाएं या सीधे सुपरवाइज़र से संपर्क करें।",
+          "घटना के दौरान अनुमान के बजाय तथ्य बताएं। सही स्थान, आपने क्या देखा, कोई घायल दिख रहा है या नहीं, किस सहायता की जरूरत है और कोई तत्काल खतरा है या नहीं, यह बताएं। उदाहरण: 'Control Room, Main Gate. A person has fallen near the entrance. Please send the first-aid responder.' कारण के बारे में बढ़ा-चढ़ाकर या अनुमान से न बोलें।",
+          "आपात स्थिति में संदेश स्पष्ट रखें और साइट की आपात संचार प्रक्रिया अपनाएं। आपात स्थिति, सही स्थान और जरूरी सहायता बताएं। प्राथमिकता वाले संदेशों के लिए चैनल खाली रखें। आपात समन्वय के दौरान रेडियो पर असंबंधित बातचीत न करें।",
+          "कॉल या रेडियो संदेश न पहुंचे तो प्रक्रिया के अनुसार फिर प्रयास करें। चैनल, आवाज, बैटरी और कवरेज जांचें। जरूरत हो तो सुरक्षित स्थान पर जाकर बेहतर सिग्नल लें। रेडियो फिर भी काम न करे तो स्वीकृत वैकल्पिक साधन, जैसे टेलीफोन या सहकर्मी के माध्यम से संदेश पहुंचाएं और सुपरवाइज़र को बताएं।",
+          "फोन कॉल समाप्त करने से पहले कार्रवाई या अगले कदम की पुष्टि करें। उपयोगी वाक्य हैं 'Thank you for the information', 'I will inform the supervisor' और 'Please call again if there is any change.' रेडियो पर साइट का निर्धारित समापन वाक्य हो तो उसका उपयोग करें और चैनल खाली छोड़ें।",
+          "महत्वपूर्ण निर्देश, उपकरण खराबी या घटना रिपोर्ट के बाद आवश्यक लिखित प्रविष्टि Daily Occurrence Book या कम्युनिकेशन लॉग में करें। साइट नीति के अनुसार समय, कॉलर या पोस्ट, जरूरी संदेश, की गई कार्रवाई और किसे सूचित किया, यह दर्ज करें। रेडियो संदेश अनिवार्य लिखित रिपोर्ट का विकल्प नहीं है।",
+          "सहकर्मी के साथ टेलीफोन और रेडियो संवाद का अभ्यास करें। बारी-बारी से कंट्रोल रूम और गेट पोस्ट की भूमिका निभाएं। सहायता मांगना, वाहन नंबर दोहराना, मेडिकल घटना बताना और निर्देश की पुष्टि करना सीखें। संदेश छोटा, सही, सुनाई देने योग्य और सम्मानजनक था या नहीं, इसकी समीक्षा करें।",
+          "मुख्य नियम है: पहले सोचें, स्पष्ट बोलें, संदेश छोटा रखें, समझ की पुष्टि करें और जरूरी जानकारी दर्ज करें। उपकरण नियम, चैनल अनुशासन और आपात प्रक्रिया का पालन करें। पेशेवर संवाद का अर्थ कठिन अंग्रेज़ी बोलना नहीं, बल्कि सही जानकारी बिना देरी पहुंचाना है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Plan the message before calling: identify the person, location and assistance required.",
+          "Answer telephones with the site's approved greeting and identify your department.",
+          "Use the correct authorised radio channel and follow push-to-talk discipline.",
+          "Keep transmissions brief, structured, factual and free from unnecessary conversation.",
+          "Repeat critical names, numbers, locations and instructions to confirm accuracy.",
+          "Do not broadcast passwords, access codes or private personal information.",
+          "During emergencies, state the hazard, exact location and help required; keep the channel clear.",
+          "Use an approved backup method when equipment fails and record significant communications as required."
+        ],
+        "hi": [
+          "कॉल से पहले संदेश तैयार करें: व्यक्ति, स्थान और जरूरी सहायता स्पष्ट रखें।",
+          "साइट के निर्धारित अभिवादन से फोन उठाएं और अपने विभाग की पहचान बताएं।",
+          "सही अधिकृत रेडियो चैनल उपयोग करें और पुश-टू-टॉक अनुशासन अपनाएं।",
+          "संदेश छोटा, क्रमबद्ध, तथ्यात्मक और गैरजरूरी बातचीत से मुक्त रखें।",
+          "नाम, नंबर, स्थान और निर्देश दोहराकर उनकी शुद्धता की पुष्टि करें।",
+          "पासवर्ड, एक्सेस कोड या निजी व्यक्तिगत जानकारी रेडियो पर न बताएं।",
+          "आपात स्थिति में खतरा, सही स्थान और जरूरी सहायता बताएं; चैनल खाली रखें।",
+          "उपकरण खराब हो तो स्वीकृत वैकल्पिक माध्यम अपनाएं और जरूरी संवाद का रिकॉर्ड रखें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Reporting an Incident to the Control Room",
+          "hi": "कंट्रोल रूम को घटना की सूचना देना"
+        },
+        "text": {
+          "en": "A guard at the east entrance sees a visitor fall near the lobby. The guard checks that the immediate area is safe, then uses the radio: 'Control Room, this is East Gate. Do you copy?' After the control room responds, the guard says, 'A visitor has fallen near the east lobby entrance. The person appears conscious. Please send the first-aid responder.' The control room replies, 'Message received. Help is on the way.' The guard confirms, 'Understood. I will keep the entrance clear.' The guard does not announce the visitor's private medical details over the open channel. After assistance arrives, the guard informs the supervisor and completes the required occurrence-book entry with the time, location and action taken.",
+          "hi": "ईस्ट एंट्रेंस पर तैनात गार्ड लॉबी के पास एक विजिटर को गिरते हुए देखता है। वह पहले जांचता है कि आसपास तत्काल खतरा तो नहीं, फिर रेडियो पर कहता है: 'Control Room, this is East Gate. Do you copy?' कंट्रोल रूम के जवाब के बाद गार्ड बताता है, 'A visitor has fallen near the east lobby entrance. The person appears conscious. Please send the first-aid responder.' कंट्रोल रूम जवाब देता है, 'Message received. Help is on the way.' गार्ड पुष्टि करता है, 'Understood. I will keep the entrance clear.' गार्ड खुले चैनल पर विजिटर की निजी मेडिकल जानकारी प्रसारित नहीं करता। सहायता पहुंचने के बाद वह सुपरवाइज़र को सूचित करता है और समय, स्थान तथा की गई कार्रवाई के साथ जरूरी घटना रजिस्टर प्रविष्टि पूरी करता है।"
+        }
+      },
+      "summary": {
+        "en": "Effective telephone and walkie-talkie communication is brief, clear, factual and respectful. Identify yourself and the location, state the purpose, listen carefully and confirm critical information. Protect confidential details, give priority to emergency traffic, use approved backup communication when needed and document significant messages according to site procedure.",
+        "hi": "अच्छा टेलीफोन और वॉकी-टॉकी संवाद छोटा, स्पष्ट, तथ्यात्मक और सम्मानजनक होता है। अपना परिचय और स्थान बताएं, उद्देश्य स्पष्ट करें, ध्यान से सुनें और जरूरी जानकारी की पुष्टि करें। गोपनीय विवरण सुरक्षित रखें, आपात संदेशों को प्राथमिकता दें, जरूरत पर स्वीकृत वैकल्पिक माध्यम अपनाएं और महत्वपूर्ण संदेश साइट प्रक्रिया के अनुसार दर्ज करें।"
+      }
     }
   ]
 }
