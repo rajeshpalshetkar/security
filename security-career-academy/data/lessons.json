@@ -1345,6 +1345,89 @@
         "en": "Effective emergency response depends on clear roles, reliable communication, safe access and coordination across departments and agencies. Mock drills should be approved, realistic but safe, observed and followed by a documented review with tracked corrective actions.",
         "hi": "प्रभावी आपातकालीन प्रतिक्रिया के लिए स्पष्ट जिम्मेदारियाँ, भरोसेमंद संचार, सुरक्षित पहुँच और विभागों व एजेंसियों के बीच समन्वय जरूरी है। मॉक ड्रिल स्वीकृत, वास्तविक परिस्थिति के अनुरूप लेकिन सुरक्षित होनी चाहिए। उसके बाद लिखित समीक्षा और सुधारात्मक कार्रवाइयों का पालन जरूरी है।"
       }
+    },
+    {
+      "id": "ip-l3",
+      "courseId": "interview-prep-001",
+      "durationMinutes": 22,
+      "title": {
+        "en": "Practical Situational Questions",
+        "hi": "व्यावहारिक परिस्थिति-आधारित प्रश्न"
+      },
+      "body": {
+        "en": [
+          "Situational questions describe a problem that may occur during security duty. The interviewer is checking how you think, communicate, follow instructions and protect people. A strong answer is practical: assess the risk, follow the site procedure, inform the right person, take only authorised action and record the facts.",
+          "Use a simple response order: stay calm; observe what is happening; protect people from immediate danger; notify the control room or supervisor; follow the site's post orders and emergency plan; request authorised support; and make a factual report. Do not claim powers or skills you have not been given.",
+          "Situation: A visitor refuses to show identification and insists on entering. Answer that you would explain the access rule politely, ask for the required details, contact the host or control room and wait for approval. If entry is not authorised, you would refuse access respectfully and inform the supervisor. You would not argue or let the person tailgate another visitor.",
+          "Situation: Two visitors begin shouting at each other near the gate. Keep a safe distance, use a calm voice and avoid taking sides. Call the supervisor or response team, keep the entrance clear if it is safe to do so and guide bystanders away. If there is a threat of violence, follow the site's emergency escalation procedure rather than attempting a risky physical intervention.",
+          "Situation: You notice a vehicle parked in a restricted area. Do not assume the driver has permission. Note the vehicle details from a safe position, check the site's parking rules, contact the driver or responsible department through the approved channel and report repeated refusal or obstruction to the supervisor. Never damage or move the vehicle yourself.",
+          "Situation: A delivery person says that a resident or employee has already approved entry, but the approval is not visible. Explain that you must verify the approval using the authorised system or contact person. Keep the person waiting in the designated area and follow the site's process. A verbal claim alone does not replace required verification.",
+          "Situation: You find a door or emergency exit blocked by stored material. Treat it as a safety concern. Inform the control room and supervisor promptly, describe the exact location and obstruction, and follow instructions to have it cleared by authorised staff. Do not create another hazard by shifting heavy or unsafe material without permission or training.",
+          "Situation: The fire alarm sounds but you cannot see smoke or flames. Treat every alarm as genuine until the authorised team confirms otherwise. Follow the alarm response plan, notify the control room, guide people according to evacuation instructions and keep access routes clear. Do not silence, reset or ignore the alarm on your own.",
+          "Situation: A person falls and appears injured. Make the area safe, call the site's first-aid responder or emergency medical support and inform the supervisor. Do not move the injured person unless there is an immediate danger or trained responders direct you to do so. Give clear information about the location and what you observed.",
+          "Situation: You receive a radio message that is unclear. Do not guess. Ask the sender to repeat the message, confirm the location and instruction, and repeat back important details. Use short, professional language and keep the radio channel available for urgent communication.",
+          "Situation: A colleague asks you to sign a duty register for a time when you were not present. Refuse politely and explain that records must be accurate. Inform the supervisor if pressure continues. Never falsify attendance, patrol rounds, visitor entries or incident records.",
+          "Situation: A person offers you money or a gift to allow unauthorised entry. Decline clearly, do not negotiate and do not change the access decision. Report the attempt promptly to your supervisor using the company's reporting process, noting the time, place and relevant facts without exaggeration.",
+          "Situation: You see a colleague sharing a photograph of a visitor register or CCTV screen on a personal messaging group. Do not forward or repost it. Preserve the relevant facts and report the possible information breach to the authorised supervisor or data-security contact. Follow company policy for confidential records.",
+          "Situation: A resident or employee complains that you are delaying them by checking their identity. Listen respectfully, explain the required verification briefly and use the approved fast-track or exception process only if the site rules allow it. Do not skip checks simply because the person is familiar or impatient.",
+          "Situation: Your relief guard has not arrived when your shift ends. Do not leave a critical post unattended. Contact the supervisor or control room, explain the delay and wait for an authorised handover or replacement instruction. Record the actual handover time accurately and follow company policy on extended duty.",
+          "When answering any scenario, avoid absolute statements such as “I will handle everything myself.” A professional guard knows the limits of the role. Explain what you can safely do, who you will inform, which procedure you will follow and what details you will document. Use real examples only when they genuinely happened."
+        ],
+        "hi": [
+          "परिस्थिति-आधारित प्रश्नों में ऐसी समस्या बताई जाती है जो सिक्योरिटी ड्यूटी के दौरान हो सकती है। इंटरव्यू लेने वाला देखता है कि आप कैसे सोचते हैं, बातचीत करते हैं, निर्देशों का पालन करते हैं और लोगों की सुरक्षा करते हैं। अच्छा जवाब व्यावहारिक होता है: जोखिम समझें, साइट की प्रक्रिया अपनाएं, सही अधिकारी को सूचना दें, केवल अधिकृत कदम उठाएं और तथ्य दर्ज करें।",
+          "जवाब देने का सरल क्रम रखें: शांत रहें; स्थिति को ध्यान से देखें; तत्काल खतरे से लोगों को सुरक्षित रखें; कंट्रोल रूम या सुपरवाइजर को सूचना दें; साइट के पोस्ट ऑर्डर और आपातकालीन योजना का पालन करें; अधिकृत सहायता बुलाएं; और तथ्यात्मक रिपोर्ट बनाएं। आपको जो अधिकार या कौशल नहीं दिए गए हैं, उनका दावा न करें।",
+          "स्थिति: कोई आगंतुक पहचान पत्र दिखाने से मना करता है और अंदर जाने की जिद करता है। जवाब दें कि आप प्रवेश नियम विनम्रता से समझाएंगे, जरूरी जानकारी मांगेंगे, संबंधित व्यक्ति या कंट्रोल रूम से संपर्क करेंगे और अनुमति की प्रतीक्षा करेंगे। अनुमति न मिलने पर सम्मानपूर्वक प्रवेश रोकेंगे और सुपरवाइजर को बताएंगे। बहस नहीं करेंगे और किसी दूसरे आगंतुक के पीछे-पीछे उसे अंदर नहीं जाने देंगे।",
+          "स्थिति: गेट के पास दो आगंतुक एक-दूसरे पर चिल्लाने लगते हैं। सुरक्षित दूरी रखें, शांत आवाज में बात करें और किसी का पक्ष न लें। सुपरवाइजर या रिस्पॉन्स टीम को बुलाएं, सुरक्षित हो तो प्रवेश मार्ग खाली रखें और आसपास खड़े लोगों को दूर जाने का मार्ग बताएं। हिंसा का खतरा हो तो जोखिम भरा शारीरिक हस्तक्षेप करने के बजाय साइट की आपातकालीन सूचना प्रक्रिया अपनाएं।",
+          "स्थिति: आपको प्रतिबंधित क्षेत्र में एक वाहन खड़ा दिखाई देता है। यह न मानें कि चालक को अनुमति है। सुरक्षित स्थान से वाहन का विवरण नोट करें, पार्किंग नियम जांचें, स्वीकृत माध्यम से चालक या संबंधित विभाग से संपर्क करें और बार-बार नियम न मानने या रास्ता रोकने की सूचना सुपरवाइजर को दें। वाहन को खुद नुकसान न पहुंचाएं या हटाएं।",
+          "स्थिति: डिलीवरी कर्मचारी कहता है कि निवासी या कर्मचारी ने प्रवेश की अनुमति दे दी है, लेकिन सिस्टम में अनुमति दिखाई नहीं देती। समझाएं कि स्वीकृत सिस्टम या संबंधित व्यक्ति से अनुमति की पुष्टि जरूरी है। व्यक्ति को निर्धारित प्रतीक्षा स्थान पर रखें और साइट की प्रक्रिया अपनाएं। केवल मौखिक दावा जरूरी जांच का विकल्प नहीं है।",
+          "स्थिति: आपको कोई दरवाजा या आपातकालीन निकास सामान से बंद दिखाई देता है। इसे सुरक्षा जोखिम मानें। कंट्रोल रूम और सुपरवाइजर को तुरंत सूचना दें, सही स्थान और रुकावट का विवरण बताएं तथा अधिकृत कर्मचारियों से रास्ता खुलवाने के निर्देशों का पालन करें। अनुमति या प्रशिक्षण के बिना भारी या असुरक्षित सामान हटाकर नया खतरा न बनाएं।",
+          "स्थिति: फायर अलार्म बजता है, लेकिन धुआं या आग दिखाई नहीं देती। अधिकृत टीम के पुष्टि करने तक हर अलार्म को वास्तविक मानें। अलार्म प्रतिक्रिया योजना अपनाएं, कंट्रोल रूम को सूचना दें, निकासी निर्देशों के अनुसार लोगों को मार्गदर्शन दें और रास्ते खुले रखें। अपनी ओर से अलार्म बंद, रीसेट या अनदेखा न करें।",
+          "स्थिति: कोई व्यक्ति गिर जाता है और घायल दिखाई देता है। आसपास का क्षेत्र सुरक्षित करें, साइट के प्राथमिक उपचार कर्मचारी या आपातकालीन चिकित्सा सहायता को बुलाएं और सुपरवाइजर को बताएं। घायल व्यक्ति को तब तक न हिलाएं जब तक तत्काल खतरा न हो या प्रशिक्षित कर्मचारी ऐसा करने का निर्देश न दें। स्थान और आपने क्या देखा, यह स्पष्ट बताएं।",
+          "स्थिति: वॉकी-टॉकी पर मिला संदेश स्पष्ट नहीं है। अनुमान न लगाएं। संदेश दोहराने को कहें, स्थान और निर्देश की पुष्टि करें तथा जरूरी जानकारी वापस दोहराकर सुनिश्चित करें। छोटे और पेशेवर शब्दों का उपयोग करें और रेडियो चैनल को जरूरी संदेशों के लिए उपलब्ध रखें।",
+          "स्थिति: सहकर्मी आपसे ऐसे समय की ड्यूटी रजिस्टर में हस्ताक्षर करने को कहता है जब आप मौजूद नहीं थे। विनम्रता से मना करें और समझाएं कि रिकॉर्ड सही होना चाहिए। दबाव जारी रहे तो सुपरवाइजर को बताएं। उपस्थिति, गश्त, आगंतुक प्रवेश या घटना की रिपोर्ट में कभी झूठी जानकारी न लिखें।",
+          "स्थिति: कोई व्यक्ति अनधिकृत प्रवेश देने के बदले पैसे या उपहार देने की पेशकश करता है। स्पष्ट रूप से मना करें, सौदेबाजी न करें और प्रवेश संबंधी निर्णय न बदलें। कंपनी की रिपोर्टिंग प्रक्रिया के अनुसार सुपरवाइजर को तुरंत बताएं। समय, स्थान और संबंधित तथ्य बिना बढ़ा-चढ़ाकर दर्ज करें।",
+          "स्थिति: आप देखते हैं कि सहकर्मी आगंतुक रजिस्टर या CCTV स्क्रीन की तस्वीर निजी मैसेजिंग समूह में साझा कर रहा है। उसे आगे न भेजें और न ही दोबारा साझा करें। संबंधित तथ्य सुरक्षित रखें और संभावित जानकारी लीक होने की सूचना अधिकृत सुपरवाइजर या डेटा-सुरक्षा संपर्क को दें। गोपनीय रिकॉर्ड के लिए कंपनी की नीति अपनाएं।",
+          "स्थिति: निवासी या कर्मचारी शिकायत करता है कि पहचान जांचने से उसे देर हो रही है। सम्मान से उसकी बात सुनें, जरूरी जांच संक्षेप में समझाएं और तेज प्रवेश या अपवाद की स्वीकृत प्रक्रिया तभी अपनाएं जब साइट के नियम इसकी अनुमति दें। व्यक्ति परिचित है या अधीर है, इसलिए जांच न छोड़ें।",
+          "स्थिति: आपकी शिफ्ट खत्म हो गई है, लेकिन आपकी जगह आने वाला गार्ड नहीं पहुंचा। महत्वपूर्ण पोस्ट को बिना सुरक्षा के न छोड़ें। सुपरवाइजर या कंट्रोल रूम को संपर्क करके देरी बताएं और अधिकृत हैंडओवर या प्रतिस्थापन के निर्देश की प्रतीक्षा करें। वास्तविक हैंडओवर समय सही दर्ज करें और अतिरिक्त ड्यूटी के लिए कंपनी की नीति अपनाएं।",
+          "किसी भी परिस्थिति का जवाब देते समय “मैं सब कुछ खुद संभाल लूंगा” जैसे पूर्ण दावे न करें। पेशेवर गार्ड अपनी भूमिका की सीमाएं जानता है। बताएं कि आप सुरक्षित रूप से क्या कर सकते हैं, किसे सूचना देंगे, कौन-सी प्रक्रिया अपनाएंगे और कौन-से तथ्य दर्ज करेंगे। वास्तविक उदाहरण तभी दें जब घटना सचमुच हुई हो।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Assess the situation before acting; remain calm and observant.",
+          "Protect people first and avoid creating additional risk.",
+          "Follow post orders, site SOPs and emergency plans.",
+          "Verify approvals; never bypass access-control procedures.",
+          "Use safe distance and call authorised support during conflict.",
+          "Do not touch suspicious objects or falsify official records.",
+          "Communicate clearly and confirm unclear radio messages.",
+          "Report facts accurately and respect the limits of your authority."
+        ],
+        "hi": [
+          "कार्रवाई से पहले स्थिति समझें; शांत और सतर्क रहें।",
+          "पहले लोगों को सुरक्षित रखें और नया जोखिम न पैदा करें।",
+          "पोस्ट ऑर्डर, साइट SOP और आपातकालीन योजना अपनाएं।",
+          "अनुमति की पुष्टि करें; प्रवेश जांच को दरकिनार न करें।",
+          "विवाद में सुरक्षित दूरी रखें और अधिकृत सहायता बुलाएं।",
+          "संदिग्ध वस्तु न छुएं और सरकारी/आधिकारिक रिकॉर्ड में झूठ न लिखें।",
+          "स्पष्ट बातचीत करें और अस्पष्ट रेडियो संदेश की पुष्टि करें।",
+          "तथ्य सही दर्ज करें और अपने अधिकार की सीमा समझें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "The angry visitor at the gate",
+          "hi": "गेट पर नाराज आगंतुक"
+        },
+        "text": {
+          "en": "An employee's visitor arrives during a busy shift. The visitor says approval has already been given, but the authorised system shows no approval. He raises his voice and tries to walk in behind another person. A professional response is to stay calm, prevent unauthorised tailgating without unsafe physical confrontation, explain that verification is required, contact the host or control room and call the supervisor if the behaviour continues. Record the incident factually. In an interview, explain the sequence clearly rather than saying only, “I will stop him.”",
+          "hi": "व्यस्त शिफ्ट के दौरान एक कर्मचारी का आगंतुक आता है। वह कहता है कि अनुमति मिल चुकी है, लेकिन अधिकृत सिस्टम में अनुमति दिखाई नहीं देती। वह आवाज ऊंची करता है और दूसरे व्यक्ति के पीछे-पीछे अंदर जाने की कोशिश करता है। पेशेवर तरीका है शांत रहना, असुरक्षित शारीरिक टकराव किए बिना अनधिकृत प्रवेश रोकना, जांच की जरूरत समझाना, संबंधित कर्मचारी या कंट्रोल रूम से संपर्क करना और व्यवहार जारी रहने पर सुपरवाइजर को बुलाना। घटना के तथ्य सही दर्ज करें। इंटरव्यू में केवल “मैं उसे रोक दूंगा” कहने के बजाय पूरी प्रक्रिया स्पष्ट बताएं।"
+        }
+      },
+      "summary": {
+        "en": "For situational questions, show calm judgement, safe action, clear communication, correct escalation and accurate reporting. A security guard follows procedure and works within authorised limits rather than trying to solve every problem alone.",
+        "hi": "परिस्थिति-आधारित प्रश्नों में शांत निर्णय, सुरक्षित कार्रवाई, स्पष्ट बातचीत, सही अधिकारी को सूचना और सटीक रिपोर्टिंग दिखाएं। सिक्योरिटी गार्ड हर समस्या अकेले हल करने की कोशिश नहीं करता, बल्कि प्रक्रिया और अपने अधिकृत अधिकारों के भीतर काम करता है।"
+      }
     }
   ]
 }
