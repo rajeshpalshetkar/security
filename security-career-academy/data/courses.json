@@ -50,7 +50,7 @@
       "id": "guard-basics-001",
       "category": "security-guard",
       "level": "beginner",
-      "durationMinutes": 170,
+      "durationMinutes": 200,
       "featured": true,
       "icon": "shield-check",
       "gradient": [
@@ -79,7 +79,8 @@
             "gb-l4",
             "gb-l5",
             "gb-l6",
-            "gb-l7"
+            "gb-l7",
+            "gb-l8"
           ]
         }
       ]
