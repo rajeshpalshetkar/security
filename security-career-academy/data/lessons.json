@@ -2074,6 +2074,93 @@
         "en": "Effective incident management protects life, controls immediate risk, coordinates authorised responders and preserves reliable information. A strong report is prompt, chronological, factual and impartial. Record what was seen, what was reported, what action was taken and what was confirmed. Escalate on time, protect privacy and use the review to correct weaknesses and prevent recurrence.",
         "hi": "प्रभावी घटना प्रबंधन जीवन की सुरक्षा करता है, तत्काल जोखिम नियंत्रित करता है, अधिकृत सहायता दलों से समन्वय करता है और विश्वसनीय जानकारी सुरक्षित रखता है। अच्छी रिपोर्ट समय पर, क्रमबद्ध, तथ्यात्मक और निष्पक्ष होती है। क्या देखा गया, क्या बताया गया, क्या कार्रवाई हुई और क्या पुष्ट हुआ, यह दर्ज करें। समय पर सूचना दें, गोपनीयता बचाएं और समीक्षा से कमजोरियां सुधारकर घटना की पुनरावृत्ति रोकें।"
       }
+    },
+    {
+      "id": "sv-l7",
+      "courseId": "supervisor-001",
+      "durationMinutes": 23,
+      "title": {
+        "en": "Team Leadership, Conflict Resolution and Performance",
+        "hi": "टीम नेतृत्व, विवाद समाधान और कार्य प्रदर्शन"
+      },
+      "body": {
+        "en": [
+          "A security supervisor leads people as well as operations. Leadership means setting a clear example, explaining expectations, supporting guards and taking responsibility for the quality of the service. A supervisor should not rely only on rank or authority; trust is built through fairness, competence, consistency and respectful behaviour.",
+          "Understand the strengths and development needs of each team member. Some guards may be confident at access control, while others may be stronger in patrol observation, communication or emergency response. Use this knowledge when assigning duties and planning coaching, but do not label people permanently or deny them opportunities to learn new skills.",
+          "Set clear and measurable expectations. Every guard should know the post duties, attendance requirements, reporting method, uniform standard, conduct rules and escalation process. Explain what good performance looks like and how it will be checked. Instructions should be realistic, consistent with site procedures and within the employee's training.",
+          "Lead by example. Arrive prepared, follow the same rules expected of the team, keep records accurately, communicate respectfully and remain calm during pressure. A supervisor who ignores procedures, arrives late or speaks rudely weakens the credibility of every instruction given to the guards.",
+          "Build team communication and mutual support. Encourage guards to report risks early, ask questions and share relevant shift information. Make it clear that raising a genuine safety concern is responsible behaviour, not disloyalty. At the same time, discourage gossip, personal attacks and the spread of unverified allegations.",
+          "Monitor performance using observable evidence. Consider punctuality, attendance, alertness, post coverage, quality of visitor checks, patrol completion, communication, report accuracy, rule compliance and response to instructions. Use records, inspection findings and direct observation rather than rumours or personal likes and dislikes.",
+          "Give feedback promptly and specifically. Describe the behaviour or result, explain its impact and state the expected improvement. For example, say 'the vehicle entry time was missing from three records today; please complete the time field for every entry' rather than 'you are careless'. Recognise good work with the same clarity.",
+          "Coach employees to improve. Demonstrate a procedure, let the guard practise it, observe the attempt and provide a useful correction. Set a reasonable follow-up date and check progress. If the issue is caused by unclear instructions, missing equipment or inadequate staffing, address that operational cause rather than placing all responsibility on one guard.",
+          "Conflict may arise from shift changes, workload, leave requests, post allocation, communication style, personal misunderstandings or perceived unfairness. Do not assume every disagreement is misconduct. Identify the actual issue, the people directly involved and whether there is any immediate threat, harassment, discrimination or safety risk.",
+          "Intervene early and calmly when a disagreement begins to affect work. Separate people if the argument is becoming heated, ensure essential posts remain covered and speak to each person respectfully. Do not encourage a public confrontation, take sides based on friendship or use threats and humiliation to force agreement.",
+          "Listen to each person's account separately where appropriate. Ask what happened, when it happened, who was present and what outcome they believe is needed. Distinguish facts from interpretation. Give both sides a fair opportunity to explain, while making it clear that violence, intimidation, discriminatory conduct and retaliation are not acceptable.",
+          "Focus on a practical and fair resolution. Restate the common work requirement, identify the point of disagreement and agree on specific next steps. This may include clarifying the roster, explaining a post order, arranging a supervised handover or referring a policy question to management. Do not promise an exception that you are not authorised to approve.",
+          "Know when to escalate. Allegations of violence, harassment, discrimination, threats, serious misconduct, fraud or a risk to life should be reported through the formal management or HR process. A supervisor should not conduct an unauthorised investigation, pressure a complainant to withdraw a concern or conceal a serious allegation to protect team reputation.",
+          "Document significant performance and conflict matters objectively. Record the date, time, people involved, specific behaviour or event, instructions given, response, witnesses where relevant and action taken. Keep the record factual and confidential. Do not include insulting descriptions, unsupported conclusions or private details unrelated to the matter.",
+          "Apply rules consistently. Similar behaviour should be handled through the same policy and process regardless of a person's seniority, background or relationship with the supervisor. Before recommending formal action, check the facts, applicable policy, previous coaching and the authorised decision process. Do not impose fines, suspension or other penalties unless formally authorised.",
+          "Protect team wellbeing and safe working conditions. Watch for fatigue, excessive overtime, repeated conflict, distress and unsafe workloads. Arrange relief, rest or management support through approved procedures. A team cannot maintain reliable security performance if people are continually exhausted, fearful or unclear about their responsibilities.",
+          "Review team performance regularly. Discuss trends such as repeated late reporting, missed patrols, incomplete logs, visitor complaints and emergency response gaps. Set improvement goals, assign owners and review progress. Use team briefings to share lessons without publicly shaming an individual or disclosing confidential employment matters.",
+          "A strong supervisor develops future capability. Identify guards who can be trained for additional responsibilities, encourage relevant learning and give suitable opportunities under supervision. When the team performs well, acknowledge collective effort and individual contributions fairly. Leadership is successful when the operation remains reliable even when the supervisor is not standing beside every guard."
+        ],
+        "hi": [
+          "सिक्योरिटी सुपरवाइज़र लोगों के साथ-साथ ऑपरेशन का भी नेतृत्व करता है। नेतृत्व का अर्थ है सही उदाहरण प्रस्तुत करना, अपेक्षाएं स्पष्ट करना, गार्डों का सहयोग करना और सेवा की गुणवत्ता की जिम्मेदारी लेना। केवल पद या अधिकार पर निर्भर न रहें; भरोसा निष्पक्षता, क्षमता, निरंतरता और सम्मानजनक व्यवहार से बनता है।",
+          "हर टीम सदस्य की ताकत और विकास की जरूरत समझें। कुछ गार्ड एक्सेस कंट्रोल में अच्छे हो सकते हैं, जबकि दूसरे पेट्रोलिंग निरीक्षण, संचार या आपात प्रतिक्रिया में बेहतर हो सकते हैं। ड्यूटी और प्रशिक्षण की योजना बनाते समय इस जानकारी का उपयोग करें, लेकिन किसी व्यक्ति पर स्थायी ठप्पा न लगाएं और नई क्षमता सीखने का अवसर न रोकें।",
+          "स्पष्ट और मापने योग्य अपेक्षाएं तय करें। हर गार्ड को पोस्ट की जिम्मेदारी, उपस्थिति, रिपोर्टिंग का तरीका, यूनिफॉर्म, व्यवहार नियम और एस्केलेशन प्रक्रिया पता होनी चाहिए। अच्छा प्रदर्शन कैसा दिखता है और उसकी जांच कैसे होगी, यह समझाएं। निर्देश व्यावहारिक, साइट प्रक्रिया के अनुरूप और कर्मचारी की ट्रेनिंग के भीतर होने चाहिए।",
+          "खुद उदाहरण बनें। तैयारी के साथ ड्यूटी पर आएं, टीम से अपेक्षित नियमों का स्वयं पालन करें, रिकॉर्ड सही रखें, सम्मान से संवाद करें और दबाव में शांत रहें। जो सुपरवाइज़र प्रक्रिया तोड़ता है, देर से आता है या रूखे ढंग से बात करता है, उसकी गार्डों को दी गई हिदायतों की विश्वसनीयता कम होती है।",
+          "टीम में संवाद और आपसी सहयोग बढ़ाएं। गार्डों को जोखिम जल्दी बताने, प्रश्न पूछने और शिफ्ट की जरूरी जानकारी साझा करने के लिए प्रोत्साहित करें। स्पष्ट करें कि वास्तविक सुरक्षा चिंता बताना जिम्मेदार व्यवहार है, बेवफाई नहीं। साथ ही अफवाह, निजी आरोप और अपुष्ट बातें फैलाने से रोकें।",
+          "प्रदर्शन की निगरानी दिखाई देने वाले प्रमाण से करें। समयपालन, उपस्थिति, सतर्कता, पोस्ट कवरेज, विजिटर जांच की गुणवत्ता, पेट्रोलिंग, संचार, रिपोर्ट की सटीकता, नियम पालन और निर्देशों पर प्रतिक्रिया देखें। अफवाह या निजी पसंद-नापसंद के बजाय रिकॉर्ड, निरीक्षण निष्कर्ष और प्रत्यक्ष अवलोकन पर भरोसा करें।",
+          "समय पर और स्पष्ट फीडबैक दें। व्यवहार या परिणाम बताएं, उसका प्रभाव समझाएं और अपेक्षित सुधार स्पष्ट करें। उदाहरण के लिए, 'आज तीन रिकॉर्ड में वाहन प्रवेश का समय नहीं लिखा गया; कृपया हर एंट्री में समय भरें' कहें, न कि 'आप लापरवाह हैं'। अच्छे काम की सराहना भी उतनी ही स्पष्टता से करें।",
+          "कर्मचारी को सुधारने के लिए कोचिंग दें। प्रक्रिया दिखाएं, गार्ड से उसका अभ्यास करवाएं, प्रयास देखें और उपयोगी सुधार बताएं। उचित फॉलो-अप तारीख तय करें और प्रगति जांचें। समस्या अस्पष्ट निर्देश, उपकरण की कमी या अपर्याप्त स्टाफ के कारण हो तो उस ऑपरेशनल कारण को ठीक करें; पूरी जिम्मेदारी एक गार्ड पर न डालें।",
+          "शिफ्ट बदलाव, काम के बोझ, छुट्टी, पोस्ट आवंटन, बातचीत के तरीके, व्यक्तिगत गलतफहमी या अन्याय की भावना से विवाद हो सकता है। हर असहमति को अनुशासनहीनता न मानें। वास्तविक मुद्दा, सीधे जुड़े लोग और हिंसा, उत्पीड़न, भेदभाव या सुरक्षा जोखिम की मौजूदगी समझें।",
+          "विवाद काम को प्रभावित करने लगे तो जल्दी और शांत तरीके से हस्तक्षेप करें। बहस बढ़ रही हो तो लोगों को अलग करें, जरूरी पोस्टों की कवरेज बनाए रखें और हर व्यक्ति से सम्मानपूर्वक बात करें। सार्वजनिक टकराव को बढ़ावा न दें, दोस्ती के आधार पर पक्ष न लें और धमकी या अपमान से सहमति लेने की कोशिश न करें।",
+          "जहां उचित हो, हर व्यक्ति की बात अलग-अलग सुनें। पूछें कि क्या हुआ, कब हुआ, कौन मौजूद था और वे किस समाधान की अपेक्षा करते हैं। तथ्य और अपनी व्याख्या अलग रखें। दोनों पक्षों को निष्पक्ष रूप से बोलने का अवसर दें और स्पष्ट करें कि हिंसा, डराना, भेदभाव तथा बदले की कार्रवाई स्वीकार्य नहीं है।",
+          "व्यावहारिक और निष्पक्ष समाधान पर ध्यान दें। काम की साझा जरूरत दोहराएं, असहमति का बिंदु पहचानें और स्पष्ट अगली कार्रवाई तय करें। इसमें रोस्टर स्पष्ट करना, पोस्ट ऑर्डर समझाना, निगरानी में हैंडओवर कराना या नीति संबंधी प्रश्न मैनेजमेंट को भेजना शामिल हो सकता है। जिस छूट को मंजूर करने का अधिकार नहीं है, उसका वादा न करें।",
+          "कब मामला आगे भेजना है, यह जानें। हिंसा, उत्पीड़न, भेदभाव, धमकी, गंभीर अनुशासनहीनता, धोखाधड़ी या जीवन के खतरे के आरोप को औपचारिक मैनेजमेंट या HR प्रक्रिया से रिपोर्ट करें। बिना अधिकार जांच न करें, शिकायतकर्ता पर शिकायत वापस लेने का दबाव न डालें और टीम की छवि बचाने के लिए गंभीर आरोप न छिपाएं।",
+          "प्रदर्शन और विवाद के महत्वपूर्ण मामलों का तथ्यात्मक रिकॉर्ड रखें। तारीख, समय, संबंधित लोग, विशेष व्यवहार या घटना, दिए गए निर्देश, प्रतिक्रिया, जरूरी गवाह और कार्रवाई दर्ज करें। रिकॉर्ड गोपनीय और तथ्यात्मक रखें। अपमानजनक शब्द, बिना प्रमाण निष्कर्ष या असंबंधित निजी जानकारी शामिल न करें।",
+          "नियम लगातार और समान रूप से लागू करें। समान व्यवहार पर व्यक्ति की वरिष्ठता, पृष्ठभूमि या सुपरवाइज़र से संबंध के आधार पर अलग प्रक्रिया न अपनाएं। औपचारिक कार्रवाई की सिफारिश से पहले तथ्य, लागू नीति, पहले दी गई कोचिंग और अधिकृत निर्णय प्रक्रिया जांचें। औपचारिक अनुमति के बिना जुर्माना, निलंबन या दूसरी सजा न दें।",
+          "टीम के स्वास्थ्य और सुरक्षित कामकाज का ध्यान रखें। थकान, अत्यधिक ओवरटाइम, बार-बार विवाद, मानसिक परेशानी और असुरक्षित काम के बोझ पर नजर रखें। स्वीकृत प्रक्रिया से रिलीफ, विश्राम या मैनेजमेंट सहायता की व्यवस्था करें। लगातार थकी, डरी हुई या जिम्मेदारी को लेकर भ्रमित टीम भरोसेमंद सुरक्षा सेवा नहीं दे सकती।",
+          "टीम के प्रदर्शन की नियमित समीक्षा करें। बार-बार देर से आना, पेट्रोलिंग छूटना, अधूरे लॉग, विजिटर शिकायत और आपात प्रतिक्रिया की कमी जैसे रुझान देखें। सुधार के लक्ष्य तय करें, जिम्मेदार व्यक्ति नियुक्त करें और प्रगति जांचें। टीम ब्रीफिंग में सीख साझा करें, लेकिन किसी कर्मचारी को सार्वजनिक रूप से शर्मिंदा न करें और गोपनीय रोजगार संबंधी जानकारी उजागर न करें।",
+          "एक अच्छा सुपरवाइज़र भविष्य की क्षमता भी विकसित करता है। अतिरिक्त जिम्मेदारी के लिए उपयुक्त गार्ड पहचानें, संबंधित प्रशिक्षण को प्रोत्साहित करें और निगरानी में अवसर दें। टीम अच्छा काम करे तो सामूहिक प्रयास और व्यक्तिगत योगदान की निष्पक्ष सराहना करें। नेतृत्व तब सफल होता है जब सुपरवाइज़र हर गार्ड के पास खड़ा न हो, तब भी ऑपरेशन भरोसेमंद बना रहे।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Lead by example through fairness, consistency, competence and respectful communication.",
+          "Set clear expectations and assess performance using observable evidence, not favouritism or rumours.",
+          "Give specific feedback, recognise good work and coach employees with follow-up.",
+          "Identify the real cause of conflict and intervene early without taking sides.",
+          "Listen fairly, protect people and seek practical solutions within your authority.",
+          "Escalate allegations of violence, harassment, discrimination or serious misconduct through formal channels.",
+          "Document significant matters objectively and apply policies consistently and confidentially.",
+          "Monitor fatigue and workload, review team trends and build future capability through training."
+        ],
+        "hi": [
+          "निष्पक्षता, निरंतरता, क्षमता और सम्मानजनक संवाद से स्वयं उदाहरण बनकर नेतृत्व करें।",
+          "स्पष्ट अपेक्षाएं तय करें और पक्षपात या अफवाह के बजाय प्रत्यक्ष प्रमाण से प्रदर्शन जांचें।",
+          "विशिष्ट फीडबैक दें, अच्छे काम की सराहना करें और फॉलो-अप के साथ कोचिंग करें।",
+          "विवाद का वास्तविक कारण पहचानें और पक्ष लिए बिना समय पर हस्तक्षेप करें।",
+          "निष्पक्ष रूप से सुनें, लोगों की सुरक्षा करें और अपने अधिकार में व्यावहारिक समाधान खोजें।",
+          "हिंसा, उत्पीड़न, भेदभाव या गंभीर अनुशासनहीनता को औपचारिक माध्यम से आगे भेजें।",
+          "महत्वपूर्ण मामलों का तथ्यात्मक रिकॉर्ड रखें और नीति समान तथा गोपनीय रूप से लागू करें।",
+          "थकान और काम के बोझ पर नजर रखें, टीम के रुझान जांचें और प्रशिक्षण से क्षमता बढ़ाएं।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A Dispute Over Weekend Duty Allocation",
+          "hi": "सप्ताहांत ड्यूटी आवंटन पर विवाद"
+        },
+        "text": {
+          "en": "Two guards argue because one believes the other repeatedly receives preferred shifts. Their voices rise near the control room, while one post is due for relief. The supervisor first ensures the post is covered and asks both guards to pause the argument. The supervisor listens to each person separately, then checks the published roster, recent changes and approved leave records. The review shows that two changes were made to cover a colleague's medical absence, but the reason was not communicated clearly. The supervisor explains the operational reason, checks whether the rotation remains fair, and discusses the next roster with the authorised manager. The supervisor records the concern and agreed follow-up, reminds both guards to raise future questions respectfully, and does not threaten either person or promise a shift preference.",
+          "hi": "दो गार्डों में बहस होती है क्योंकि एक को लगता है कि दूसरे को बार-बार पसंदीदा शिफ्ट मिलती है। कंट्रोल रूम के पास आवाजें तेज हो जाती हैं और उसी समय एक पोस्ट पर रिलीफ देना है। सुपरवाइज़र पहले पोस्ट की कवरेज सुनिश्चित करता है और दोनों से बहस रोकने को कहता है। वह दोनों की बात अलग-अलग सुनता है, फिर जारी रोस्टर, हाल के बदलाव और स्वीकृत छुट्टी रिकॉर्ड जांचता है। समीक्षा में पता चलता है कि एक सहकर्मी की मेडिकल अनुपस्थिति के कारण दो बदलाव किए गए थे, लेकिन वजह स्पष्ट नहीं बताई गई। सुपरवाइज़र ऑपरेशनल कारण समझाता है, रोटेशन की निष्पक्षता जांचता है और अगला रोस्टर अधिकृत मैनेजर के साथ तय करता है। वह चिंता और तय फॉलो-अप दर्ज करता है, दोनों को भविष्य में सम्मान से प्रश्न उठाने की याद दिलाता है और किसी को धमकी या पसंदीदा शिफ्ट का वादा नहीं करता।"
+        }
+      },
+      "summary": {
+        "en": "Strong team leadership combines clear expectations, fair decisions, coaching, respectful conflict resolution and evidence-based performance review. Address problems early, listen to all sides, protect confidentiality and escalate serious concerns through formal channels. Support staff wellbeing and develop skills so the team can deliver reliable security service consistently.",
+        "hi": "मजबूत टीम नेतृत्व में स्पष्ट अपेक्षाएं, निष्पक्ष निर्णय, कोचिंग, सम्मानजनक विवाद समाधान और प्रमाण आधारित प्रदर्शन समीक्षा शामिल हैं। समस्याओं पर समय से ध्यान दें, सभी पक्षों को सुनें, गोपनीयता रखें और गंभीर मामलों को औपचारिक प्रक्रिया से आगे भेजें। कर्मचारियों के स्वास्थ्य और कौशल विकास का समर्थन करें ताकि टीम लगातार भरोसेमंद सुरक्षा सेवा दे सके।"
+      }
     }
   ]
 }
