@@ -252,48 +252,88 @@
     {
       "id": "fs-l4",
       "courseId": "fire-safety-001",
-      "durationMinutes": 10,
+      "durationMinutes": 20,
       "title": {
-        "en": "Evacuation and the Assembly Point",
-        "hi": "निकासी और सभा स्थल"
+        "en": "Fire Alarm Response and Emergency Procedures",
+        "hi": "फायर अलार्म पर प्रतिक्रिया और आपातकालीन प्रक्रिया"
       },
       "body": {
         "en": [
-          "When the alarm sounds, stay calm and speak in a clear, steady voice. Guide people to the nearest safe exit and tell them to leave their belongings behind. Never use lifts during a fire; use the staircase.",
-          "If there is smoke, ask people to stay low where the air is cleaner and to cover their nose with a cloth. Close doors behind you to slow the spread of fire, but do not lock them.",
-          "Take everyone to the assembly point and count the people present. Report any missing person to the fire officer. Nobody should go back inside until the fire brigade or the authorised officer declares it safe."
+          "A fire alarm is an instruction to act, not a sound to ignore. Treat every alarm as genuine until the authorised incident controller or fire service confirms otherwise. Do not assume it is a false alarm because there is no visible smoke, no smell or no obvious fire.",
+          "When you hear the alarm, stop routine work, stay calm and follow the site's emergency action plan. Use a clear, firm voice. Avoid shouting, running or creating confusion. Your calm behaviour helps visitors, staff and contractors understand that the alarm must be taken seriously.",
+          "If you see smoke, flames, sparks or another sign of fire, do not wait for a second alarm or confirmation. Activate the nearest manual call point if the alarm has not already been raised, warn people in immediate danger if it is safe, and report the exact location to the control room or emergency team.",
+          "Notify the control room, supervisor or designated fire response team using the site's communication method. Give concise facts: your name and callback number, building and floor, exact room or landmark, what you observed, whether anyone may be trapped or injured, and any immediate hazards such as gas cylinders or electrical equipment.",
+          "Call the emergency services according to the site procedure. In India, 112 is the nationwide integrated emergency number for police, fire and health response; 101 is also listed as a fire helpline on government directories. Use the number and escalation route displayed at your site, and do not assume that someone else has already called.",
+          "Do not delay evacuation or the emergency call to search for the source of the alarm. If you are assigned to check a panel or zone, do so only if trained, authorised and safe. Never enter a smoke-affected area or approach a suspected fire alone just to confirm the alarm.",
+          "Fire alarm panels may display a zone, detector, manual call point or fault indication. Read and relay the exact display to the control room or fire team. A zone indication helps responders locate the signal; it does not prove that the area is safe or that the alarm is false.",
+          "Do not silence, acknowledge, isolate, disable or reset the fire alarm system unless your role, training and site procedure specifically authorise that action. Never remove a detector, cover it, disconnect a circuit or silence an alarm to avoid inconvenience. The system must remain available to warn everyone.",
+          "Begin the evacuation or relocation action directed by the site's emergency plan. Guide people to the nearest safe exit, away from smoke and the reported fire location. Use stairs, not lifts, unless a specifically designed and authorised evacuation lift procedure is part of the building plan and directed by competent personnel.",
+          "Keep corridors, staircases, fire doors, exit routes, fire-fighting equipment and access roads clear. Do not allow people to stop for bags, phones or personal belongings. Close doors behind you where safe, but do not lock them. Never wedge open a fire door.",
+          "Give special assistance to children, older people, persons with disabilities, injured visitors and anyone unfamiliar with the building. Follow the site's assigned buddy or assisted-evacuation arrangements. Do not attempt to carry or move a person in a way that puts either of you at risk; request trained assistance.",
+          "Security staff may be assigned to guide occupants, control access, keep lifts out of use as directed, open designated gates, stop incoming visitors and keep fire appliance routes clear. Carry out only the tasks assigned in the emergency plan. Do not leave a post that is essential to safety unless directed or remaining there becomes unsafe.",
+          "At a hospital or another facility with people who cannot evacuate independently, follow the facility's specific fire response plan. Clinical staff and designated response leaders decide patient movement, clinical priorities and any medical gas actions. Security personnel must not independently disconnect oxygen, medical gas, life-support equipment or move patients without direction and appropriate training.",
+          "Meet arriving firefighters at the designated entrance if assigned. Give them the alarm location, panel information, reported hazards, people believed to be missing and actions already taken. Keep the approach road, fire hydrants, fire brigade inlets and building access points unobstructed. Follow the fire service officer's directions at the scene.",
+          "Do not re-enter the building to retrieve property, check a colleague or investigate a signal. Do not return until the fire service or the authorised incident controller formally declares the relevant area safe and gives permission. Keep occupants at the designated assembly or safe holding area.",
+          "After the immediate response, record the alarm time, displayed zone or detector, observations, calls made, instructions received, evacuation or relocation actions, injuries, damage and the names of people informed. Distinguish what you personally saw from information reported by others. Preserve relevant records and CCTV according to site policy.",
+          "If the alarm appears to be a false activation, report it and wait for authorised investigation. Do not reset the panel or return the building to normal operation on your own. A recurring alarm, system fault, damaged call point or obstructed detector must be reported promptly and handled by competent maintenance personnel.",
+          "Every security guard should know the alarm sound, manual call point locations, panel location, emergency contact numbers, primary and alternate exits, assembly point, radio channel and personal duty during an alarm. Take part in drills, learn the site's exact procedure and ask the supervisor to clarify any duty that is unclear."
         ],
         "hi": [
-          "अलार्म बजने पर शांत रहें और साफ़, स्थिर आवाज़ में बोलें। लोगों को नज़दीकी सुरक्षित निकास की ओर ले जाएं और उन्हें अपना सामान छोड़ने को कहें। आग के समय लिफ़्ट का उपयोग कभी न करें; सीढ़ियों का उपयोग करें।",
-          "यदि धुआँ है, तो लोगों से कहें कि नीचे झुककर चलें जहाँ हवा साफ़ होती है और नाक पर कपड़ा रखें। आग फैलने की गति धीमी करने के लिए अपने पीछे दरवाज़े बंद करें, लेकिन उन पर ताला न लगाएं।",
-          "सभी को सभा स्थल पर ले जाएं और मौजूद लोगों की गिनती करें। कोई लापता हो तो फ़ायर अधिकारी को बताएं। जब तक दमकल विभाग या अधिकृत अधिकारी सुरक्षित घोषित न करें, कोई भी वापस अंदर न जाए।"
+          "फायर अलार्म कार्रवाई करने का संकेत है, अनदेखा करने वाली आवाज़ नहीं। जब तक अधिकृत घटना नियंत्रक या अग्निशमन सेवा कुछ और पुष्टि न करे, हर अलार्म को वास्तविक मानें। केवल इसलिए इसे झूठा अलार्म न समझें कि धुआँ, गंध या आग दिखाई नहीं दे रही है।",
+          "अलार्म सुनते ही नियमित काम रोकें, शांत रहें और स्थल की आपातकालीन कार्ययोजना का पालन करें। स्पष्ट और दृढ़ आवाज़ में निर्देश दें। चिल्लाने, दौड़ने या भ्रम पैदा करने से बचें। आपका शांत व्यवहार आगंतुकों, कर्मचारियों और ठेकेदारों को स्थिति की गंभीरता समझने में मदद करता है।",
+          "यदि धुआँ, लपटें, चिंगारी या आग का कोई संकेत दिखे तो दूसरे अलार्म या पुष्टि की प्रतीक्षा न करें। यदि अलार्म पहले से सक्रिय नहीं है तो निकटतम मैनुअल कॉल पॉइंट सक्रिय करें, सुरक्षित होने पर तत्काल खतरे में मौजूद लोगों को चेतावनी दें और कंट्रोल रूम या आपातकालीन दल को सही स्थान बताएं।",
+          "स्थल की संचार प्रक्रिया के अनुसार कंट्रोल रूम, सुपरवाइज़र या निर्धारित अग्नि प्रतिक्रिया दल को सूचना दें। संक्षेप में सही जानकारी दें: अपना नाम और वापस संपर्क नंबर, भवन और मंज़िल, कमरा या नज़दीकी पहचान, आपने क्या देखा, कोई व्यक्ति फँसा या घायल हो सकता है या नहीं, और गैस सिलेंडर या बिजली के उपकरण जैसे तत्काल खतरे।",
+          "स्थल की प्रक्रिया के अनुसार आपातकालीन सेवाओं को कॉल करें। भारत में 112 पुलिस, अग्निशमन और स्वास्थ्य सहायता के लिए देशव्यापी एकीकृत आपातकालीन नंबर है; सरकारी निर्देशिकाओं में 101 भी फायर हेल्पलाइन के रूप में दिया गया है। अपने स्थल पर प्रदर्शित नंबर और सूचना प्रक्रिया अपनाएँ। यह न मानें कि किसी और ने पहले ही कॉल कर दिया होगा।",
+          "अलार्म का स्रोत खोजने के लिए निकासी या आपातकालीन कॉल में देरी न करें। यदि आपको पैनल या ज़ोन जाँचने की जिम्मेदारी दी गई है तो ऐसा केवल प्रशिक्षण, अनुमति और सुरक्षित परिस्थिति में करें। केवल अलार्म की पुष्टि करने के लिए धुएँ वाले क्षेत्र में या संदिग्ध आग के पास अकेले न जाएँ।",
+          "फायर अलार्म पैनल पर ज़ोन, डिटेक्टर, मैनुअल कॉल पॉइंट या सिस्टम फॉल्ट का संकेत दिख सकता है। डिस्प्ले पर जो लिखा है उसे ठीक उसी तरह पढ़कर कंट्रोल रूम या अग्नि दल को बताएं। ज़ोन का संकेत प्रतिक्रिया दल को स्थान खोजने में मदद करता है; इससे यह साबित नहीं होता कि जगह सुरक्षित है या अलार्म झूठा है।",
+          "जब तक आपकी भूमिका, प्रशिक्षण और स्थल की प्रक्रिया स्पष्ट अनुमति न दें, फायर अलार्म सिस्टम को साइलेंस, acknowledge, isolate, disable या reset न करें। असुविधा से बचने के लिए डिटेक्टर न हटाएँ, उसे ढकें नहीं, सर्किट न काटें और अलार्म बंद न करें। सिस्टम सभी को चेतावनी देने के लिए चालू रहना चाहिए।",
+          "स्थल की आपातकालीन योजना के अनुसार निकासी या सुरक्षित स्थान पर स्थानांतरण शुरू करें। लोगों को धुएँ और बताई गई आग की जगह से दूर निकटतम सुरक्षित निकास की ओर ले जाएँ। लिफ्ट के बजाय सीढ़ियों का उपयोग करें, सिवाय उस स्थिति के जब भवन योजना में विशेष रूप से बनाई गई और अधिकृत निकासी लिफ्ट प्रक्रिया हो तथा सक्षम अधिकारी उसका निर्देश दें।",
+          "गलियारे, सीढ़ियाँ, फायर डोर, निकास मार्ग, अग्निशमन उपकरण और पहुँच मार्ग खाली रखें। लोगों को बैग, फोन या निजी सामान लेने के लिए न रुकने दें। सुरक्षित हो तो अपने पीछे दरवाज़े बंद करें, लेकिन ताला न लगाएँ। फायर डोर को अटकाकर खुला न रखें।",
+          "बच्चों, बुज़ुर्गों, दिव्यांग व्यक्तियों, घायल आगंतुकों और भवन से अपरिचित लोगों को विशेष सहायता दें। स्थल की निर्धारित buddy या assisted-evacuation व्यवस्था का पालन करें। किसी व्यक्ति को ऐसे उठाने या खिसकाने का प्रयास न करें जिससे आप दोनों खतरे में पड़ें; प्रशिक्षित सहायता माँगें।",
+          "सुरक्षा कर्मियों को लोगों का मार्गदर्शन करने, प्रवेश नियंत्रित करने, निर्देशानुसार लिफ्ट का उपयोग रोकने, निर्धारित गेट खोलने, नए आगंतुकों को रोकने और दमकल वाहनों का रास्ता खाली रखने की जिम्मेदारी दी जा सकती है। आपातकालीन योजना में दिए गए काम ही करें। सुरक्षा के लिए जरूरी पोस्ट न छोड़ें, जब तक निर्देश न मिले या वहाँ रहना असुरक्षित न हो जाए।",
+          "अस्पताल या ऐसी सुविधा में जहाँ कुछ लोग स्वयं बाहर नहीं जा सकते, उस संस्थान की विशेष अग्नि प्रतिक्रिया योजना अपनाएँ। मरीजों की आवाजाही, चिकित्सकीय प्राथमिकता और मेडिकल गैस से जुड़े किसी भी निर्णय की जिम्मेदारी क्लिनिकल स्टाफ और निर्धारित प्रतिक्रिया प्रमुखों की होती है। सुरक्षा कर्मी अपने आप ऑक्सीजन, मेडिकल गैस, जीवनरक्षक उपकरण बंद न करें और निर्देश व उचित प्रशिक्षण के बिना मरीजों को न ले जाएँ।",
+          "यदि आपको जिम्मेदारी दी गई हो तो निर्धारित प्रवेश द्वार पर दमकल कर्मियों से मिलें। उन्हें अलार्म का स्थान, पैनल की जानकारी, बताए गए खतरे, लापता समझे जा रहे लोगों और अब तक की गई कार्रवाई के बारे में बताएं। पहुँच मार्ग, फायर हाइड्रेंट, फायर ब्रिगेड इनलेट और भवन के प्रवेश रास्ते खुले रखें। घटनास्थल पर अग्निशमन अधिकारी के निर्देश मानें।",
+          "सामान लेने, सहकर्मी को खोजने या संकेत की जाँच करने के लिए भवन में दोबारा प्रवेश न करें। अग्निशमन सेवा या अधिकृत घटना नियंत्रक संबंधित क्षेत्र को औपचारिक रूप से सुरक्षित घोषित करके अनुमति दे, तभी लौटें। लोगों को निर्धारित असेंबली पॉइंट या सुरक्षित प्रतीक्षा क्षेत्र में रखें।",
+          "तत्काल कार्रवाई के बाद अलार्म का समय, पैनल पर दिखा ज़ोन या डिटेक्टर, देखी गई स्थिति, किए गए कॉल, मिले निर्देश, निकासी या स्थानांतरण की कार्रवाई, चोट, नुकसान और सूचना दिए गए लोगों का रिकॉर्ड लिखें। आपने स्वयं जो देखा और दूसरों से मिली जानकारी को अलग-अलग दर्ज करें। स्थल की नीति के अनुसार संबंधित रिकॉर्ड और CCTV सुरक्षित रखें।",
+          "यदि अलार्म झूठा प्रतीत हो तो उसकी सूचना दें और अधिकृत जाँच की प्रतीक्षा करें। अपनी ओर से पैनल reset न करें और भवन को सामान्य संचालन में वापस न लाएँ। बार-बार अलार्म आना, सिस्टम फॉल्ट, खराब कॉल पॉइंट या डिटेक्टर के सामने रुकावट तुरंत रिपोर्ट करें और सक्षम रखरखाव कर्मियों से ठीक करवाएँ।",
+          "हर सुरक्षा गार्ड को अलार्म की आवाज़, मैनुअल कॉल पॉइंट का स्थान, पैनल का स्थान, आपातकालीन संपर्क नंबर, मुख्य और वैकल्पिक निकास, असेंबली पॉइंट, रेडियो चैनल और अलार्म के समय अपनी ड्यूटी पता होनी चाहिए। मॉक ड्रिल में भाग लें, स्थल की सही प्रक्रिया सीखें और कोई जिम्मेदारी स्पष्ट न हो तो सुपरवाइज़र से पूछें।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Use stairs, never lifts.",
-          "Stay low in smoke. Close doors, do not lock them.",
-          "Count people at the assembly point. Do not re-enter."
+          "Treat every fire alarm as genuine until authorised personnel confirm otherwise.",
+          "Raise the alarm, notify the control room and call emergency services without delay.",
+          "Share the exact panel zone/location and clear facts; do not investigate alone or enter smoke.",
+          "Do not silence, isolate or reset the alarm panel unless trained, authorised and instructed.",
+          "Evacuate by safe routes; keep exits, fire doors and fire appliance access clear.",
+          "Follow special site plans for hospitals and vulnerable occupants; security must not make clinical decisions.",
+          "Meet and brief firefighters if assigned; never re-enter until formally cleared.",
+          "Record times, observations, instructions and actions; report false alarms and system faults."
         ],
         "hi": [
-          "सीढ़ियों का उपयोग करें, लिफ़्ट का नहीं।",
-          "धुएँ में झुककर चलें। दरवाज़े बंद करें, ताला न लगाएं।",
-          "सभा स्थल पर गिनती करें। वापस अंदर न जाएं।"
+          "जब तक अधिकृत कर्मी पुष्टि न करें, हर फायर अलार्म को वास्तविक मानें।",
+          "बिना देरी अलार्म दें, कंट्रोल रूम को सूचना दें और आपातकालीन सेवा को कॉल करें।",
+          "पैनल का सही ज़ोन और स्पष्ट तथ्य बताएं; अकेले जाँच करने या धुएँ में जाने से बचें।",
+          "प्रशिक्षण, अनुमति और निर्देश के बिना अलार्म पैनल को साइलेंस, isolate या reset न करें।",
+          "सुरक्षित मार्ग से निकासी कराएँ; निकास, फायर डोर और दमकल वाहनों का रास्ता खुला रखें।",
+          "अस्पताल और कमजोर व्यक्तियों के लिए विशेष योजना अपनाएँ; सुरक्षा कर्मी चिकित्सकीय निर्णय न लें।",
+          "निर्देश मिलने पर दमकल कर्मियों को जानकारी दें; औपचारिक अनुमति से पहले वापस प्रवेश न करें।",
+          "समय, निरीक्षण, निर्देश और कार्रवाई दर्ज करें; झूठे अलार्म और सिस्टम खराबी की रिपोर्ट करें।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "Alarm during office hours",
-          "hi": "ऑफ़िस समय में अलार्म"
+          "en": "Smoke detector activates on the second floor",
+          "hi": "दूसरी मंज़िल पर स्मोक डिटेक्टर सक्रिय"
         },
         "text": {
-          "en": "The fire alarm rings at 11 a.m. and visitors are waiting in the lobby. You ask them to follow you calmly, lead them to the assembly point through the staircase and count them with the reception list. One visitor is missing, so you immediately tell the fire officer where he was last seen.",
-          "hi": "सुबह 11 बजे फ़ायर अलार्म बजता है और लॉबी में आगंतुक इंतज़ार कर रहे हैं। आप उनसे शांति से साथ चलने को कहते हैं, सीढ़ियों से उन्हें सभा स्थल तक ले जाते हैं और रिसेप्शन की सूची से गिनती करते हैं। एक आगंतुक कम है, इसलिए आप तुरंत फ़ायर अधिकारी को बताते हैं कि उसे आख़िरी बार कहाँ देखा गया था।"
+          "en": "The control room receives a fire alarm showing a detector on the second floor. You treat it as a real emergency, inform the supervisor and call the designated emergency response number. You relay the exact zone shown on the panel. From a safe location, you guide occupants away from the affected area using the designated exit and keep the fire access gate clear. You do not silence or reset the panel and do not enter the smoke-affected corridor. When firefighters arrive, you brief them on the panel indication and reported observations. You record the timeline and actions after the incident controller gives further instructions.",
+          "hi": "कंट्रोल रूम को दूसरी मंज़िल के स्मोक डिटेक्टर का फायर अलार्म मिलता है। आप इसे वास्तविक आपातस्थिति मानते हैं, सुपरवाइज़र को सूचना देते हैं और निर्धारित आपातकालीन नंबर पर कॉल करते हैं। पैनल पर दिखा सही ज़ोन बताते हैं। सुरक्षित स्थान से लोगों को निर्धारित निकास द्वारा प्रभावित क्षेत्र से दूर ले जाते हैं और दमकल के प्रवेश द्वार का रास्ता खाली रखते हैं। आप पैनल को साइलेंस या reset नहीं करते और धुएँ वाले गलियारे में प्रवेश नहीं करते। दमकल कर्मियों के आने पर पैनल का संकेत और मिली जानकारी उन्हें बताते हैं। घटना नियंत्रक के आगे के निर्देश मिलने के बाद समय और कार्रवाई का रिकॉर्ड बनाते हैं।"
         }
       },
       "summary": {
-        "en": "A calm guard saves lives. Guide people out by the stairs, count them at the assembly point and never re-enter.",
-        "hi": "शांत गार्ड जान बचाता है। लोगों को सीढ़ियों से बाहर निकालें, सभा स्थल पर गिनती करें और कभी वापस अंदर न जाएं।"
+        "en": "A fire alarm demands prompt, organised action. Raise the alarm, communicate the exact location, follow the site's emergency plan and protect escape routes. Do not tamper with the panel, investigate unsafe areas or re-enter before formal clearance.",
+        "hi": "फायर अलार्म पर तुरंत और व्यवस्थित कार्रवाई जरूरी है। अलार्म दें, सही स्थान की जानकारी पहुँचाएँ, स्थल की आपातकालीन योजना अपनाएँ और निकास मार्ग सुरक्षित रखें। पैनल से छेड़छाड़ न करें, असुरक्षित जगह की जाँच न करें और औपचारिक अनुमति से पहले वापस प्रवेश न करें।"
       }
     },
     {
