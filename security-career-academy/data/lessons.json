@@ -1,0 +1,446 @@
+{
+  "lessons": [
+    {
+      "id": "fs-l1",
+      "courseId": "fire-safety-001",
+      "durationMinutes": 8,
+      "title": { "en": "Understanding Fire: The Fire Triangle", "hi": "आग को समझना: अग्नि त्रिभुज" },
+      "body": {
+        "en": [
+          "Fire is a chemical reaction that needs three things at the same time: heat, fuel and oxygen. Together they are called the fire triangle.",
+          "Heat starts the fire, for example a spark, a hot surface or a short circuit. Fuel is anything that can burn, such as paper, wood, cloth, oil or gas. Oxygen is already present in normal air.",
+          "If you remove any one side of the triangle, the fire goes out. Cooling removes heat, closing a gas valve removes fuel, and covering the fire with a fire blanket or CO₂ removes oxygen."
+        ],
+        "hi": [
+          "आग एक रासायनिक अभिक्रिया है जिसके लिए तीन चीज़ें एक साथ चाहिए: ऊष्मा, ईंधन और ऑक्सीजन। इन्हें मिलाकर अग्नि त्रिभुज कहा जाता है।",
+          "ऊष्मा से आग शुरू होती है, जैसे चिंगारी, गर्म सतह या शॉर्ट सर्किट। ईंधन वह हर चीज़ है जो जल सकती है, जैसे कागज़, लकड़ी, कपड़ा, तेल या गैस। सामान्य हवा में ऑक्सीजन पहले से मौजूद रहती है।",
+          "त्रिभुज की कोई भी एक भुजा हटा देने पर आग बुझ जाती है। ठंडा करने से ऊष्मा हटती है, गैस का वाल्व बंद करने से ईंधन हटता है, और फ़ायर ब्लैंकेट या CO₂ से ढकने पर ऑक्सीजन हट जाती है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Fire needs heat, fuel and oxygen together.",
+          "Removing any one of the three stops the fire.",
+          "Many fires start from electrical faults, cooking or careless smoking."
+        ],
+        "hi": [
+          "आग के लिए ऊष्मा, ईंधन और ऑक्सीजन तीनों एक साथ चाहिए।",
+          "तीनों में से कोई एक हटाने पर आग रुक जाती है।",
+          "कई आग बिजली की खराबी, खाना पकाने या लापरवाही से धूम्रपान के कारण लगती हैं।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Burning smell in the store room", "hi": "स्टोर रूम में जलने की गंध" },
+        "text": {
+          "en": "During night patrol you notice a burning plastic smell near a switchboard in the store room. There is no flame yet, but the wire is hot. You switch off the supply from the main switch if it is safe, move cartons away from the board and inform your supervisor at once. You removed heat and fuel before a fire could begin.",
+          "hi": "रात की गश्त में आपको स्टोर रूम के स्विचबोर्ड के पास प्लास्टिक जलने की गंध आती है। अभी लपटें नहीं हैं, पर तार गर्म है। सुरक्षित होने पर आप मुख्य स्विच से बिजली बंद करते हैं, गत्ते के डिब्बे बोर्ड से दूर हटाते हैं और तुरंत सुपरवाइज़र को सूचित करते हैं। आपने आग शुरू होने से पहले ही ऊष्मा और ईंधन को हटा दिया।"
+        }
+      },
+      "summary": {
+        "en": "Fire needs heat, fuel and oxygen. A guard who spots and removes one of them early can prevent a major fire.",
+        "hi": "आग को ऊष्मा, ईंधन और ऑक्सीजन चाहिए। जो गार्ड इनमें से किसी एक को समय रहते पहचानकर हटा दे, वह बड़ी आग रोक सकता है।"
+      }
+    },
+    {
+      "id": "fs-l2",
+      "courseId": "fire-safety-001",
+      "durationMinutes": 9,
+      "title": { "en": "Classes of Fire and Fire Extinguishers", "hi": "आग के प्रकार और अग्निशामक यंत्र" },
+      "body": {
+        "en": [
+          "Fires are grouped into classes according to what is burning. Using the wrong extinguisher can make a fire worse, so every guard must know the basic classes.",
+          "Class A: ordinary materials such as wood, paper and cloth. Class B: flammable liquids such as petrol, diesel and paint. Class C: flammable gases such as LPG. Class D: metals. Electrical fires: live equipment and wiring.",
+          "Water suits Class A fires only. Foam works on Class A and B. CO₂ is preferred for electrical equipment and small liquid fires. ABC dry powder is a general-purpose choice. Never use water on an electrical fire or an oil fire."
+        ],
+        "hi": [
+          "आग को इस आधार पर वर्गों में बाँटा जाता है कि क्या जल रहा है। गलत अग्निशामक इस्तेमाल करने से आग और बढ़ सकती है, इसलिए हर गार्ड को बुनियादी वर्ग पता होने चाहिए।",
+          "वर्ग A: लकड़ी, कागज़ और कपड़े जैसी सामान्य वस्तुएं। वर्ग B: पेट्रोल, डीज़ल और पेंट जैसे ज्वलनशील तरल। वर्ग C: एलपीजी जैसी ज्वलनशील गैसें। वर्ग D: धातुएं। बिजली की आग: चालू उपकरण और वायरिंग।",
+          "पानी केवल वर्ग A की आग के लिए उपयुक्त है। फ़ोम वर्ग A और B पर काम करता है। बिजली के उपकरण और छोटी तरल आग के लिए CO₂ बेहतर है। ABC ड्राई पाउडर एक सामान्य उपयोग का विकल्प है। बिजली या तेल की आग पर कभी पानी न डालें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Match the extinguisher to the class of fire.",
+          "CO₂ is safe for electrical equipment.",
+          "Never throw water on an electrical or oil fire."
+        ],
+        "hi": [
+          "आग के वर्ग के अनुसार अग्निशामक चुनें।",
+          "बिजली के उपकरणों के लिए CO₂ सुरक्षित है।",
+          "बिजली या तेल की आग पर कभी पानी न डालें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Fire in the server room", "hi": "सर्वर रूम में आग" },
+        "text": {
+          "en": "A small fire starts in a power socket of the server room. A water extinguisher is nearest, but a CO₂ extinguisher is two doors away. You choose the CO₂ extinguisher because water on live electrical equipment can cause shock and spread the fire.",
+          "hi": "सर्वर रूम के एक पावर सॉकेट में छोटी आग लग जाती है। सबसे नज़दीक पानी वाला अग्निशामक है, पर CO₂ वाला दो दरवाज़े दूर है। आप CO₂ अग्निशामक चुनते हैं, क्योंकि चालू बिजली उपकरण पर पानी डालने से करंट लग सकता है और आग फैल सकती है।"
+        }
+      },
+      "summary": {
+        "en": "Know the class of fire first, then pick the right extinguisher. The wrong choice can be dangerous.",
+        "hi": "पहले आग का वर्ग पहचानें, फिर सही अग्निशामक चुनें। गलत चुनाव खतरनाक हो सकता है।"
+      }
+    },
+    {
+      "id": "fs-l3",
+      "courseId": "fire-safety-001",
+      "durationMinutes": 8,
+      "title": { "en": "Using an Extinguisher: The PASS Method", "hi": "अग्निशामक का उपयोग: PASS विधि" },
+      "body": {
+        "en": [
+          "Use an extinguisher only on a small fire that has just started, and only if you have a clear exit behind you. If the fire is larger than a dustbin or the room is filling with smoke, leave and raise the alarm.",
+          "PASS stands for Pull, Aim, Squeeze, Sweep. Pull the safety pin. Aim the nozzle at the base of the fire, not at the flames. Squeeze the handle. Sweep the nozzle from side to side until the fire is out.",
+          "Stand about two to three metres away and keep your back towards your escape route. Even after the flames disappear, watch the spot in case the fire starts again, and report the use of the extinguisher so it can be refilled."
+        ],
+        "hi": [
+          "अग्निशामक का उपयोग केवल उस छोटी आग पर करें जो अभी शुरू हुई हो, और केवल तब जब आपके पीछे निकलने का साफ़ रास्ता हो। अगर आग कूड़ेदान से बड़ी है या कमरे में धुआँ भर रहा है, तो वहाँ से निकलें और अलार्म बजाएं।",
+          "PASS का मतलब है: खींचें (Pull), निशाना लगाएं (Aim), दबाएं (Squeeze), घुमाएं (Sweep)। सेफ़्टी पिन खींचें। नोज़ल का निशाना लपटों पर नहीं, आग की जड़ पर लगाएं। हैंडल दबाएं। आग बुझने तक नोज़ल को दाएँ-बाएँ घुमाते रहें।",
+          "लगभग दो से तीन मीटर दूर खड़े हों और पीठ अपने भागने के रास्ते की ओर रखें। लपटें बुझने के बाद भी उस जगह पर नज़र रखें कि आग दोबारा न भड़के, और अग्निशामक के उपयोग की सूचना दें ताकि उसे दोबारा भरा जा सके।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Pull, Aim, Squeeze, Sweep.",
+          "Aim at the base of the fire.",
+          "Always keep an exit behind you. Do not fight a large fire."
+        ],
+        "hi": [
+          "खींचें, निशाना लगाएं, दबाएं, घुमाएं।",
+          "आग की जड़ पर निशाना लगाएं।",
+          "हमेशा पीछे निकास रखें। बड़ी आग से न लड़ें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Fire in a lobby dustbin", "hi": "लॉबी के कूड़ेदान में आग" },
+        "text": {
+          "en": "A discarded cigarette sets a lobby dustbin on fire. The flames are small and the exit is behind you. You pull the pin, aim at the base, squeeze and sweep. The fire goes out in seconds. You then inform your supervisor and note the incident in the register.",
+          "hi": "फेंकी हुई सिगरेट से लॉबी के कूड़ेदान में आग लग जाती है। लपटें छोटी हैं और आपके पीछे निकास है। आप पिन खींचते हैं, जड़ पर निशाना लगाते हैं, हैंडल दबाते हैं और घुमाते हैं। आग कुछ सेकंड में बुझ जाती है। इसके बाद आप सुपरवाइज़र को बताते हैं और घटना रजिस्टर में दर्ज करते हैं।"
+        }
+      },
+      "summary": {
+        "en": "PASS works on small fires only. Aim low, stay at a safe distance and never block your own escape.",
+        "hi": "PASS केवल छोटी आग पर काम करता है। नीचे निशाना लगाएं, सुरक्षित दूरी रखें और अपना निकलने का रास्ता कभी बंद न होने दें।"
+      }
+    },
+    {
+      "id": "fs-l4",
+      "courseId": "fire-safety-001",
+      "durationMinutes": 10,
+      "title": { "en": "Evacuation and the Assembly Point", "hi": "निकासी और सभा स्थल" },
+      "body": {
+        "en": [
+          "When the alarm sounds, stay calm and speak in a clear, steady voice. Guide people to the nearest safe exit and tell them to leave their belongings behind. Never use lifts during a fire; use the staircase.",
+          "If there is smoke, ask people to stay low where the air is cleaner and to cover their nose with a cloth. Close doors behind you to slow the spread of fire, but do not lock them.",
+          "Take everyone to the assembly point and count the people present. Report any missing person to the fire officer. Nobody should go back inside until the fire brigade or the authorised officer declares it safe."
+        ],
+        "hi": [
+          "अलार्म बजने पर शांत रहें और साफ़, स्थिर आवाज़ में बोलें। लोगों को नज़दीकी सुरक्षित निकास की ओर ले जाएं और उन्हें अपना सामान छोड़ने को कहें। आग के समय लिफ़्ट का उपयोग कभी न करें; सीढ़ियों का उपयोग करें।",
+          "यदि धुआँ है, तो लोगों से कहें कि नीचे झुककर चलें जहाँ हवा साफ़ होती है और नाक पर कपड़ा रखें। आग फैलने की गति धीमी करने के लिए अपने पीछे दरवाज़े बंद करें, लेकिन उन पर ताला न लगाएं।",
+          "सभी को सभा स्थल पर ले जाएं और मौजूद लोगों की गिनती करें। कोई लापता हो तो फ़ायर अधिकारी को बताएं। जब तक दमकल विभाग या अधिकृत अधिकारी सुरक्षित घोषित न करें, कोई भी वापस अंदर न जाए।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Use stairs, never lifts.",
+          "Stay low in smoke. Close doors, do not lock them.",
+          "Count people at the assembly point. Do not re-enter."
+        ],
+        "hi": [
+          "सीढ़ियों का उपयोग करें, लिफ़्ट का नहीं।",
+          "धुएँ में झुककर चलें। दरवाज़े बंद करें, ताला न लगाएं।",
+          "सभा स्थल पर गिनती करें। वापस अंदर न जाएं।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Alarm during office hours", "hi": "ऑफ़िस समय में अलार्म" },
+        "text": {
+          "en": "The fire alarm rings at 11 a.m. and visitors are waiting in the lobby. You ask them to follow you calmly, lead them to the assembly point through the staircase and count them with the reception list. One visitor is missing, so you immediately tell the fire officer where he was last seen.",
+          "hi": "सुबह 11 बजे फ़ायर अलार्म बजता है और लॉबी में आगंतुक इंतज़ार कर रहे हैं। आप उनसे शांति से साथ चलने को कहते हैं, सीढ़ियों से उन्हें सभा स्थल तक ले जाते हैं और रिसेप्शन की सूची से गिनती करते हैं। एक आगंतुक कम है, इसलिए आप तुरंत फ़ायर अधिकारी को बताते हैं कि उसे आख़िरी बार कहाँ देखा गया था।"
+        }
+      },
+      "summary": {
+        "en": "A calm guard saves lives. Guide people out by the stairs, count them at the assembly point and never re-enter.",
+        "hi": "शांत गार्ड जान बचाता है। लोगों को सीढ़ियों से बाहर निकालें, सभा स्थल पर गिनती करें और कभी वापस अंदर न जाएं।"
+      }
+    },
+    {
+      "id": "fs-l5",
+      "courseId": "fire-safety-001",
+      "durationMinutes": 7,
+      "title": { "en": "Raising the Alarm and Reporting", "hi": "अलार्म बजाना और सूचना देना" },
+      "body": {
+        "en": [
+          "The first action in any fire is to raise the alarm. Press the nearest manual call point and shout a warning so that nobody is left unaware.",
+          "Call the fire brigade on 101 (112 also works across India). Clearly state the full address, a nearby landmark, what is burning and your name. Do not hang up until the operator ends the call.",
+          "Inform your supervisor and keep the road and gate clear so fire engines can enter. Afterwards write the time, place, action taken and people informed in the register."
+        ],
+        "hi": [
+          "किसी भी आग में पहली कार्रवाई अलार्म बजाना है। सबसे नज़दीकी मैनुअल कॉल पॉइंट दबाएं और ज़ोर से चेतावनी दें ताकि कोई अनजान न रहे।",
+          "दमकल विभाग को 101 पर कॉल करें (पूरे भारत में 112 भी काम करता है)। पूरा पता, पास का कोई प्रसिद्ध स्थान, क्या जल रहा है और अपना नाम साफ़ बताएं। जब तक ऑपरेटर कॉल समाप्त न करे, फ़ोन न रखें।",
+          "सुपरवाइज़र को सूचित करें और सड़क व गेट खाली रखें ताकि दमकल गाड़ियाँ अंदर आ सकें। बाद में समय, स्थान, की गई कार्रवाई और सूचित किए गए लोगों को रजिस्टर में लिखें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Raise the alarm first.",
+          "Call 101 and give address, landmark and what is burning.",
+          "Keep access clear for fire engines and record the incident."
+        ],
+        "hi": [
+          "सबसे पहले अलार्म बजाएं।",
+          "101 पर कॉल करें और पता, पास का स्थान और क्या जल रहा है, बताएं।",
+          "दमकल गाड़ियों के लिए रास्ता खाली रखें और घटना दर्ज करें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Calling the fire brigade", "hi": "दमकल को कॉल करना" },
+        "text": {
+          "en": "Smoke is coming out of a first-floor window. You press the alarm, call 101 and say: \"Fire at Sunrise Complex, near the bus stop. First floor is burning.\" Then you open the main gate wide and stand there to guide the fire engine inside.",
+          "hi": "पहली मंज़िल की खिड़की से धुआँ निकल रहा है। आप अलार्म दबाते हैं, 101 पर कॉल करते हैं और कहते हैं: \"सनराइज़ कॉम्प्लेक्स, बस स्टॉप के पास, आग लगी है। पहली मंज़िल जल रही है।\" फिर आप मुख्य गेट पूरा खोलकर वहीं खड़े हो जाते हैं ताकि दमकल गाड़ी को अंदर पहुँचा सकें।"
+        }
+      },
+      "summary": {
+        "en": "Alarm first, call 101 with clear details, clear the way for the fire engine and record everything.",
+        "hi": "पहले अलार्म, फिर साफ़ जानकारी के साथ 101 पर कॉल, दमकल के लिए रास्ता साफ़ और सब कुछ दर्ज करें।"
+      }
+    },
+    {
+      "id": "gb-l1",
+      "courseId": "guard-basics-001",
+      "durationMinutes": 10,
+      "title": { "en": "Role and Responsibilities of a Security Guard", "hi": "सिक्योरिटी गार्ड की भूमिका और ज़िम्मेदारियाँ" },
+      "body": {
+        "en": [
+          "A security guard protects people, property and information. The guard is the first person a visitor meets, so appearance, behaviour and communication reflect the whole organisation.",
+          "Core duties include controlling entry and exit, patrolling, watching for unusual activity, reporting incidents and helping in emergencies. A guard observes and reports; a guard does not take the law into his own hands."
+        ],
+        "hi": [
+          "सिक्योरिटी गार्ड लोगों, संपत्ति और जानकारी की रक्षा करता है। आगंतुक सबसे पहले गार्ड से मिलता है, इसलिए उसका पहनावा, व्यवहार और बातचीत पूरे संस्थान की छवि दिखाती है।",
+          "मुख्य कर्तव्यों में प्रवेश और निकास पर नियंत्रण, गश्त, असामान्य गतिविधि पर नज़र, घटनाओं की रिपोर्टिंग और आपात स्थिति में सहायता शामिल हैं। गार्ड निरीक्षण और रिपोर्ट करता है; वह कानून अपने हाथ में नहीं लेता।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Be punctual, neat and alert on duty.",
+          "Observe, record and report. Do not use force.",
+          "Treat every visitor with respect."
+        ],
+        "hi": [
+          "ड्यूटी पर समय के पाबंद, साफ़-सुथरे और सतर्क रहें।",
+          "देखें, दर्ज करें और रिपोर्ट करें। बल प्रयोग न करें।",
+          "हर आगंतुक से सम्मान से पेश आएं।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "An argument at the gate", "hi": "गेट पर बहस" },
+        "text": {
+          "en": "Two drivers start shouting at the gate over parking. You stay calm, ask them to move their vehicles aside and call your supervisor. You do not take sides and you write the incident in the register.",
+          "hi": "पार्किंग को लेकर दो ड्राइवर गेट पर चिल्लाने लगते हैं। आप शांत रहते हैं, उनसे गाड़ियाँ किनारे करने को कहते हैं और सुपरवाइज़र को बुलाते हैं। आप किसी का पक्ष नहीं लेते और घटना रजिस्टर में लिखते हैं।"
+        }
+      },
+      "summary": {
+        "en": "A guard protects, observes and reports with discipline and politeness.",
+        "hi": "गार्ड अनुशासन और विनम्रता के साथ रक्षा करता है, निरीक्षण करता है और रिपोर्ट करता है।"
+      }
+    },
+    {
+      "id": "gb-l2",
+      "courseId": "guard-basics-001",
+      "durationMinutes": 12,
+      "title": { "en": "Gate Duty: Visitor Checking and Register", "hi": "गेट ड्यूटी: आगंतुक जाँच और रजिस्टर" },
+      "body": {
+        "en": [
+          "Every visitor must be asked for the purpose of the visit, the person to be met and a valid photo identity. Confirm with the host before allowing entry and issue a visitor pass.",
+          "Record the name, time in, time out, vehicle number and the person visited in the register. Neat and truthful entries are legal records and may be needed later."
+        ],
+        "hi": [
+          "हर आगंतुक से मिलने का उद्देश्य, जिससे मिलना है उसका नाम और वैध फ़ोटो पहचान पत्र माँगें। प्रवेश देने से पहले संबंधित व्यक्ति से पुष्टि करें और विज़िटर पास जारी करें।",
+          "रजिस्टर में नाम, प्रवेश का समय, निकलने का समय, वाहन नंबर और जिससे मिलने आए हैं उसका नाम दर्ज करें। साफ़ और सच्ची प्रविष्टियाँ कानूनी रिकॉर्ड होती हैं और बाद में काम आ सकती हैं।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Ask purpose, host and ID for every visitor.",
+          "Confirm with the host before entry.",
+          "Fill the register at the time, not later."
+        ],
+        "hi": [
+          "हर आगंतुक से उद्देश्य, मेज़बान और पहचान पत्र पूछें।",
+          "प्रवेश से पहले मेज़बान से पुष्टि करें।",
+          "रजिस्टर उसी समय भरें, बाद में नहीं।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "A delivery person without an ID", "hi": "बिना पहचान पत्र वाला डिलीवरी व्यक्ति" },
+        "text": {
+          "en": "A delivery person has no ID card. You politely explain the rule, call the resident for approval and keep the parcel at the gate desk if the resident agrees. You note this in the register.",
+          "hi": "एक डिलीवरी व्यक्ति के पास पहचान पत्र नहीं है। आप विनम्रता से नियम समझाते हैं, निवासी से अनुमति के लिए फ़ोन करते हैं और निवासी की सहमति पर पार्सल गेट डेस्क पर रखवाते हैं। आप यह रजिस्टर में लिखते हैं।"
+        }
+      },
+      "summary": {
+        "en": "Check, confirm, issue a pass and record. The same rule applies to everybody.",
+        "hi": "जाँचें, पुष्टि करें, पास दें और दर्ज करें। यही नियम सब पर लागू होता है।"
+      }
+    },
+    {
+      "id": "gb-l3",
+      "courseId": "guard-basics-001",
+      "durationMinutes": 10,
+      "title": { "en": "Patrolling and Observation", "hi": "गश्त और निरीक्षण" },
+      "body": {
+        "en": [
+          "A good patrol is irregular in timing and thorough in coverage. Check doors, windows, locks, lights, fire equipment and any unusual objects or people.",
+          "Use your eyes, ears and nose. Unfamiliar sounds, smells or vehicles can be early warnings. Always carry a torch and a whistle or radio, and report anything suspicious without confronting alone."
+        ],
+        "hi": [
+          "अच्छी गश्त समय में अनियमित और क्षेत्र में पूरी होती है। दरवाज़े, खिड़कियाँ, ताले, बत्तियाँ, अग्नि उपकरण और कोई भी असामान्य वस्तु या व्यक्ति जाँचें।",
+          "अपनी आँख, कान और नाक का उपयोग करें। अजीब आवाज़ें, गंध या अनजान वाहन शुरुआती चेतावनी हो सकते हैं। हमेशा टॉर्च और सीटी या वायरलेस साथ रखें, और संदिग्ध बात की सूचना दें, अकेले सामना न करें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Vary your patrol timing.",
+          "Check locks, lights and fire equipment.",
+          "Report suspicious activity. Do not confront alone."
+        ],
+        "hi": [
+          "गश्त का समय बदलते रहें।",
+          "ताले, बत्तियाँ और अग्नि उपकरण जाँचें।",
+          "संदिग्ध गतिविधि की सूचना दें। अकेले सामना न करें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "An unlocked door at night", "hi": "रात में खुला दरवाज़ा" },
+        "text": {
+          "en": "At 2 a.m. you find a back door unlocked. You do not enter alone. You inform the control room, wait for a colleague and then check the area together before locking the door and recording the time.",
+          "hi": "रात 2 बजे आपको पीछे का दरवाज़ा खुला मिलता है। आप अकेले अंदर नहीं जाते। आप कंट्रोल रूम को सूचित करते हैं, साथी का इंतज़ार करते हैं और फिर साथ मिलकर क्षेत्र जाँचते हैं, उसके बाद दरवाज़ा बंद करके समय दर्ज करते हैं।"
+        }
+      },
+      "summary": {
+        "en": "Patrol with purpose, observe closely and call for help early.",
+        "hi": "उद्देश्य के साथ गश्त करें, ध्यान से देखें और मदद जल्दी बुलाएं।"
+      }
+    },
+    {
+      "id": "ip-l1",
+      "courseId": "interview-prep-001",
+      "durationMinutes": 10,
+      "title": { "en": "Tell Me About Yourself: The Most Common Question", "hi": "\"अपने बारे में बताइए\": सबसे आम सवाल" },
+      "body": {
+        "en": [
+          "Almost every interview starts with this question. Use a simple structure: who you are, what experience you have and why you are suitable for this job.",
+          "Keep your answer between 45 and 60 seconds. Speak slowly, look at the interviewer and avoid unnecessary personal details. End with a positive line about your wish to work and grow."
+        ],
+        "hi": [
+          "लगभग हर इंटरव्यू इसी सवाल से शुरू होता है। एक सरल ढाँचा अपनाएं: आप कौन हैं, आपके पास क्या अनुभव है और आप इस नौकरी के लिए क्यों उपयुक्त हैं।",
+          "उत्तर 45 से 60 सेकंड में पूरा करें। धीरे बोलें, इंटरव्यू लेने वाले की ओर देखें और अनावश्यक निजी बातों से बचें। काम करने और आगे बढ़ने की इच्छा की सकारात्मक पंक्ति से समाप्त करें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Structure: who you are, experience, why suitable.",
+          "Keep it between 45 and 60 seconds.",
+          "Stay positive and honest."
+        ],
+        "hi": [
+          "ढाँचा: आप कौन हैं, अनुभव, उपयुक्तता।",
+          "उत्तर 45 से 60 सेकंड का रखें।",
+          "सकारात्मक और ईमानदार रहें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "A sample answer", "hi": "एक नमूना उत्तर" },
+        "text": {
+          "en": "\"My name is Ramesh Kumar. I have three years of experience as a guard in a residential society, where I handled gate duty and night patrols. I am disciplined, punctual and alert, and I would like to grow into a supervisor role with your company.\"",
+          "hi": "\"मेरा नाम रमेश कुमार है। मुझे एक आवासीय सोसायटी में गार्ड के रूप में तीन साल का अनुभव है, जहाँ मैंने गेट ड्यूटी और रात की गश्त संभाली। मैं अनुशासित, समय का पाबंद और सतर्क हूँ, और आपकी कंपनी में आगे चलकर सुपरवाइज़र बनना चाहता हूँ।\""
+        }
+      },
+      "summary": {
+        "en": "A short, clear and honest introduction creates a strong first impression.",
+        "hi": "छोटा, स्पष्ट और ईमानदार परिचय पहली छाप मज़बूत बनाता है।"
+      }
+    },
+    {
+      "id": "ip-l2",
+      "courseId": "interview-prep-001",
+      "durationMinutes": 8,
+      "title": { "en": "Grooming, Punctuality and Body Language", "hi": "पहनावा, समय की पाबंदी और हाव-भाव" },
+      "body": {
+        "en": [
+          "Arrive 15 minutes early in clean, ironed clothes with polished shoes. Carry your documents in a neat folder. Punctuality itself shows that you can be trusted with duty timings.",
+          "Greet with a smile, sit upright and keep your hands relaxed. Do not check your phone. Listen fully before answering and say thank you at the end."
+        ],
+        "hi": [
+          "साफ़, इस्त्री किए कपड़ों और पॉलिश किए जूतों में 15 मिनट पहले पहुँचें। अपने दस्तावेज़ साफ़ फ़ाइल में रखें। समय की पाबंदी ही दिखाती है कि ड्यूटी के समय में आप पर भरोसा किया जा सकता है।",
+          "मुस्कुराकर अभिवादन करें, सीधे बैठें और हाथ सहज रखें। फ़ोन न देखें। जवाब देने से पहले पूरी बात सुनें और अंत में धन्यवाद कहें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Reach 15 minutes early.",
+          "Neat uniform-style clothing and a document folder.",
+          "Smile, sit upright and listen carefully."
+        ],
+        "hi": [
+          "15 मिनट पहले पहुँचें।",
+          "साफ़ वर्दी जैसा पहनावा और दस्तावेज़ों की फ़ाइल।",
+          "मुस्कुराएं, सीधे बैठें और ध्यान से सुनें।"
+        ]
+      },
+      "scenario": {
+        "title": { "en": "Two candidates, one result", "hi": "दो उम्मीदवार, एक नतीजा" },
+        "text": {
+          "en": "Two candidates have the same experience. One arrives late in crumpled clothes and keeps looking at his phone. The other arrives early, neat and attentive. The interviewer selects the second candidate.",
+          "hi": "दो उम्मीदवारों का अनुभव एक जैसा है। एक देर से, सिलवटों वाले कपड़ों में आता है और बार-बार फ़ोन देखता है। दूसरा समय से पहले, साफ़-सुथरा और ध्यान देने वाला है। इंटरव्यू लेने वाला दूसरे उम्मीदवार को चुनता है।"
+        }
+      },
+      "summary": {
+        "en": "Before you speak, your appearance and manner have already spoken for you.",
+        "hi": "आपके बोलने से पहले ही आपका पहनावा और व्यवहार बहुत कुछ कह देता है।"
+      }
+    },
+    {
+      "id": "sv-l1",
+      "courseId": "supervisor-001",
+      "durationMinutes": 15,
+      "status": "coming-soon",
+      "title": { "en": "Duties of a Security Supervisor", "hi": "सिक्योरिटी सुपरवाइज़र के कर्तव्य" }
+    },
+    {
+      "id": "sv-l2",
+      "courseId": "supervisor-001",
+      "durationMinutes": 15,
+      "status": "coming-soon",
+      "title": { "en": "Shift Handover and Incident Reporting", "hi": "शिफ्ट हैंडओवर और घटना रिपोर्टिंग" }
+    },
+    {
+      "id": "es-l1",
+      "courseId": "english-speaking-001",
+      "durationMinutes": 10,
+      "status": "coming-soon",
+      "title": { "en": "Greeting Visitors Politely", "hi": "आगंतुकों का विनम्र अभिवादन" }
+    },
+    {
+      "id": "es-l2",
+      "courseId": "english-speaking-001",
+      "durationMinutes": 10,
+      "status": "coming-soon",
+      "title": { "en": "Useful Phrases at the Gate", "hi": "गेट पर काम आने वाले वाक्य" }
+    },
+    {
+      "id": "fa-l1",
+      "courseId": "first-aid-001",
+      "durationMinutes": 12,
+      "status": "coming-soon",
+      "title": { "en": "Checking a Person in an Emergency", "hi": "आपात स्थिति में व्यक्ति की जाँच" }
+    },
+    {
+      "id": "fa-l2",
+      "courseId": "first-aid-001",
+      "durationMinutes": 12,
+      "status": "coming-soon",
+      "title": { "en": "Treating Cuts, Burns and Fainting", "hi": "कटने, जलने और बेहोशी का उपचार" }
+    }
+  ]
+}

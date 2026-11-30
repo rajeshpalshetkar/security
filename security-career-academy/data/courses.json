@@ -1,0 +1,136 @@
+{
+  "courses": [
+    {
+      "id": "fire-safety-001",
+      "category": "fire-safety",
+      "level": "beginner",
+      "durationMinutes": 45,
+      "featured": true,
+      "icon": "flame",
+      "gradient": ["#C2410C", "#F28C3A"],
+      "quizId": "quiz-fire-safety",
+      "title": { "en": "Fire Safety Basics", "hi": "अग्नि सुरक्षा की मूल बातें" },
+      "description": {
+        "en": "Learn basic fire safety procedures: how fire starts, which extinguisher to use, how to evacuate people and how to raise the alarm.",
+        "hi": "अग्नि सुरक्षा की मूल प्रक्रियाएं सीखें: आग कैसे लगती है, कौन सा अग्निशामक इस्तेमाल करें, लोगों को सुरक्षित कैसे निकालें और अलार्म कैसे बजाएं।"
+      },
+      "chapters": [
+        {
+          "id": "fs-ch1",
+          "title": { "en": "Chapter 1: Understanding Fire", "hi": "अध्याय 1: आग को समझना" },
+          "lessons": ["fs-l1", "fs-l2"]
+        },
+        {
+          "id": "fs-ch2",
+          "title": { "en": "Chapter 2: Responding to Fire", "hi": "अध्याय 2: आग पर कार्रवाई" },
+          "lessons": ["fs-l3", "fs-l4", "fs-l5"]
+        }
+      ]
+    },
+    {
+      "id": "guard-basics-001",
+      "category": "security-guard",
+      "level": "beginner",
+      "durationMinutes": 35,
+      "featured": true,
+      "icon": "shield-check",
+      "gradient": ["#123B73", "#2F6BB5"],
+      "title": { "en": "Security Guard Fundamentals", "hi": "सिक्योरिटी गार्ड की बुनियादी बातें" },
+      "description": {
+        "en": "Understand the role of a security guard, gate duties, visitor management and how to patrol with confidence.",
+        "hi": "सिक्योरिटी गार्ड की भूमिका, गेट ड्यूटी, आगंतुक प्रबंधन और आत्मविश्वास के साथ गश्त करना समझें।"
+      },
+      "chapters": [
+        {
+          "id": "gb-ch1",
+          "title": { "en": "Chapter 1: Duty Basics", "hi": "अध्याय 1: ड्यूटी की बुनियादी बातें" },
+          "lessons": ["gb-l1", "gb-l2", "gb-l3"]
+        }
+      ]
+    },
+    {
+      "id": "interview-prep-001",
+      "category": "interview-prep",
+      "level": "intermediate",
+      "durationMinutes": 30,
+      "featured": true,
+      "icon": "briefcase",
+      "gradient": ["#B8892B", "#E5B84B"],
+      "title": { "en": "Security Job Interview Success", "hi": "सिक्योरिटी जॉब इंटरव्यू में सफलता" },
+      "description": {
+        "en": "Prepare for real security interviews with model answers, grooming tips and confident body language.",
+        "hi": "आदर्श उत्तरों, ग्रूमिंग सुझावों और आत्मविश्वासी हाव-भाव के साथ असली सिक्योरिटी इंटरव्यू की तैयारी करें।"
+      },
+      "chapters": [
+        {
+          "id": "ip-ch1",
+          "title": { "en": "Chapter 1: Interview Basics", "hi": "अध्याय 1: इंटरव्यू की बुनियाद" },
+          "lessons": ["ip-l1", "ip-l2"]
+        }
+      ]
+    },
+    {
+      "id": "supervisor-001",
+      "category": "security-supervisor",
+      "level": "advanced",
+      "durationMinutes": 60,
+      "featured": true,
+      "icon": "users",
+      "gradient": ["#0A2342", "#1E5AA8"],
+      "title": { "en": "Supervisor Leadership Essentials", "hi": "सुपरवाइज़र नेतृत्व की आवश्यक बातें" },
+      "description": {
+        "en": "Learn how to lead a guard team, plan shifts, conduct briefings and write clear incident reports.",
+        "hi": "गार्ड टीम का नेतृत्व, शिफ्ट योजना, ब्रीफिंग और स्पष्ट घटना रिपोर्ट लिखना सीखें।"
+      },
+      "chapters": [
+        {
+          "id": "sv-ch1",
+          "title": { "en": "Chapter 1: Leading the Team", "hi": "अध्याय 1: टीम का नेतृत्व" },
+          "lessons": ["sv-l1", "sv-l2"]
+        }
+      ]
+    },
+    {
+      "id": "english-speaking-001",
+      "category": "english-speaking",
+      "level": "beginner",
+      "durationMinutes": 40,
+      "featured": false,
+      "icon": "languages",
+      "gradient": ["#0F766E", "#2BB8A6"],
+      "title": { "en": "English for Security Staff", "hi": "सिक्योरिटी स्टाफ़ के लिए अंग्रेज़ी" },
+      "description": {
+        "en": "Speak simple, polite English with visitors, residents and senior officers.",
+        "hi": "आगंतुकों, निवासियों और वरिष्ठ अधिकारियों से सरल और विनम्र अंग्रेज़ी में बात करें।"
+      },
+      "chapters": [
+        {
+          "id": "es-ch1",
+          "title": { "en": "Chapter 1: Gate Conversations", "hi": "अध्याय 1: गेट पर बातचीत" },
+          "lessons": ["es-l1", "es-l2"]
+        }
+      ]
+    },
+    {
+      "id": "first-aid-001",
+      "category": "first-aid",
+      "level": "beginner",
+      "durationMinutes": 50,
+      "featured": false,
+      "icon": "heart-pulse",
+      "gradient": ["#BE1E4B", "#EE5F82"],
+      "title": { "en": "First Aid for Guards", "hi": "गार्ड के लिए प्राथमिक चिकित्सा" },
+      "description": {
+        "en": "Basic first aid every guard should know until professional medical help arrives.",
+        "hi": "वे बुनियादी प्राथमिक उपचार जो हर गार्ड को चिकित्सा सहायता पहुँचने तक आने चाहिए।"
+      },
+      "chapters": [
+        {
+          "id": "fa-ch1",
+          "title": { "en": "Chapter 1: First Response", "hi": "अध्याय 1: पहली कार्रवाई" },
+          "lessons": ["fa-l1", "fa-l2"]
+        }
+      ]
+    }
+  ]
+}

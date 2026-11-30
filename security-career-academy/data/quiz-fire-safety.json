@@ -1,0 +1,121 @@
+{
+  "id": "quiz-fire-safety",
+  "courseId": "fire-safety-001",
+  "passPercent": 60,
+  "estimatedMinutes": 5,
+  "title": { "en": "Fire Safety Quiz", "hi": "अग्नि सुरक्षा क्विज़" },
+  "description": {
+    "en": "Six quick questions to test what you learned in Fire Safety Basics.",
+    "hi": "अग्नि सुरक्षा की मूल बातें में जो सीखा उसे परखने के लिए छह छोटे प्रश्न।"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "Which three elements make up the fire triangle?",
+        "hi": "अग्नि त्रिभुज किन तीन तत्वों से बनता है?"
+      },
+      "options": [
+        { "en": "Heat, fuel and oxygen", "hi": "ऊष्मा, ईंधन और ऑक्सीजन" },
+        { "en": "Smoke, heat and water", "hi": "धुआँ, ऊष्मा और पानी" },
+        { "en": "Fuel, wind and spark", "hi": "ईंधन, हवा और चिंगारी" },
+        { "en": "Oxygen, nitrogen and water", "hi": "ऑक्सीजन, नाइट्रोजन और पानी" }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Fire needs heat, fuel and oxygen at the same time. Remove any one and the fire stops.",
+        "hi": "आग के लिए ऊष्मा, ईंधन और ऑक्सीजन एक साथ चाहिए। इनमें से कोई एक हटाने पर आग रुक जाती है।"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "Which extinguisher is the safest choice for a fire on live electrical equipment?",
+        "hi": "चालू बिजली उपकरण में लगी आग के लिए कौन सा अग्निशामक सबसे सुरक्षित है?"
+      },
+      "options": [
+        { "en": "Water", "hi": "पानी" },
+        { "en": "Carbon dioxide (CO₂)", "hi": "कार्बन डाइऑक्साइड (CO₂)" },
+        { "en": "Water-based foam", "hi": "पानी आधारित फ़ोम" },
+        { "en": "A wet cloth", "hi": "गीला कपड़ा" }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "CO₂ does not conduct electricity and leaves no residue. Water and water-based foam can cause electric shock.",
+        "hi": "CO₂ बिजली का संचालन नहीं करती और कोई अवशेष नहीं छोड़ती। पानी और पानी आधारित फ़ोम से करंट लग सकता है।"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "What is the correct order of the PASS method?",
+        "hi": "PASS विधि का सही क्रम क्या है?"
+      },
+      "options": [
+        { "en": "Push, Aim, Spray, Stop", "hi": "धक्का, निशाना, छिड़काव, रुकना" },
+        { "en": "Pull, Aim, Squeeze, Sweep", "hi": "खींचें, निशाना लगाएं, दबाएं, घुमाएं" },
+        { "en": "Pull, Alarm, Squeeze, Spray", "hi": "खींचें, अलार्म, दबाएं, छिड़कें" },
+        { "en": "Point, Aim, Switch, Sweep", "hi": "इशारा, निशाना, स्विच, घुमाएं" }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Pull the pin, Aim at the base of the fire, Squeeze the handle and Sweep side to side.",
+        "hi": "पिन खींचें, आग की जड़ पर निशाना लगाएं, हैंडल दबाएं और दाएँ-बाएँ घुमाएं।"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "en": "Which number should you call to reach the fire brigade in India?",
+        "hi": "भारत में दमकल विभाग तक पहुँचने के लिए आपको कौन सा नंबर डायल करना चाहिए?"
+      },
+      "options": [
+        { "en": "100", "hi": "100" },
+        { "en": "101", "hi": "101" },
+        { "en": "108", "hi": "108" },
+        { "en": "1098", "hi": "1098" }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "101 is the fire emergency number. The unified emergency number 112 also connects you to help.",
+        "hi": "101 अग्नि आपातकालीन नंबर है। एकीकृत आपातकालीन नंबर 112 से भी आपको सहायता मिल जाती है।"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "en": "Which action is NOT allowed during a fire evacuation?",
+        "hi": "आग के समय निकासी में कौन सा काम करना मना है?"
+      },
+      "options": [
+        { "en": "Using the staircase", "hi": "सीढ़ियों का उपयोग करना" },
+        { "en": "Staying low in smoke", "hi": "धुएँ में झुककर चलना" },
+        { "en": "Using the lift", "hi": "लिफ़्ट का उपयोग करना" },
+        { "en": "Counting people at the assembly point", "hi": "सभा स्थल पर लोगों की गिनती करना" }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Lifts can lose power or stop on a burning floor. Always use the staircase.",
+        "hi": "लिफ़्ट की बिजली जा सकती है या वह जलती मंज़िल पर रुक सकती है। हमेशा सीढ़ियों का उपयोग करें।"
+      }
+    },
+    {
+      "id": "q6",
+      "question": {
+        "en": "The fire is spreading fast and the room is filling with smoke. What is your first priority?",
+        "hi": "आग तेज़ी से फैल रही है और कमरे में धुआँ भर रहा है। आपकी पहली प्राथमिकता क्या है?"
+      },
+      "options": [
+        { "en": "Try to put it out with an extinguisher", "hi": "अग्निशामक से आग बुझाने की कोशिश करना" },
+        { "en": "Collect valuable files first", "hi": "पहले ज़रूरी फ़ाइलें इकट्ठा करना" },
+        { "en": "Raise the alarm and evacuate people", "hi": "अलार्म बजाना और लोगों को बाहर निकालना" },
+        { "en": "Wait for instructions at your post", "hi": "अपनी जगह पर निर्देश का इंतज़ार करना" }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Life safety comes first. Extinguishers are only for small fires; a spreading fire needs alarm and evacuation.",
+        "hi": "जान की सुरक्षा सबसे पहले है। अग्निशामक केवल छोटी आग के लिए हैं; फैलती आग में अलार्म और निकासी ज़रूरी है।"
+      }
+    }
+  ]
+}

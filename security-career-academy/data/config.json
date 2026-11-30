@@ -1,0 +1,208 @@
+{
+  "app": {
+    "version": "1.0.0",
+    "name": {
+      "en": "Security Career Academy",
+      "hi": "सिक्योरिटी करियर एकेडमी"
+    },
+    "tagline": {
+      "en": "Learn. Practice. Grow. Lead.",
+      "hi": "सीखें। अभ्यास करें। आगे बढ़ें। नेतृत्व करें।"
+    }
+  },
+  "defaultLanguage": "en",
+  "languages": [
+    { "code": "en", "label": "English", "short": "EN" },
+    { "code": "hi", "label": "हिन्दी", "short": "हिं" }
+  ],
+  "categories": [
+    {
+      "id": "security-guard",
+      "icon": "shield-check",
+      "gradient": ["#123B73", "#2F6BB5"],
+      "title": { "en": "Security Guard Training", "hi": "सिक्योरिटी गार्ड प्रशिक्षण" }
+    },
+    {
+      "id": "security-supervisor",
+      "icon": "users",
+      "gradient": ["#0A2342", "#1E5AA8"],
+      "title": { "en": "Security Supervisor Training", "hi": "सिक्योरिटी सुपरवाइज़र प्रशिक्षण" }
+    },
+    {
+      "id": "interview-prep",
+      "icon": "briefcase",
+      "gradient": ["#B8892B", "#E5B84B"],
+      "title": { "en": "Interview Preparation", "hi": "इंटरव्यू की तैयारी" }
+    },
+    {
+      "id": "english-speaking",
+      "icon": "languages",
+      "gradient": ["#0F766E", "#2BB8A6"],
+      "title": { "en": "English Speaking", "hi": "अंग्रेज़ी बोलना" }
+    },
+    {
+      "id": "hindi-communication",
+      "icon": "message",
+      "gradient": ["#5B3FA6", "#8C6FD9"],
+      "title": { "en": "Hindi Communication", "hi": "हिंदी संवाद कौशल" }
+    },
+    {
+      "id": "fire-safety",
+      "icon": "flame",
+      "gradient": ["#C2410C", "#F28C3A"],
+      "title": { "en": "Fire Safety", "hi": "अग्नि सुरक्षा" }
+    },
+    {
+      "id": "first-aid",
+      "icon": "heart-pulse",
+      "gradient": ["#BE1E4B", "#EE5F82"],
+      "title": { "en": "First Aid", "hi": "प्राथमिक चिकित्सा" }
+    },
+    {
+      "id": "cctv-access",
+      "icon": "camera",
+      "gradient": ["#334155", "#64748B"],
+      "title": { "en": "CCTV & Access Control", "hi": "सीसीटीवी और एक्सेस कंट्रोल" }
+    },
+    {
+      "id": "laws-duties",
+      "icon": "scale",
+      "gradient": ["#3730A3", "#6366F1"],
+      "title": { "en": "Security Laws & Duties", "hi": "सुरक्षा कानून और कर्तव्य" }
+    },
+    {
+      "id": "emergency-management",
+      "icon": "alert-triangle",
+      "gradient": ["#991B1B", "#E0504B"],
+      "title": { "en": "Emergency Management", "hi": "आपातकालीन प्रबंधन" }
+    }
+  ],
+  "dailyPractice": {
+    "quizId": "quiz-fire-safety",
+    "interviewQuestions": [
+      {
+        "id": "iq-1",
+        "question": {
+          "en": "Why do you want to work in the security profession?",
+          "hi": "आप सुरक्षा के क्षेत्र में काम क्यों करना चाहते हैं?"
+        },
+        "tip": {
+          "en": "Talk about responsibility, discipline and protecting people. Give one real example of when you stayed alert or helped someone. Keep your answer under one minute.",
+          "hi": "ज़िम्मेदारी, अनुशासन और लोगों की रक्षा के बारे में बात करें। कोई एक वास्तविक उदाहरण दें जब आप सतर्क रहे या आपने किसी की मदद की। उत्तर एक मिनट से कम रखें।"
+        }
+      },
+      {
+        "id": "iq-2",
+        "question": {
+          "en": "What will you do if a visitor refuses to show an identity card at the gate?",
+          "hi": "अगर कोई आगंतुक गेट पर पहचान पत्र दिखाने से मना कर दे, तो आप क्या करेंगे?"
+        },
+        "tip": {
+          "en": "Stay polite and calm. Explain that checking ID is a rule for everyone's safety. Do not allow entry, and inform your supervisor. Never argue or use force.",
+          "hi": "विनम्र और शांत रहें। समझाएं कि पहचान जाँच सभी की सुरक्षा के लिए नियम है। प्रवेश न दें और अपने सुपरवाइज़र को सूचित करें। बहस या बल प्रयोग कभी न करें।"
+        }
+      },
+      {
+        "id": "iq-3",
+        "question": {
+          "en": "How do you stay alert during a long night shift?",
+          "hi": "लंबी रात की ड्यूटी में आप सतर्क कैसे रहते हैं?"
+        },
+        "tip": {
+          "en": "Mention regular patrolling, drinking water, light stretching, good sleep before duty and avoiding the phone. Show that you take the job seriously.",
+          "hi": "नियमित गश्त, पानी पीना, हल्की स्ट्रेचिंग, ड्यूटी से पहले अच्छी नींद और फ़ोन से दूरी का ज़िक्र करें। दिखाएं कि आप काम को गंभीरता से लेते हैं।"
+        }
+      }
+    ],
+    "challenges": [
+      {
+        "id": "ch-1",
+        "question": {
+          "en": "A man without an appointment says he is the owner's relative and asks to go inside. What is the best action?",
+          "hi": "बिना अपॉइंटमेंट का एक व्यक्ति कहता है कि वह मालिक का रिश्तेदार है और अंदर जाना चाहता है। सबसे सही कदम क्या है?"
+        },
+        "options": [
+          { "en": "Let him in to avoid trouble", "hi": "झंझट से बचने के लिए उसे अंदर जाने दें" },
+          { "en": "Verify with the person he is visiting before allowing entry", "hi": "प्रवेश देने से पहले जिससे मिलना है उससे पुष्टि करें" },
+          { "en": "Refuse rudely and ask him to leave", "hi": "रूखेपन से मना करें और उसे जाने को कहें" }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Claims must always be verified through the proper channel. Be polite, but never allow entry on someone's word alone.",
+          "hi": "दावों की पुष्टि हमेशा सही माध्यम से होनी चाहिए। विनम्र रहें, पर केवल किसी के कहने पर प्रवेश न दें।"
+        }
+      },
+      {
+        "id": "ch-2",
+        "question": {
+          "en": "During patrol you find a main exit door locked from inside with a chain. What should you do?",
+          "hi": "गश्त के दौरान आपको मुख्य निकास द्वार अंदर से ज़ंजीर से बंद मिलता है। आपको क्या करना चाहिए?"
+        },
+        "options": [
+          { "en": "Leave it, it keeps the building safe", "hi": "रहने दें, इससे इमारत सुरक्षित रहती है" },
+          { "en": "Report it and get the chain removed, exits must stay free", "hi": "रिपोर्ट करें और ज़ंजीर हटवाएं, निकास हमेशा खुले रहने चाहिए" },
+          { "en": "Add one more lock", "hi": "एक और ताला लगा दें" }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Blocked or locked exits are a serious fire hazard. Exit routes must be clear at all times.",
+          "hi": "बंद या अवरुद्ध निकास आग के समय गंभीर खतरा होते हैं। निकास मार्ग हर समय साफ़ रहने चाहिए।"
+        }
+      },
+      {
+        "id": "ch-3",
+        "question": {
+          "en": "What is the best way to write an entry in the duty register?",
+          "hi": "ड्यूटी रजिस्टर में प्रविष्टि लिखने का सबसे अच्छा तरीका क्या है?"
+        },
+        "options": [
+          { "en": "Write later from memory at the end of the week", "hi": "सप्ताह के अंत में याद करके लिखें" },
+          { "en": "Write the time, place and facts clearly at the moment of the event", "hi": "घटना के समय ही समय, स्थान और तथ्य साफ़ लिखें" },
+          { "en": "Write only when something serious happens", "hi": "केवल गंभीर घटना होने पर लिखें" }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Accurate, timely records protect you and your employer. Always write facts, not opinions.",
+          "hi": "सही और समय पर लिखे रिकॉर्ड आपकी और आपके नियोक्ता की रक्षा करते हैं। हमेशा तथ्य लिखें, राय नहीं।"
+        }
+      }
+    ]
+  },
+  "careerPaths": [
+    {
+      "id": "improve-skills",
+      "icon": "trending-up",
+      "route": "#/courses?cat=security-guard",
+      "title": { "en": "Improve Your Skills", "hi": "अपने कौशल बढ़ाएं" },
+      "description": {
+        "en": "Master the daily duties of a professional guard.",
+        "hi": "एक पेशेवर गार्ड के रोज़मर्रा के कर्तव्यों में निपुण बनें।"
+      }
+    },
+    {
+      "id": "prepare-interviews",
+      "icon": "briefcase",
+      "route": "#/courses?cat=interview-prep",
+      "title": { "en": "Prepare for Interviews", "hi": "इंटरव्यू की तैयारी करें" },
+      "description": {
+        "en": "Practise common questions and build confidence.",
+        "hi": "आम सवालों का अभ्यास करें और आत्मविश्वास बढ़ाएं।"
+      }
+    },
+    {
+      "id": "become-supervisor",
+      "icon": "award",
+      "route": "#/courses?cat=security-supervisor",
+      "title": { "en": "Become a Professional Supervisor", "hi": "पेशेवर सुपरवाइज़र बनें" },
+      "description": {
+        "en": "Learn to lead a team, manage shifts and report well.",
+        "hi": "टीम का नेतृत्व, शिफ्ट प्रबंधन और बेहतर रिपोर्टिंग सीखें।"
+      }
+    }
+  ],
+  "demo": {
+    "note": "Sample progress is generated locally on first launch so the interface can be previewed. It is not linked to any account.",
+    "completedLessons": ["fs-l1", "fs-l2", "gb-l1"],
+    "activityMinutesDaysAgo": { "1": 35, "2": 50, "3": 40 }
+  }
+}

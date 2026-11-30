@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Security Career Academy — Responsive adjustments
+   Mobile first. Base styles target small Android phones (320px and up).
+   ========================================================================== */
+
+/* Very small phones ------------------------------------------------------ */
+@media (max-width: 359px) {
+  :root { --gutter: 12px; }
+  .brand-tag { display: none; }
+  .brand-name { font-size: 14px; }
+  .hero-title { font-size: 23px; }
+  .progress-card { grid-template-columns: 1fr; justify-items: center; }
+  .stat-list { width: 100%; }
+  .lang-switch button { min-width: 34px; padding: 0 6px; }
+  .icon-btn { width: 38px; height: 38px; }
+  .q-text { font-size: 17.5px; }
+}
+
+/* Narrow phones: hide tagline so the header never overflows -------------- */
+@media (max-width: 420px) {
+  .brand-tag { display: none; }
+}
+
+/* Large phones / small tablets portrait ---------------------------------- */
+@media (min-width: 600px) {
+  :root { --gutter: 24px; }
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .course-grid { grid-template-columns: repeat(2, 1fr); }
+  .practice-grid { grid-template-columns: repeat(2, 1fr); }
+  .practice-grid > :first-child { grid-column: 1 / -1; }
+  .career-grid { grid-template-columns: repeat(3, 1fr); }
+  .career-card { flex-direction: column; align-items: flex-start; }
+  .career-card .go { margin-left: 0; }
+  .carousel > * { flex-basis: 300px; }
+  .hero { padding: 30px 28px 28px; }
+  .hero-title { font-size: 32px; max-width: 18ch; }
+  .lesson-actions { grid-template-columns: 1fr 1fr; }
+  .result-actions { grid-template-columns: 1fr 1fr; }
+  .big-stats { grid-template-columns: repeat(4, 1fr); }
+  .toast-region { bottom: calc(var(--nav-h) + var(--safe-bottom) + 20px); }
+}
+
+/* Tablets landscape ------------------------------------------------------ */
+@media (min-width: 840px) {
+  .cat-grid { grid-template-columns: repeat(4, 1fr); }
+  .course-grid { grid-template-columns: repeat(3, 1fr); }
+  .practice-grid { grid-template-columns: repeat(3, 1fr); }
+  .practice-grid > :first-child { grid-column: auto; }
+  .course-banner { padding: 32px 30px; }
+  .banner-title { font-size: 32px; }
+}
+
+/* Desktop: sidebar navigation -------------------------------------------- */
+@media (min-width: 1024px) {
+  :root { --gutter: 32px; }
+
+  .app {
+    display: grid;
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 22px 16px;
+    color: #fff;
+    background:
+      radial-gradient(420px 260px at 0% 0%, rgba(229, 184, 75, 0.18), transparent 60%),
+      linear-gradient(180deg, var(--navy), #0e2f5c);
+  }
+  .sidebar .brand { flex: none; margin-bottom: 22px; padding: 0 6px; }
+  .sidebar .brand-name { color: #fff; font-size: 16px; white-space: normal; }
+  .sidebar .brand-tag { color: rgba(255, 255, 255, 0.65); white-space: normal; display: block; }
+  .sidebar .brand-mark { background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06)); box-shadow: none; border: 1px solid rgba(255, 255, 255, 0.2); }
+
+  .side-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 50px;
+    padding: 0 16px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.76);
+    transition: background 0.2s var(--ease), color 0.2s var(--ease), transform 0.15s;
+  }
+  .side-link:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+  .side-link:active { transform: scale(0.98); }
+  .side-link[aria-current="page"] {
+    color: var(--navy);
+    background: linear-gradient(145deg, #f3cd6c, var(--gold));
+    box-shadow: 0 8px 18px rgba(229, 184, 75, 0.3);
+  }
+  .sidebar-foot {
+    margin-top: auto;
+    padding: 14px;
+    border-radius: 16px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .bottom-nav { display: none; }
+  .view-host { padding-bottom: 56px; padding-top: 22px; }
+  .header-inner .brand { display: none; }
+  .header-inner { justify-content: flex-end; }
+  .toast-region { bottom: 28px; }
+
+  .cat-grid { grid-template-columns: repeat(5, 1fr); }
+  .cat-card { min-height: 148px; }
+
+  .home-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: stretch;
+  }
+  .home-top .hero { height: 100%; }
+  .home-top .progress-wrap { display: flex; flex-direction: column; }
+  .home-top .progress-wrap .section { margin-top: 0 !important; }
+  .home-top .progress-card { flex: 1; }
+
+  .carousel {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: visible;
+    margin: 0;
+    padding: 4px 0 0;
+  }
+  .carousel > * { flex: none; }
+
+  .lesson-wrap, .quiz-wrap { margin-left: 0; }
+  .course-detail { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; align-items: start; }
+  .course-detail .main-col { order: 1; }
+  .course-detail .side-col { order: 2; position: sticky; top: calc(var(--header-h) + 16px); }
+  .chips { margin-left: 0; margin-right: 0; padding-left: 0; flex-wrap: wrap; overflow: visible; }
+  .name-form { max-width: 420px; }
+  .profile-grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; align-items: start; }
+  .profile-grid .settings { margin-top: 0; }
+}
+
+/* Wide desktop ----------------------------------------------------------- */
+@media (min-width: 1360px) {
+  .view-host, .header-inner { max-width: 1180px; }
+}
+
+/* Landscape phones: keep nav compact ------------------------------------ */
+@media (max-height: 430px) and (orientation: landscape) and (max-width: 1023px) {
+  :root { --nav-h: 56px; --header-h: 54px; }
+  .nav-item { flex-direction: row; gap: 6px; min-height: 40px; font-size: 11px; }
+  .nav-item .icon { width: 19px; height: 19px; }
+}
+
+/* Print: lesson pages print cleanly -------------------------------------- */
+@media print {
+  .bottom-nav, .sidebar, .app-header, .lesson-actions, .lesson-nav, .toast-region, .ad-slot { display: none !important; }
+  body { background: #fff; }
+  .view-host { padding: 0; }
+}
+
+/* Phones: let the app name wrap onto two lines instead of truncating */
+@media (max-width: 599px) {
+  .app-header .brand-name {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    font-size: 13.5px;
+    line-height: 1.15;
+  }
+  .app-header .brand-mark { width: 36px; height: 36px; border-radius: 12px; }
+  .app-header .brand { gap: 8px; }
+}
