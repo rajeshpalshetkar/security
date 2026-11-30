@@ -1,0 +1,40 @@
+name: Extract Security Career Academy
+
+on:
+  push:
+    paths:
+      - 'security-career-academy.zip'
+      - '.github/workflows/extract-security-academy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract project archive into folder
+        run: |
+          mkdir -p security-career-academy
+          unzip -o security-career-academy.zip -d /tmp/security-academy-archive
+          if [ -d /tmp/security-academy-archive/security-career-academy ]; then
+            cp -R /tmp/security-academy-archive/security-career-academy/. security-career-academy/
+          else
+            cp -R /tmp/security-academy-archive/. security-career-academy/
+          fi
+
+      - name: Commit extracted project
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add security-career-academy/
+          if git diff --cached --quiet; then
+            echo "No extracted file changes."
+          else
+            git commit -m "Extract Security Career Academy project"
+            git push
+          fi
