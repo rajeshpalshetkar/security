@@ -199,7 +199,7 @@
       "id": "first-aid-001",
       "category": "first-aid",
       "level": "beginner",
-      "durationMinutes": 50,
+      "durationMinutes": 60,
       "featured": false,
       "icon": "heart-pulse",
       "gradient": [
@@ -218,12 +218,23 @@
         {
           "id": "fa-ch1",
           "title": {
-            "en": "Chapter 1: First Response",
-            "hi": "अध्याय 1: पहली कार्रवाई"
+            "en": "Emergency Assessment and Resuscitation",
+            "hi": "आपात स्थिति का आकलन और पुनर्जीवन"
           },
           "lessons": [
             "fa-l1",
-            "fa-l2"
+            "fa-l3"
+          ]
+        },
+        {
+          "id": "fa-ch2",
+          "title": {
+            "en": "Injury Care and Safe Movement",
+            "hi": "चोटों की देखभाल और सुरक्षित स्थानांतरण"
+          },
+          "lessons": [
+            "fa-l2",
+            "fa-l4"
           ]
         }
       ]
