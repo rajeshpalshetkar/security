@@ -164,7 +164,7 @@
       "id": "english-speaking-001",
       "category": "english-speaking",
       "level": "beginner",
-      "durationMinutes": 40,
+      "durationMinutes": 60,
       "featured": false,
       "icon": "languages",
       "gradient": [
@@ -188,7 +188,8 @@
           },
           "lessons": [
             "es-l1",
-            "es-l2"
+            "es-l2",
+            "es-l3"
           ]
         }
       ]
