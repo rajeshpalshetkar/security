@@ -807,11 +807,84 @@
     {
       "id": "sv-l1",
       "courseId": "supervisor-001",
-      "durationMinutes": 15,
-      "status": "coming-soon",
+      "durationMinutes": 22,
       "title": {
-        "en": "Duties of a Security Supervisor",
-        "hi": "सिक्योरिटी सुपरवाइज़र के कर्तव्य"
+        "en": "Role and Responsibilities of a Security Supervisor",
+        "hi": "सिक्योरिटी सुपरवाइज़र की भूमिका और जिम्मेदारियां"
+      },
+      "body": {
+        "en": [
+          "A security supervisor coordinates the guards assigned to a site and ensures that daily duties follow the contract, site instructions, post orders and approved procedures. The supervisor connects the security team with the client representative, facility management and the security agency's management.",
+          "First understand the site. Study the layout, entry and exit points, restricted areas, emergency exits, fire equipment, control room, assembly points and higher-risk locations. Know which posts must remain continuously manned and where scheduled patrols are required.",
+          "Read the site-specific post orders and standard operating procedures. They should explain each post's duties, access rules, visitor approval process, patrol route, emergency contacts, reporting method and escalation chain. Do not replace written instructions with assumptions. Clarify conflicting or unclear instructions with the authorised manager.",
+          "Plan manpower so every critical post is covered throughout the shift. Check attendance, late arrivals, approved leave, weekly offs and deployment restrictions. If staffing is short, inform the authorised manager early, prioritise essential posts as instructed and document the temporary arrangement. Never silently leave a post unattended.",
+          "Conduct a briefing at the start of each shift. Explain current instructions, expected visitor or contractor activity, known hazards, special events, equipment issues and pending incidents. Confirm that each guard understands the assignment, reporting channel and emergency action. Invite questions rather than assuming the message was understood.",
+          "Assign duties according to training, competence and site requirements. Do not place an untrained guard in a specialist role merely to fill a gap. Explain the limits of each assignment and when to call the control room, supervisor or emergency responders.",
+          "Monitor attendance, uniform, alertness, conduct, post discipline and patrol completion. Supervision includes observation and coaching, not only fault-finding. Correct unsafe practices promptly, explain the required standard and record repeated or serious issues through the approved agency process.",
+          "Conduct site inspections at suitable intervals. Check guard presence, registers, access controls, clear emergency exits and serviceable equipment. Record the time, location, observation, corrective action and responsible person. Never sign an inspection that you did not perform.",
+          "Communicate with the client or facility representative through the agreed reporting channel. Share relevant updates, operational concerns and incident information promptly. Be courteous and factual. Do not promise staffing, costs, policy changes or service scope unless authorised.",
+          "When a complaint is received, listen without becoming defensive. Clarify what happened, when and where, who was involved and what outcome is requested. Check records and speak to relevant staff. Reduce immediate risk within your authority, then report the facts and proposed follow-up to the authorised manager or client contact.",
+          "During an incident, coordinate the response rather than trying to do every task personally. Ensure alarms or emergency calls are raised where required, people are guided away from danger, management is informed and trained responders are contacted. Follow the site's emergency plan and do not direct guards beyond their training or authority.",
+          "Review the daily occurrence book, visitor and vehicle registers, patrol records, shift handover notes, equipment logs and incident reports. Entries must be timely, legible, factual and attributable. Corrections must follow record procedures; never erase or fabricate an entry to hide an error.",
+          "Protect confidential information and site security details. Share rosters, access information, CCTV observations, incident details and personal data only with authorised people for legitimate work purposes. Do not post operational photographs or client information in personal groups or on social media.",
+          "Develop the team through regular feedback and fair treatment. Recognise good performance, identify training needs and address disagreements privately and respectfully. Apply rules consistently. For misconduct, harassment, injury or serious welfare concerns, follow the organisation's reporting and safeguarding process.",
+          "At shift end, ensure a proper handover to the incoming supervisor or authorised replacement. Communicate manpower status, post coverage, incidents, pending actions, equipment faults, visitors or contractors still on site and special instructions. Transfer records, keys and devices according to procedure.",
+          "Lead by example: be punctual, calm, fair, alert and accurate. Know the limits of your authority, seek approval for decisions that require it, never falsify records and never promise outcomes you cannot control. Good supervision creates a disciplined team and a safer, more reliable site."
+        ],
+        "hi": [
+          "सिक्योरिटी सुपरवाइज़र साइट पर तैनात गार्डों के काम का समन्वय करता है और सुनिश्चित करता है कि दैनिक ड्यूटी अनुबंध, साइट निर्देश, पोस्ट ऑर्डर और स्वीकृत प्रक्रिया के अनुसार हो। वह सिक्योरिटी टीम, क्लाइंट प्रतिनिधि, फैसिलिटी मैनेजमेंट और एजेंसी प्रबंधन के बीच संपर्क का काम करता है।",
+          "सबसे पहले साइट को अच्छी तरह समझें। नक्शा, प्रवेश और निकास द्वार, प्रतिबंधित क्षेत्र, आपातकालीन निकास, अग्निशमन उपकरण, कंट्रोल रूम, असेंबली पॉइंट और अधिक जोखिम वाले स्थानों की जानकारी रखें। जानें कि किन पोस्ट पर लगातार गार्ड जरूरी हैं और कहां तय समय पर गश्त करनी है।",
+          "साइट के पोस्ट ऑर्डर और मानक संचालन प्रक्रिया (SOP) पढ़ें। इनमें हर पोस्ट की जिम्मेदारी, प्रवेश नियम, आगंतुक अनुमति, गश्त का मार्ग, आपातकालीन संपर्क, रिपोर्टिंग का तरीका और सूचना देने की क्रम-व्यवस्था स्पष्ट होनी चाहिए। लिखित निर्देशों की जगह अपनी धारणा लागू न करें। अस्पष्ट या विरोधाभासी निर्देश अधिकृत प्रबंधक से स्पष्ट कराएं।",
+          "मैनपावर की योजना इस तरह बनाएं कि शिफ्ट में हर जरूरी पोस्ट पर कवरेज रहे। उपस्थिति, देर से आने वाले कर्मचारी, स्वीकृत छुट्टी, साप्ताहिक अवकाश और तैनाती की सीमाएं जांचें। गार्ड कम हों तो अधिकृत प्रबंधक को समय रहते बताएं, निर्देशानुसार जरूरी पोस्ट को प्राथमिकता दें और अस्थायी व्यवस्था दर्ज करें। किसी पोस्ट को चुपचाप खाली न छोड़ें।",
+          "हर शिफ्ट की शुरुआत में ब्रीफिंग करें। मौजूदा निर्देश, आगंतुकों या ठेकेदारों की गतिविधि, ज्ञात जोखिम, विशेष कार्यक्रम, उपकरण की समस्या और लंबित घटनाओं की जानकारी दें। पुष्टि करें कि हर गार्ड अपनी जिम्मेदारी, रिपोर्टिंग माध्यम और आपातकालीन कार्रवाई समझता है। सवाल पूछने का अवसर दें।",
+          "ड्यूटी का बंटवारा प्रशिक्षण, क्षमता और साइट की जरूरत के अनुसार करें। केवल कमी पूरी करने के लिए बिना प्रशिक्षण वाले गार्ड को विशेष काम पर न लगाएं। जिम्मेदारी की सीमा समझाएं और बताएं कि कंट्रोल रूम, सुपरवाइज़र या आपातकालीन सहायता को कब बुलाना है।",
+          "उपस्थिति, यूनिफॉर्म, सतर्कता, व्यवहार, पोस्ट अनुशासन और गश्त की निगरानी करें। सुपरविजन केवल गलती पकड़ना नहीं, निरीक्षण और मार्गदर्शन भी है। असुरक्षित तरीके को तुरंत सुधारें, सही मानक समझाएं और बार-बार या गंभीर समस्या को एजेंसी की स्वीकृत प्रक्रिया से दर्ज करें।",
+          "उचित अंतराल पर साइट निरीक्षण करें। गार्ड की उपस्थिति, रजिस्टर, प्रवेश नियंत्रण, खुले आपातकालीन निकास और उपकरणों की स्थिति जांचें। समय, स्थान, निरीक्षण, सुधारात्मक कार्रवाई और जिम्मेदार व्यक्ति दर्ज करें। जिस निरीक्षण को आपने किया ही नहीं, उस पर हस्ताक्षर न करें।",
+          "क्लाइंट या फैसिलिटी प्रतिनिधि से तय माध्यम से संपर्क रखें। जरूरी अपडेट, संचालन संबंधी चिंता और घटना की जानकारी समय पर दें। विनम्र और तथ्यात्मक रहें। अधिकार न होने पर मैनपावर, खर्च, नीति बदलाव या सेवा के बारे में वादा न करें।",
+          "शिकायत मिलने पर रक्षात्मक हुए बिना पूरी बात सुनें। स्पष्ट करें कि क्या हुआ, कब और कहां हुआ, कौन शामिल था और शिकायतकर्ता क्या समाधान चाहता है। रिकॉर्ड जांचें और संबंधित कर्मचारियों से बात करें। अपने अधिकार में तत्काल जोखिम घटाएं, फिर तथ्य और आगे की कार्रवाई अधिकृत प्रबंधक या क्लाइंट संपर्क को बताएं।",
+          "घटना के समय सुपरवाइज़र पूरी कार्रवाई का समन्वय करता है, हर काम खुद नहीं करता। जरूरत के अनुसार अलार्म या आपातकालीन कॉल कराएं, लोगों को खतरे से दूर ले जाएं, प्रबंधन को सूचित करें और प्रशिक्षित सहायता बुलाएं। साइट की आपातकालीन योजना अपनाएं और गार्ड को उसके प्रशिक्षण या अधिकार से बाहर का काम न दें।",
+          "दैनिक घटना रजिस्टर, आगंतुक और वाहन रजिस्टर, गश्त रिकॉर्ड, शिफ्ट हैंडओवर नोट, उपकरण लॉग और घटना रिपोर्ट की समीक्षा करें। प्रविष्टियां समय पर, पढ़ने योग्य और तथ्यात्मक हों तथा लिखने वाले की पहचान हो। सुधार रिकॉर्ड प्रक्रिया के अनुसार करें; गलती छिपाने के लिए प्रविष्टि मिटाएं या झूठी जानकारी न लिखें।",
+          "गोपनीय जानकारी और साइट की सुरक्षा संबंधी विवरण सुरक्षित रखें। ड्यूटी रोस्टर, प्रवेश जानकारी, CCTV अवलोकन, घटना विवरण और निजी जानकारी केवल अधिकृत व्यक्ति को वैध काम के उद्देश्य से दें। संचालन की तस्वीरें या क्लाइंट की जानकारी निजी समूहों या सोशल मीडिया पर साझा न करें।",
+          "नियमित फीडबैक और निष्पक्ष व्यवहार से टीम को बेहतर बनाएं। अच्छे काम की सराहना करें, प्रशिक्षण की जरूरत पहचानें और मतभेदों को निजी तथा सम्मानजनक तरीके से सुलझाएं। सभी पर नियम समान लागू करें। अनुशासनहीनता, उत्पीड़न, चोट या गंभीर कल्याण संबंधी चिंता पर संगठन की रिपोर्टिंग प्रक्रिया अपनाएं।",
+          "शिफ्ट के अंत में आने वाले सुपरवाइज़र या अधिकृत कर्मचारी को सही हैंडओवर दें। मैनपावर, पोस्ट कवरेज, घटनाएं, लंबित कार्रवाई, उपकरण खराबी, साइट पर मौजूद आगंतुक या ठेकेदार और विशेष निर्देश बताएं। रिकॉर्ड, चाबियां और उपकरण प्रक्रिया के अनुसार सौंपें।",
+          "अपने व्यवहार से उदाहरण पेश करें। समय के पाबंद, शांत, निष्पक्ष, सतर्क और रिपोर्टिंग में सटीक रहें। अपने अधिकार की सीमा जानें, जरूरी निर्णय के लिए अनुमति लें, रिकॉर्ड में झूठ न लिखें और ऐसा परिणाम देने का वादा न करें जो आपके नियंत्रण में नहीं है। अच्छा सुपरविजन अनुशासित टीम और सुरक्षित साइट बनाता है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Understand the site layout, risks, posts and emergency arrangements.",
+          "Follow contract requirements, post orders and approved SOPs.",
+          "Plan manpower so critical posts remain covered.",
+          "Brief guards and assign duties according to training and competence.",
+          "Inspect posts, patrols, registers, access controls and safety equipment.",
+          "Coordinate complaints and incidents through the correct reporting chain.",
+          "Maintain accurate records and protect confidential information.",
+          "Lead fairly, hand over properly and act within your authority."
+        ],
+        "hi": [
+          "साइट का नक्शा, जोखिम, पोस्ट और आपातकालीन व्यवस्था समझें।",
+          "अनुबंध, पोस्ट ऑर्डर और स्वीकृत SOP का पालन करें।",
+          "मैनपावर की योजना बनाएं ताकि जरूरी पोस्ट पर गार्ड मौजूद रहें।",
+          "गार्डों को ब्रीफ करें और प्रशिक्षण के अनुसार ड्यूटी दें।",
+          "पोस्ट, गश्त, रजिस्टर, प्रवेश नियंत्रण और सुरक्षा उपकरण जांचें।",
+          "शिकायत और घटनाओं को सही रिपोर्टिंग क्रम से संभालें।",
+          "सटीक रिकॉर्ड रखें और गोपनीय जानकारी सुरक्षित रखें।",
+          "निष्पक्ष नेतृत्व करें, सही हैंडओवर दें और अधिकार की सीमा में काम करें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A guard is absent at a critical post",
+          "hi": "महत्वपूर्ण पोस्ट पर गार्ड अनुपस्थित है"
+        },
+        "text": {
+          "en": "At shift start, the supervisor finds that the guard assigned to the main entrance has not reported. Visitors and deliveries are arriving. The supervisor checks the roster and attendance, contacts the absent guard and informs the control room or authorised manager. Approved temporary coverage is arranged without leaving another critical post unattended. The replacement is briefed on access rules and the staffing change is recorded. The supervisor does not falsify attendance or tell the client that full staffing is available when it is not.",
+          "hi": "शिफ्ट शुरू होने पर सुपरवाइज़र देखता है कि मुख्य प्रवेश द्वार पर तैनात गार्ड ड्यूटी पर नहीं आया है। आगंतुक और डिलीवरी वाहन आने लगे हैं। सुपरवाइज़र रोस्टर और उपस्थिति जांचता है, अनुपस्थित गार्ड से संपर्क करता है और कंट्रोल रूम या अधिकृत प्रबंधक को सूचना देता है। दूसरी जरूरी पोस्ट खाली किए बिना स्वीकृत अस्थायी कवरेज की व्यवस्था की जाती है। नए गार्ड को प्रवेश नियम समझाए जाते हैं और बदलाव दर्ज किया जाता है। सुपरवाइज़र उपस्थिति में झूठ नहीं लिखता और क्लाइंट को मैनपावर के बारे में गलत भरोसा नहीं देता।"
+        }
+      },
+      "summary": {
+        "en": "A security supervisor coordinates manpower, posts, procedures, communication, inspections and records. Effective supervision combines safety, discipline, fair leadership and timely escalation while respecting the limits of the supervisor's authority.",
+        "hi": "सिक्योरिटी सुपरवाइज़र मैनपावर, पोस्ट, प्रक्रियाओं, बातचीत, निरीक्षण और रिकॉर्ड का समन्वय करता है। प्रभावी सुपरविजन में सुरक्षा, अनुशासन, निष्पक्ष नेतृत्व और समय पर सूचना शामिल हैं, साथ ही अपने अधिकार की सीमा का सम्मान करना जरूरी है।"
       }
     },
     {
