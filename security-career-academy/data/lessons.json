@@ -890,11 +890,82 @@
     {
       "id": "sv-l2",
       "courseId": "supervisor-001",
-      "durationMinutes": 15,
-      "status": "coming-soon",
+      "durationMinutes": 22,
       "title": {
-        "en": "Shift Handover and Incident Reporting",
-        "hi": "शिफ्ट हैंडओवर और घटना रिपोर्टिंग"
+        "en": "Manpower Planning and Duty Roster",
+        "hi": "मैनपावर योजना और ड्यूटी रोस्टर"
+      },
+      "body": {
+        "en": [
+          "Manpower planning means placing the right number of trained security personnel at the right posts and at the right time. A supervisor must plan coverage before a shift begins instead of reacting only after a post becomes vacant. Good planning protects people, property, service quality and the guards themselves.",
+          "Start by understanding the site. List every security post, its operating hours, risk level and essential duties. A main entrance, emergency exit, control room, loading bay, parking area and patrol route may need different levels of attention. Use the site instructions, risk assessment and client requirements as the basis for staffing.",
+          "Prepare a post-wise deployment chart. Show how many guards are required at each post during each shift, whether the post must remain continuously manned, and which duties can be combined safely. Never combine duties if doing so leaves a critical entrance, emergency route or monitoring function unattended.",
+          "Calculate the actual manpower requirement using the number of posts and the hours each post must be covered. Then account for weekly offs, approved leave, training, sickness, breaks and predictable absence. The number of people on the payroll is not automatically the number available for every shift. Keep a realistic reserve or relief arrangement wherever possible.",
+          "Prioritise posts according to risk and operational importance. Access control, control-room monitoring and emergency response points generally need reliable coverage. If an unexpected shortage occurs, inform the authorised manager, arrange an approved relief person and follow the site's contingency plan. Do not quietly abandon a post or make an unauthorised change.",
+          "Build the roster in advance and communicate it clearly. A useful roster includes the guard's name or ID, date, shift timing, assigned post, weekly off, reliever and supervisor contact. Use an easy-to-read format and display or share it only through approved channels so staff can check their duty without confusion.",
+          "Rotate shifts fairly and thoughtfully. Avoid repeatedly assigning the same person to the least desirable shift or the most demanding post. Consider the site's rules, applicable labour requirements, rest periods, travel realities and the employee's fitness for duty. Do not create unsafe quick turnarounds between shifts.",
+          "Match people to posts based on competence. A guard assigned to a control room should understand alarms, communication and log entries. A gate guard should know visitor verification and vehicle procedures. A person assigned to an emergency-sensitive area should know the relevant response steps. Record training gaps and arrange coaching before independent deployment.",
+          "Plan breaks without creating security gaps. Identify relief guards and define the handover process before anyone leaves a post. The relieving guard should receive pending information, keys or equipment as authorised, and any current alert or restriction. A break is not complete until responsibility has been formally transferred.",
+          "Keep a standby and absence procedure. When a guard reports sick or fails to arrive, record the time, contact the person according to policy, notify the duty supervisor and activate the approved replacement process. Update the roster and attendance record. Never mark an absent person present or ask another guard to sign on their behalf.",
+          "Check attendance and actual deployment at the start of every shift. Compare the roster with the people who have reported, verify that each post is occupied and confirm that the guards have the required uniform, equipment and instructions. If the actual deployment differs from the plan, record the reason and the corrective action.",
+          "Use a clear handover between supervisors. The outgoing supervisor should explain vacancies, late arrivals, temporary post changes, pending leave, special events and any staffing risk. The incoming supervisor should repeat or acknowledge critical details so that both sides know who is responsible for each action.",
+          "Review the roster regularly using evidence. Track overtime, repeated absences, late reporting, uncovered posts, frequent shift changes and staff fatigue. Discuss patterns with management rather than relying on assumptions. A roster that looks balanced on paper may still be failing if the same people are continually covering gaps.",
+          "Protect confidential staff information. Share only the duty details that employees need to perform their work. Keep attendance, leave and personal contact information in approved records with access limited to authorised persons. Follow the organisation's data and record-retention procedures.",
+          "A professional supervisor plans for normal operations and for disruption. Keep an updated contact list, identify trained relievers, know the escalation chain and document every approved change. The aim is not simply to fill a timetable; it is to maintain safe, lawful and dependable security coverage."
+        ],
+        "hi": [
+          "मैनपावर योजना का अर्थ है सही संख्या में प्रशिक्षित सुरक्षा कर्मचारियों को सही समय पर सही पोस्ट पर तैनात करना। शिफ्ट शुरू होने से पहले व्यवस्था बनाना सुपरवाइज़र की जिम्मेदारी है, न कि पोस्ट खाली होने के बाद ही प्रतिक्रिया देना। अच्छी योजना लोगों, संपत्ति, सेवा की गुणवत्ता और गार्डों की सुरक्षा करती है।",
+          "सबसे पहले साइट को समझें। हर सुरक्षा पोस्ट, उसके काम के घंटे, जोखिम स्तर और आवश्यक जिम्मेदारियों की सूची बनाएं। मुख्य प्रवेश द्वार, आपातकालीन निकास, कंट्रोल रूम, लोडिंग क्षेत्र, पार्किंग और पेट्रोलिंग रूट की जरूरतें अलग-अलग हो सकती हैं। तैनाती का आधार साइट निर्देश, जोखिम आकलन और क्लाइंट की आवश्यकताएं होनी चाहिए।",
+          "पोस्ट के अनुसार डिप्लॉयमेंट चार्ट बनाएं। उसमें हर शिफ्ट में प्रत्येक पोस्ट पर आवश्यक गार्डों की संख्या, पोस्ट लगातार चालू रहनी है या नहीं और कौन-से काम सुरक्षित रूप से साथ किए जा सकते हैं, यह स्पष्ट करें। ऐसे काम कभी न जोड़ें जिनसे महत्वपूर्ण प्रवेश द्वार, आपातकालीन रास्ता या निगरानी व्यवस्था बिना कर्मचारी के रह जाए।",
+          "पोस्टों की संख्या और प्रत्येक पोस्ट को कितने घंटे कवर करना है, इसके आधार पर वास्तविक मैनपावर की गणना करें। इसके बाद साप्ताहिक अवकाश, स्वीकृत छुट्टी, प्रशिक्षण, बीमारी, ब्रेक और संभावित अनुपस्थिति को भी ध्यान में रखें। वेतन सूची में मौजूद सभी कर्मचारी हर शिफ्ट में उपलब्ध हों, यह जरूरी नहीं है। जहां संभव हो, अतिरिक्त या रिलीफ व्यवस्था रखें।",
+          "जोखिम और काम की महत्ता के अनुसार पोस्टों को प्राथमिकता दें। प्रवेश नियंत्रण, कंट्रोल रूम की निगरानी और आपातकालीन प्रतिक्रिया वाली जगहों पर भरोसेमंद कवरेज जरूरी है। अचानक कमी होने पर अधिकृत मैनेजर को सूचित करें, स्वीकृत रिलीफ कर्मचारी की व्यवस्था करें और साइट की आकस्मिक योजना अपनाएं। किसी पोस्ट को चुपचाप खाली न छोड़ें और बिना अनुमति बदलाव न करें।",
+          "ड्यूटी रोस्टर पहले से तैयार करें और स्पष्ट रूप से साझा करें। अच्छे रोस्टर में गार्ड का नाम या आईडी, तारीख, शिफ्ट का समय, निर्धारित पोस्ट, साप्ताहिक अवकाश, रिलीवर और सुपरवाइज़र का संपर्क शामिल होता है। इसे पढ़ने में आसान रखें और केवल स्वीकृत माध्यम से साझा करें, ताकि किसी को अपनी ड्यूटी समझने में भ्रम न हो।",
+          "शिफ्ट का रोटेशन निष्पक्ष और सोच-समझकर करें। एक ही कर्मचारी को बार-बार कठिन पोस्ट या कम पसंदीदा शिफ्ट न दें। साइट नियमों, लागू श्रम आवश्यकताओं, विश्राम के समय, आने-जाने की स्थिति और कर्मचारी की ड्यूटी करने की क्षमता पर विचार करें। दो शिफ्टों के बीच असुरक्षित रूप से बहुत कम अंतर न रखें।",
+          "कर्मचारी की योग्यता के अनुसार पोस्ट दें। कंट्रोल रूम में तैनात गार्ड को अलार्म, संचार और लॉग एंट्री समझनी चाहिए। गेट पर तैनात गार्ड को विजिटर जांच और वाहन प्रक्रिया पता होनी चाहिए। आपातकालीन संवेदनशील क्षेत्र में तैनाती से पहले संबंधित प्रतिक्रिया प्रक्रिया का प्रशिक्षण जरूरी है। प्रशिक्षण की कमी दर्ज करें और स्वतंत्र ड्यूटी से पहले मार्गदर्शन दें।",
+          "ब्रेक की योजना इस तरह बनाएं कि सुरक्षा व्यवस्था में खालीपन न आए। किसी गार्ड के पोस्ट छोड़ने से पहले रिलीवर और हैंडओवर प्रक्रिया तय करें। रिलीवर को लंबित जानकारी, अधिकृत चाबियां या उपकरण तथा वर्तमान अलर्ट या प्रतिबंध बताए जाने चाहिए। जिम्मेदारी औपचारिक रूप से सौंपे बिना पोस्ट न छोड़ें।",
+          "स्टैंडबाय और अनुपस्थिति की प्रक्रिया तैयार रखें। कोई गार्ड बीमारी की सूचना दे या ड्यूटी पर न पहुंचे, तो समय दर्ज करें, नीति के अनुसार संपर्क करें, ड्यूटी सुपरवाइज़र को बताएं और स्वीकृत विकल्प सक्रिय करें। रोस्टर और उपस्थिति रिकॉर्ड अपडेट करें। अनुपस्थित कर्मचारी को उपस्थित न दिखाएं और किसी दूसरे गार्ड से उसकी हाजिरी न लगवाएं।",
+          "हर शिफ्ट की शुरुआत में उपस्थिति और वास्तविक तैनाती जांचें। रोस्टर की तुलना ड्यूटी पर आए कर्मचारियों से करें, हर पोस्ट पर कर्मचारी की मौजूदगी देखें और यूनिफॉर्म, उपकरण तथा निर्देशों की पुष्टि करें। वास्तविक तैनाती योजना से अलग हो तो कारण और सुधारात्मक कार्रवाई दर्ज करें।",
+          "सुपरवाइज़र के बीच स्पष्ट हैंडओवर रखें। जाने वाला सुपरवाइज़र खाली पोस्ट, देर से आने वाले कर्मचारी, अस्थायी बदलाव, लंबित छुट्टी, विशेष कार्यक्रम और मैनपावर से जुड़े जोखिम बताए। आने वाला सुपरवाइज़र महत्वपूर्ण बातों को दोहराकर या स्वीकार करके जिम्मेदारी स्पष्ट करे।",
+          "रोस्टर की नियमित समीक्षा वास्तविक रिकॉर्ड के आधार पर करें। ओवरटाइम, बार-बार अनुपस्थिति, देर से रिपोर्टिंग, खाली पोस्ट, लगातार शिफ्ट बदलाव और कर्मचारियों की थकान पर नजर रखें। केवल अनुमान के आधार पर निर्णय न लें; बार-बार कमी पूरी करने वाले कर्मचारियों की स्थिति मैनेजमेंट के सामने रखें।",
+          "कर्मचारियों की निजी जानकारी गोपनीय रखें। काम के लिए जितनी ड्यूटी जानकारी जरूरी है, उतनी ही साझा करें। उपस्थिति, छुट्टी और निजी संपर्क की जानकारी स्वीकृत रिकॉर्ड में रखें और केवल अधिकृत व्यक्तियों को पहुंच दें। संगठन की डेटा सुरक्षा और रिकॉर्ड रखने की प्रक्रिया का पालन करें।",
+          "एक कुशल सुपरवाइज़र सामान्य कामकाज के साथ अचानक होने वाली बाधाओं के लिए भी तैयार रहता है। अपडेटेड संपर्क सूची रखें, प्रशिक्षित रिलीवर पहचानें, एस्केलेशन प्रक्रिया जानें और हर स्वीकृत बदलाव का रिकॉर्ड रखें। उद्देश्य केवल समय-सारणी भरना नहीं, बल्कि सुरक्षित, नियमसम्मत और भरोसेमंद सुरक्षा व्यवस्था बनाए रखना है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "List every post, duty requirement, operating hour and risk level before preparing the roster.",
+          "Calculate coverage after accounting for weekly offs, leave, training, breaks and likely absence.",
+          "Keep critical posts covered and use only approved relief or contingency arrangements.",
+          "Publish a clear roster with names, dates, shifts, posts, weekly offs and relievers.",
+          "Rotate duties fairly while respecting applicable rules, rest periods and fitness for duty.",
+          "Match each guard's training and skills to the responsibilities of the assigned post.",
+          "Verify actual attendance and deployment at every shift start; document all changes.",
+          "Review overtime, absence and fatigue patterns and protect confidential staff records."
+        ],
+        "hi": [
+          "रोस्टर बनाने से पहले हर पोस्ट, जिम्मेदारी, काम के घंटे और जोखिम स्तर की सूची बनाएं।",
+          "साप्ताहिक अवकाश, छुट्टी, प्रशिक्षण, ब्रेक और संभावित अनुपस्थिति को जोड़कर कवरेज की गणना करें।",
+          "महत्वपूर्ण पोस्ट खाली न रहने दें और केवल स्वीकृत रिलीफ या आकस्मिक व्यवस्था अपनाएं।",
+          "नाम, तारीख, शिफ्ट, पोस्ट, साप्ताहिक अवकाश और रिलीवर सहित स्पष्ट रोस्टर जारी करें।",
+          "लागू नियमों, विश्राम और ड्यूटी की क्षमता का ध्यान रखते हुए निष्पक्ष रोटेशन करें।",
+          "गार्ड के प्रशिक्षण और कौशल के अनुसार ही पोस्ट की जिम्मेदारी दें।",
+          "हर शिफ्ट की शुरुआत में उपस्थिति और तैनाती जांचें तथा बदलाव दर्ज करें।",
+          "ओवरटाइम, अनुपस्थिति और थकान के पैटर्न की समीक्षा करें तथा निजी रिकॉर्ड सुरक्षित रखें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Two Guards Are Absent Before the Morning Shift",
+          "hi": "सुबह की शिफ्ट से पहले दो गार्ड अनुपस्थित"
+        },
+        "text": {
+          "en": "At 6:30 a.m., the supervisor finds that two guards have not reported. The main gate, control room and emergency exit post must remain covered. The supervisor checks the approved relief list, contacts the duty manager, and assigns a trained reliever to the highest-priority uncovered post. The supervisor temporarily adjusts a non-critical task only with approval, confirms that no essential post is left unattended, updates the roster and attendance record, and briefs the incoming team. Later, the supervisor records the reason for the shortage and reviews whether the reserve arrangement is adequate. The supervisor does not ask one guard to perform two duties that cannot be safely managed together.",
+          "hi": "सुबह 6:30 बजे सुपरवाइज़र को पता चलता है कि दो गार्ड ड्यूटी पर नहीं पहुंचे हैं। मुख्य गेट, कंट्रोल रूम और आपातकालीन निकास पोस्ट पर कर्मचारी रहना जरूरी है। सुपरवाइज़र स्वीकृत रिलीफ सूची जांचता है, ड्यूटी मैनेजर से संपर्क करता है और सबसे जरूरी खाली पोस्ट पर प्रशिक्षित रिलीवर तैनात करता है। गैर-महत्वपूर्ण काम में अस्थायी बदलाव केवल अनुमति लेकर किया जाता है। वह सुनिश्चित करता है कि कोई जरूरी पोस्ट खाली न रहे, रोस्टर और उपस्थिति रिकॉर्ड अपडेट करता है तथा आने वाली टीम को ब्रीफ करता है। बाद में कमी का कारण दर्ज करके अतिरिक्त कर्मचारियों की व्यवस्था की समीक्षा करता है। वह किसी एक गार्ड को ऐसी दो जिम्मेदारियां नहीं देता जिन्हें सुरक्षित रूप से साथ संभालना संभव न हो।"
+        }
+      },
+      "summary": {
+        "en": "Effective manpower planning is a continuous supervisory responsibility. Understand the site, calculate realistic coverage, assign trained guards, prepare a fair roster, arrange relief and verify every shift. Record changes honestly, escalate shortages early and review fatigue and overtime. A well-managed roster keeps essential posts covered without placing unreasonable or unsafe demands on the team.",
+        "hi": "प्रभावी मैनपावर योजना सुपरवाइज़र की लगातार निभाई जाने वाली जिम्मेदारी है। साइट को समझें, वास्तविक कवरेज की गणना करें, प्रशिक्षित गार्ड तैनात करें, निष्पक्ष रोस्टर बनाएं, रिलीफ की व्यवस्था करें और हर शिफ्ट की जांच करें। बदलाव ईमानदारी से दर्ज करें, मैनपावर की कमी समय पर बताएं तथा थकान और ओवरटाइम की समीक्षा करें। अच्छी रोस्टर व्यवस्था टीम पर असुरक्षित दबाव डाले बिना जरूरी पोस्टों को कवर रखती है।"
       }
     },
     {
