@@ -676,6 +676,81 @@
         "en": "Professional discipline means being fit, correctly equipped, properly identified, punctual, alert, honest and respectful. Protect yourself and others, follow the chain of command, safeguard confidential information and complete a responsible handover.",
         "hi": "पेशेवर अनुशासन का अर्थ है स्वस्थ रहना, सही उपकरण और पहचान-पत्र रखना, समय पर आना, सतर्क और ईमानदार रहना तथा सभी से सम्मानपूर्वक व्यवहार करना। अपनी और दूसरों की सुरक्षा करें, आदेश की शृंखला अपनाएँ, गोपनीय जानकारी सुरक्षित रखें और जिम्मेदारी से हैंडओवर पूरा करें।"
       }
+    },
+    {
+      "id": "gb-l5",
+      "courseId": "guard-basics-001",
+      "durationMinutes": 25,
+      "title": {
+        "en": "Communication Skills and Radio/Walkie-Talkie Use",
+        "hi": "संचार कौशल और रेडियो/वॉकी-टॉकी का उपयोग"
+      },
+      "body": {
+        "en": [
+          "Clear communication is a core security skill. A guard may observe a risk correctly but still fail to protect people if the information is late, confusing or incomplete. Good communication is calm, brief, accurate and respectful. Use the communication method approved for the site: face-to-face conversation, telephone, intercom, radio or the designated emergency channel. Know who must be informed and how quickly.",
+          "Before using a walkie-talkie, learn the site's radio procedure. Confirm the assigned channel, call sign, radio-check method, priority or emergency process, charging arrangements and who monitors the channel. Sites may use different call signs and radio codes. Never assume that a code used at a previous workplace is valid at the present site. Follow the current post orders and supervisor's instructions.",
+          "Inspect the radio at the start of duty. Check the battery, antenna, speaker, microphone, volume, channel setting, belt clip and any approved earpiece. Make a brief radio check with the control room or designated colleague. Report a weak battery, damaged equipment, interference or poor coverage promptly. Do not open, repair, modify or change programmed settings unless authorised.",
+          "To transmit, hold the radio upright and keep the antenna clear of your face and body as instructed by the equipment guidance. Press the push-to-talk (PTT) button, pause briefly if required by the device, speak clearly at a normal pace, then release the button and listen. Do not speak while holding the PTT continuously. Keep the microphone at the recommended distance and avoid shouting, whispering or covering it.",
+          "Use the correct call sign and identify the person or control point you are calling. Wait for acknowledgement before giving a routine message. Keep each transmission short and use plain, standard language. State the location first when it helps the listener respond, then explain what has happened and what assistance is needed. Avoid long stories, jokes, arguments and unnecessary radio traffic.",
+          "Use a simple message structure: who you are calling, who you are, your exact location, the situation and the action or support required. For example: “Control, Gate Two. A delivery vehicle is waiting at the visitor lane; host approval is pending. Please contact the host and advise.” Give only facts you have observed or confirmed. Clearly separate what you saw from what someone else reported.",
+          "Listen carefully and acknowledge instructions. If a message is unclear, ask the sender to repeat or spell the important detail. Repeat back critical information such as a location, room number, gate, quantity or instruction to confirm accuracy. Do not guess. If you are unable to carry out an instruction safely, say so and request clarification or assistance.",
+          "Emergency communication must be immediate, direct and factual. Use the site's emergency channel or procedure and state the type of emergency, exact location, immediate danger, people affected if known and assistance required. For example: “Emergency, Control. Smoke is visible near the electrical room on Level Two. I am keeping people away and request the fire response team.” Activate the site's alarm or emergency notification process when required; a radio call does not replace it.",
+          "During an emergency, keep the channel available for essential messages. Stop routine conversations, do not interrupt an emergency transmission and follow the control room's instructions. Give updates when the situation changes, such as a route becoming blocked or responders arriving. Do not spread rumours, speculate about the cause or announce unconfirmed casualty details. Never delay calling the local emergency service when the procedure requires it.",
+          "Radio communication is not private. Other radio users or people nearby may hear it. Do not broadcast passwords, access codes, personal medical details, identity-document numbers, confidential client information or sensitive security arrangements. Share necessary private information only through an approved secure method and with authorised people. Do not photograph, record or share radio traffic unless the employer's policy expressly permits it.",
+          "If the radio fails, first check the volume, channel, battery connection and whether you are in a known coverage area, following the equipment instructions. Do not leave a critical post to search for a signal without authorisation. Use the approved backup method, such as a site telephone, intercom or runner, and inform the supervisor. If there is immediate danger, use the site's emergency procedure and contact emergency services as required.",
+          "At shift handover, pass on the radio, battery and accessories as instructed. Report faults, low battery, missing equipment, channel problems and any important communication that remains unresolved. Keep radio logs or incident records when required. Professional radio use means speaking only when necessary, listening actively, protecting confidential information and making sure the right person receives the right message at the right time."
+        ],
+        "hi": [
+          "स्पष्ट संवाद सुरक्षा कर्मचारी का एक महत्वपूर्ण कौशल है। गार्ड किसी खतरे को सही पहचान ले, लेकिन सूचना देर से, अस्पष्ट या अधूरी दे तो लोगों की सुरक्षा प्रभावित हो सकती है। अच्छा संवाद शांत, संक्षिप्त, सही और सम्मानजनक होता है। साइट द्वारा स्वीकृत माध्यम—आमने-सामने बातचीत, फोन, इंटरकॉम, वायरलेस या निर्धारित आपातकालीन चैनल—का उपयोग करें। जानें कि किसे और कितनी जल्दी सूचना देनी है।",
+          "वॉकी-टॉकी इस्तेमाल करने से पहले साइट की रेडियो प्रक्रिया समझें। निर्धारित चैनल, कॉल-साइन, रेडियो चेक की विधि, प्राथमिकता या आपातकालीन प्रक्रिया, चार्जिंग व्यवस्था और चैनल की निगरानी कौन करता है—यह जानें। अलग-अलग साइटों पर कॉल-साइन और रेडियो कोड अलग हो सकते हैं। पहले कार्यस्थल पर इस्तेमाल हुआ कोड यहाँ मान्य है, ऐसा न मानें। वर्तमान पोस्ट ऑर्डर और सुपरवाइज़र के निर्देश अपनाएँ।",
+          "ड्यूटी शुरू होने पर रेडियो की जाँच करें। बैटरी, एंटीना, स्पीकर, माइक्रोफोन, आवाज़ का स्तर, चैनल सेटिंग, बेल्ट क्लिप और स्वीकृत ईयरपीस देखें। कंट्रोल रूम या निर्धारित सहकर्मी से संक्षिप्त रेडियो चेक करें। बैटरी कमजोर हो, उपकरण खराब हो, आवाज़ में बाधा हो या सिग्नल न मिले तो तुरंत बताएँ। अनुमति के बिना रेडियो खोलें, मरम्मत करें, उसमें बदलाव करें या प्रोग्राम की गई सेटिंग न बदलें।",
+          "संदेश भेजते समय रेडियो को निर्देशानुसार सीधा रखें और एंटीना को चेहरे या शरीर से दूर रखें। पुश-टू-टॉक (PTT) बटन दबाएँ, उपकरण की जरूरत के अनुसार क्षणभर रुकें, सामान्य गति और स्पष्ट आवाज़ में बोलें, फिर बटन छोड़कर जवाब सुनें। PTT बटन लगातार दबाकर न रखें। माइक्रोफोन उचित दूरी पर रखें; चिल्लाएँ नहीं, बहुत धीमे न बोलें और उसे हाथ से ढकें नहीं।",
+          "सही कॉल-साइन का उपयोग करके बताएँ कि आप किस व्यक्ति या कंट्रोल पॉइंट को बुला रहे हैं। सामान्य संदेश देने से पहले जवाब की प्रतीक्षा करें। हर संदेश छोटा रखें और सरल, मानक भाषा बोलें। जरूरत हो तो पहले स्थान बताएँ, फिर घटना और आवश्यक सहायता समझाएँ। लंबी कहानी, मजाक, बहस और गैरजरूरी रेडियो बातचीत से बचें।",
+          "संदेश का सरल क्रम रखें: किसे बुला रहे हैं, आप कौन हैं, आपका सही स्थान, स्थिति क्या है और कौन-सी कार्रवाई या सहायता चाहिए। उदाहरण: “कंट्रोल, गेट दो। डिलीवरी वाहन विजिटर लेन में प्रतीक्षा कर रहा है; होस्ट की अनुमति बाकी है। कृपया होस्ट से संपर्क करके निर्देश दें।” केवल देखे या पुष्टि किए गए तथ्य बताएँ। जो आपने स्वयं देखा है और जो किसी दूसरे ने बताया है, उनमें स्पष्ट अंतर रखें।",
+          "निर्देश ध्यान से सुनें और उनकी पुष्टि करें। संदेश समझ में न आए तो दोहराने या जरूरी जानकारी की स्पेलिंग बताने को कहें। स्थान, कमरे का नंबर, गेट, संख्या या महत्वपूर्ण निर्देश को वापस दोहराकर पुष्टि करें। अनुमान न लगाएँ। कोई निर्देश सुरक्षित तरीके से पूरा न कर सकें तो यह स्पष्ट बताकर स्पष्टीकरण या सहायता माँगें।",
+          "आपातकालीन सूचना तुरंत, सीधे और तथ्यात्मक होनी चाहिए। साइट का आपातकालीन चैनल या प्रक्रिया अपनाएँ और आपात स्थिति का प्रकार, सही स्थान, तत्काल खतरा, प्रभावित लोग (यदि जानकारी हो) और आवश्यक सहायता बताएँ। उदाहरण: “आपातकाल, कंट्रोल। दूसरी मंजिल के इलेक्ट्रिकल रूम के पास धुआँ दिखाई दे रहा है। मैं लोगों को दूर रख रहा हूँ; कृपया फायर रिस्पॉन्स टीम भेजें।” जरूरत होने पर साइट का अलार्म या आपात सूचना प्रक्रिया भी सक्रिय करें; केवल वायरलेस संदेश अलार्म का विकल्प नहीं है।",
+          "आपात स्थिति में चैनल को जरूरी संदेशों के लिए खाली रखें। सामान्य बातचीत रोकें, आपातकालीन संदेश के बीच न बोलें और कंट्रोल रूम के निर्देश अपनाएँ। रास्ता बंद होने या सहायता दल पहुँचने जैसी स्थिति बदलने पर अपडेट दें। अफवाह न फैलाएँ, कारण के बारे में अटकल न लगाएँ और हताहतों की अपुष्ट जानकारी घोषित न करें। प्रक्रिया के अनुसार स्थानीय आपातकालीन सेवा को फोन करना जरूरी हो तो उसमें देरी न करें।",
+          "वायरलेस बातचीत निजी नहीं होती। अन्य रेडियो उपयोगकर्ता या आसपास के लोग इसे सुन सकते हैं। पासवर्ड, एक्सेस कोड, व्यक्तिगत चिकित्सा जानकारी, पहचान-पत्र संख्या, ग्राहक की गोपनीय जानकारी या संवेदनशील सुरक्षा व्यवस्था रेडियो पर न बताएँ। जरूरी निजी जानकारी केवल स्वीकृत सुरक्षित माध्यम से और अधिकृत व्यक्ति को दें। नियोक्ता की स्पष्ट अनुमति के बिना रेडियो संदेश रिकॉर्ड, फोटो या साझा न करें।",
+          "रेडियो काम न करे तो उपकरण के निर्देशों के अनुसार पहले आवाज़ का स्तर, चैनल, बैटरी कनेक्शन और सिग्नल क्षेत्र जाँचें। अनुमति के बिना सिग्नल खोजने के लिए महत्वपूर्ण पोस्ट न छोड़ें। साइट का स्वीकृत वैकल्पिक माध्यम—जैसे फोन, इंटरकॉम या संदेशवाहक—इस्तेमाल करें और सुपरवाइज़र को बताएँ। तत्काल खतरा हो तो साइट की आपात प्रक्रिया अपनाएँ और जरूरत के अनुसार आपातकालीन सेवाओं से संपर्क करें।",
+          "शिफ्ट हैंडओवर के समय निर्देशानुसार रेडियो, बैटरी और सहायक उपकरण सौंपें। खराबी, कम बैटरी, उपकरण की कमी, चैनल समस्या और लंबित महत्वपूर्ण संदेश की जानकारी दें। जरूरत होने पर रेडियो लॉग या घटना रिकॉर्ड पूरा करें। पेशेवर वायरलेस उपयोग का अर्थ है केवल जरूरी बात करना, ध्यान से सुनना, गोपनीयता की रक्षा करना और सही संदेश सही समय पर सही व्यक्ति तक पहुँचाना।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Use calm, clear, respectful and concise language.",
+          "Know the site's approved channel, call signs and radio procedure; never assume old codes apply.",
+          "Check radio condition, battery, channel and coverage before duty.",
+          "Use PTT correctly, speak clearly and release the button to listen.",
+          "Identify the caller and location; communicate facts and the support required.",
+          "Repeat back critical details and ask for clarification instead of guessing.",
+          "Use the emergency procedure, keep the channel clear and give factual updates.",
+          "Never broadcast passwords or confidential personal/security information."
+        ],
+        "hi": [
+          "शांत, स्पष्ट, सम्मानजनक और संक्षिप्त भाषा का उपयोग करें।",
+          "साइट का निर्धारित चैनल, कॉल-साइन और रेडियो प्रक्रिया जानें; पुराने कोड को स्वतः मान्य न समझें।",
+          "ड्यूटी से पहले रेडियो, बैटरी, चैनल और सिग्नल की जाँच करें।",
+          "PTT सही तरीके से दबाएँ, स्पष्ट बोलें और सुनने के लिए बटन छोड़ें।",
+          "अपनी पहचान और स्थान बताएँ; तथ्य तथा आवश्यक सहायता स्पष्ट करें।",
+          "महत्वपूर्ण जानकारी दोहराकर पुष्टि करें; अनुमान लगाने के बजाय स्पष्टीकरण माँगें।",
+          "आपात प्रक्रिया अपनाएँ, चैनल खाली रखें और सही अपडेट दें।",
+          "पासवर्ड या गोपनीय व्यक्तिगत/सुरक्षा जानकारी रेडियो पर न बताएँ।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Smoke reported near an electrical room",
+          "hi": "इलेक्ट्रिकल रूम के पास धुआँ दिखाई देना"
+        },
+        "text": {
+          "en": "A guard on patrol notices smoke near an electrical room. The guard does not enter the room or touch electrical equipment. Using the site's emergency radio procedure, the guard calls Control, gives the exact building and floor location, describes the visible smoke and requests the emergency response team. The guard keeps people away from the area if it is safe to do so, follows the alarm and escalation procedure, listens for instructions and provides factual updates. The guard does not speculate about the cause or announce unconfirmed injuries.",
+          "hi": "गश्त के दौरान एक गार्ड को इलेक्ट्रिकल रूम के पास धुआँ दिखाई देता है। वह कमरे में प्रवेश नहीं करता और बिजली के उपकरण को नहीं छूता। साइट की आपातकालीन रेडियो प्रक्रिया अपनाकर वह कंट्रोल को कॉल करता है, बिल्डिंग और मंजिल का सही स्थान बताता है, दिखाई दे रहे धुएँ का विवरण देता है और आपातकालीन टीम भेजने का अनुरोध करता है। सुरक्षित हो तो लोगों को उस क्षेत्र से दूर रखता है, अलार्म और एस्केलेशन प्रक्रिया अपनाता है, निर्देश सुनता है और तथ्यात्मक अपडेट देता है। वह कारण के बारे में अनुमान नहीं लगाता और अपुष्ट चोटों की जानकारी घोषित नहीं करता।"
+        }
+      },
+      "summary": {
+        "en": "Effective communication is timely, accurate, brief and respectful. Know the local radio procedure, operate the device correctly, confirm critical instructions, protect confidential information and use emergency channels responsibly. If the radio fails, switch to the approved backup method and inform the supervisor.",
+        "hi": "प्रभावी संवाद समय पर, सही, संक्षिप्त और सम्मानजनक होता है। साइट की रेडियो प्रक्रिया जानें, उपकरण सही चलाएँ, महत्वपूर्ण निर्देशों की पुष्टि करें, गोपनीय जानकारी सुरक्षित रखें और आपातकालीन चैनल का जिम्मेदारी से उपयोग करें। रेडियो खराब हो तो स्वीकृत वैकल्पिक माध्यम अपनाकर सुपरवाइज़र को बताएँ।"
+      }
     }
   ]
 }
