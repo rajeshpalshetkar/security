@@ -601,6 +601,81 @@
         "en": "Treating Cuts, Burns and Fainting",
         "hi": "कटने, जलने और बेहोशी का उपचार"
       }
+    },
+    {
+      "id": "gb-l4",
+      "courseId": "guard-basics-001",
+      "durationMinutes": 24,
+      "title": {
+        "en": "Personal Safety, Uniform and Professional Discipline",
+        "hi": "व्यक्तिगत सुरक्षा, वर्दी और पेशेवर अनुशासन"
+      },
+      "body": {
+        "en": [
+          "Personal safety is the first responsibility of every security professional. A guard must be able to perform the assigned duty without creating avoidable danger to themselves or others. This means understanding the site risks, using the correct protective equipment, following instructions, staying alert and asking for support when a task is unsafe or outside your training. Do not confuse courage with taking unnecessary risks.",
+          "Before reporting for duty, be fit and ready to work. Get adequate rest, eat appropriately, maintain personal hygiene and report any condition that may affect safe performance through the employer's prescribed process. Do not report for safety-sensitive duty under the influence of alcohol, intoxicating substances or medicines that impair alertness. If you become unwell or excessively fatigued during a shift, inform the supervisor rather than hiding it.",
+          "Wear the uniform prescribed for your site and employer. It should be clean, presentable, suitable for the weather and work environment, and in serviceable condition. Wear the required shirt, trousers, belt, shoes, jacket or rain protection as instructed. Keep footwear properly fastened and suitable for standing and walking. Do not modify the uniform in a way that removes required identification or protective features.",
+          "Display your identity card or badge as required by site policy. It should be valid, readable and worn in the approved position. Never lend it to another person, exchange it with a colleague, alter it or allow an unauthorised person to use it. Report a lost, damaged or expired identity card promptly and follow the replacement procedure. A badge identifies your assigned role; it does not give you authority beyond the law, your training or site instructions.",
+          "Use personal protective equipment (PPE) appropriate to the task and risk. Depending on the site, this may include safety shoes, reflective vest, helmet, gloves, eye protection, mask or hearing protection. Check equipment before use and report damage or shortages. PPE reduces risk but does not make an unsafe task safe. Do not enter a hazardous area simply because you are wearing protective equipment; follow the site's permit, isolation and emergency rules.",
+          "Maintain safe posture and movement during long periods of standing, walking or sitting. Use designated walkways, watch for wet floors and uneven surfaces, avoid running unless an emergency procedure requires movement, and use handrails on stairs. Do not stand in the path of vehicles or block emergency exits. During outdoor duty, protect yourself from heat, rain and cold according to site arrangements, drink water as permitted and take authorised breaks.",
+          "Professional discipline begins with punctuality and a proper handover. Arrive early enough to change and receive instructions before the shift starts. Do not leave the post until the authorised relief has taken over, unless an emergency or supervisor instruction requires otherwise. Never abandon a post, sleep on duty, misuse a mobile phone, play games, use earphones that prevent you hearing instructions or engage in personal activities that distract from security responsibilities.",
+          "Follow the chain of command and communicate respectfully. Listen to instructions, repeat back important details when necessary and ask for clarification if an order is unclear or appears unsafe. Do not argue in front of visitors, residents, patients or staff. Raise disagreements privately through the correct channel. Do not falsify attendance, patrol checks, registers or incident reports, and never sign for a task that you did not perform.",
+          "Treat every person with courtesy, fairness and self-control. Speak clearly, use respectful language and avoid shouting, insults, threats, discriminatory remarks or unnecessary physical contact. Do not accept bribes, unauthorised gifts or favours in return for access or special treatment. Protect confidential information, photographs, access codes, keys and documents. Discuss site matters only with people who are authorised to receive that information.",
+          "Personal conduct outside the immediate post can also affect trust in the security team. Do not post photographs, videos, visitor details or internal incidents from the site on social media unless expressly authorised. Do not wear the uniform while engaging in behaviour that could bring the employer or client into disrepute. Follow the employer's policy on uniform use outside duty and return issued property when required.",
+          "Stress, provocation and fatigue can affect judgement. If a person insults you or challenges your authority, pause, keep a calm tone, maintain a safe distance and follow the escalation process. If you feel unwell, threatened or unable to continue safely, inform the supervisor and seek assistance. Do not retaliate, threaten punishment or use force to protect your pride. The objective is to keep the situation safe and get the right support.",
+          "At the end of duty, return keys, access cards, radios, equipment and documents as instructed. Report damage, shortages, hazards, unresolved incidents and any health or safety concern to the relieving guard or supervisor. Leave the post clean and orderly. A professional guard is judged not only by appearance, but by reliability, honesty, alertness, respectful conduct and the ability to follow safe procedures consistently."
+        ],
+        "hi": [
+          "हर सुरक्षा कर्मचारी की पहली जिम्मेदारी अपनी और दूसरों की सुरक्षा है। गार्ड को ऐसा काम करना चाहिए जिससे उसे या किसी अन्य व्यक्ति को अनावश्यक खतरा न हो। इसके लिए साइट के जोखिम समझना, सही सुरक्षा उपकरण इस्तेमाल करना, निर्देशों का पालन करना, सतर्क रहना और असुरक्षित या प्रशिक्षण से बाहर के काम में सहायता माँगना जरूरी है। साहस का अर्थ बेवजह जोखिम उठाना नहीं है।",
+          "ड्यूटी पर आने से पहले काम के लिए स्वस्थ और तैयार रहें। पर्याप्त आराम करें, उचित भोजन लें, व्यक्तिगत स्वच्छता रखें और ऐसी किसी स्थिति की जानकारी नियोक्ता की निर्धारित प्रक्रिया से दें जो सुरक्षित काम को प्रभावित कर सकती है। शराब, नशीले पदार्थ या ऐसी दवा के प्रभाव में सुरक्षा-संवेदनशील ड्यूटी न करें जिससे सतर्कता कम हो। शिफ्ट के दौरान तबीयत खराब हो या अत्यधिक थकान हो तो बात छिपाने के बजाय सुपरवाइज़र को बताएँ।",
+          "अपने परिसर और नियोक्ता द्वारा निर्धारित वर्दी पहनें। वर्दी साफ, व्यवस्थित, मौसम और काम के अनुकूल तथा अच्छी स्थिति में होनी चाहिए। निर्देश के अनुसार शर्ट, पैंट, बेल्ट, जूते, जैकेट या बारिश से बचाव के कपड़े पहनें। जूते ठीक से पहनें और वे लंबे समय तक खड़े रहने तथा चलने के लिए उपयुक्त हों। वर्दी में ऐसा बदलाव न करें जिससे जरूरी पहचान या सुरक्षा सुविधा हट जाए।",
+          "साइट नीति के अनुसार पहचान-पत्र या बैज स्पष्ट रूप से पहनें। वह वैध, पढ़ने योग्य और निर्धारित स्थान पर होना चाहिए। इसे किसी दूसरे व्यक्ति को न दें, सहकर्मी के साथ बदलें नहीं, इसमें बदलाव न करें और अनधिकृत व्यक्ति को उपयोग न करने दें। पहचान-पत्र खो जाए, खराब हो जाए या उसकी अवधि समाप्त हो जाए तो तुरंत सूचना देकर नया कार्ड पाने की प्रक्रिया अपनाएँ। पहचान-पत्र आपकी भूमिका बताता है; यह कानून, प्रशिक्षण या साइट निर्देशों से अधिक अधिकार नहीं देता।",
+          "काम और जोखिम के अनुसार व्यक्तिगत सुरक्षा उपकरण (PPE) इस्तेमाल करें। साइट के अनुसार सेफ्टी शूज़, रिफ्लेक्टिव जैकेट, हेलमेट, दस्ताने, आँखों की सुरक्षा, मास्क या कानों की सुरक्षा की जरूरत हो सकती है। उपयोग से पहले उपकरण जाँचें और खराबी या कमी की सूचना दें। PPE जोखिम कम करता है, लेकिन असुरक्षित काम को सुरक्षित नहीं बना देता। केवल PPE पहनकर किसी खतरनाक क्षेत्र में न जाएँ; साइट के परमिट, आइसोलेशन और आपातकालीन नियम अपनाएँ।",
+          "लंबे समय तक खड़े रहने, चलने या बैठने के दौरान शरीर की सुरक्षित स्थिति और गति बनाए रखें। निर्धारित रास्तों पर चलें, गीले फर्श और ऊबड़-खाबड़ सतह पर ध्यान दें, बिना जरूरत दौड़ें नहीं और सीढ़ियों पर रेलिंग का उपयोग करें। वाहन के रास्ते में खड़े न हों और आपातकालीन निकास बंद न करें। बाहरी ड्यूटी में साइट की व्यवस्था के अनुसार गर्मी, बारिश और ठंड से बचें, अनुमति के अनुसार पानी पिएँ और स्वीकृत विश्राम लें।",
+          "पेशेवर अनुशासन समय की पाबंदी और सही हैंडओवर से शुरू होता है। शिफ्ट शुरू होने से पहले वर्दी बदलने और निर्देश लेने के लिए पर्याप्त समय से पहुँचें। अधिकृत राहत गार्ड के ड्यूटी संभालने से पहले पोस्ट न छोड़ें, सिवाय आपात स्थिति या सुपरवाइज़र के निर्देश के। पोस्ट छोड़कर जाना, ड्यूटी पर सोना, मोबाइल का गलत उपयोग, गेम खेलना, ऐसी ईयरफोन लगाना जिससे निर्देश सुनाई न दें या निजी काम में लगे रहना सुरक्षा जिम्मेदारी के विरुद्ध है।",
+          "आदेश की शृंखला का पालन करें और सम्मान से संवाद करें। निर्देश ध्यान से सुनें, जरूरत होने पर जरूरी बात दोहराकर पुष्टि करें और आदेश अस्पष्ट या असुरक्षित लगे तो स्पष्टीकरण माँगें। आगंतुकों, निवासियों, मरीजों या कर्मचारियों के सामने बहस न करें। असहमति हो तो सही माध्यम से निजी तौर पर बात रखें। उपस्थिति, गश्त, रजिस्टर या घटना रिपोर्ट में गलत जानकारी न लिखें और जो काम आपने नहीं किया उस पर हस्ताक्षर न करें।",
+          "हर व्यक्ति के साथ विनम्रता, निष्पक्षता और आत्म-नियंत्रण से पेश आएँ। स्पष्ट बोलें और सम्मानजनक भाषा का उपयोग करें। चिल्लाना, अपमान, धमकी, भेदभावपूर्ण टिप्पणी या अनावश्यक शारीरिक संपर्क न करें। प्रवेश या विशेष सुविधा देने के बदले रिश्वत, अनधिकृत उपहार या एहसान स्वीकार न करें। गोपनीय जानकारी, फोटो, एक्सेस कोड, चाबियों और दस्तावेज़ों की सुरक्षा करें। परिसर की जानकारी केवल अधिकृत लोगों से साझा करें।",
+          "पोस्ट के बाहर का व्यवहार भी सुरक्षा टीम पर भरोसे को प्रभावित कर सकता है। नियोक्ता की स्पष्ट अनुमति के बिना साइट की फोटो, वीडियो, आगंतुकों का विवरण या अंदर की घटना सोशल मीडिया पर पोस्ट न करें। वर्दी पहनकर ऐसा व्यवहार न करें जिससे नियोक्ता या ग्राहक की प्रतिष्ठा को नुकसान पहुँचे। ड्यूटी के बाहर वर्दी के उपयोग संबंधी नीति अपनाएँ और माँगे जाने पर जारी की गई वस्तुएँ वापस करें।",
+          "तनाव, उकसावे और थकान से निर्णय लेने की क्षमता प्रभावित हो सकती है। कोई व्यक्ति अपमान करे या आपके अधिकार को चुनौती दे तो ठहरें, शांत आवाज़ रखें, सुरक्षित दूरी बनाएँ और एस्केलेशन प्रक्रिया अपनाएँ। तबीयत खराब हो, खतरा महसूस हो या सुरक्षित रूप से काम जारी रखना संभव न हो तो सुपरवाइज़र को बताकर सहायता लें। अपने सम्मान के लिए बदला न लें, दंड की धमकी न दें और बल प्रयोग न करें। उद्देश्य स्थिति को सुरक्षित रखना और सही सहायता बुलाना है।",
+          "ड्यूटी समाप्त होने पर निर्देशानुसार चाबियाँ, एक्सेस कार्ड, वायरलेस, उपकरण और दस्तावेज़ लौटाएँ। खराबी, कमी, खतरे, लंबित घटना और स्वास्थ्य या सुरक्षा संबंधी चिंता की जानकारी राहत गार्ड या सुपरवाइज़र को दें। पोस्ट साफ और व्यवस्थित छोड़ें। एक पेशेवर गार्ड की पहचान केवल वर्दी से नहीं, बल्कि भरोसेमंद काम, ईमानदारी, सतर्कता, सम्मानजनक व्यवहार और सुरक्षित प्रक्रिया का लगातार पालन करने से होती है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Report fit for duty, rested and free from anything that impairs alertness.",
+          "Wear the correct, clean uniform and display a valid identity card as required.",
+          "Use task-appropriate PPE, inspect it and report defects; PPE does not authorise unsafe work.",
+          "Use safe posture and routes; protect yourself from environmental and workplace hazards.",
+          "Be punctual, remain attentive and do not abandon the post or misuse personal devices.",
+          "Follow the chain of command, clarify unsafe instructions and keep all records truthful.",
+          "Treat everyone respectfully; reject bribes and protect confidential information.",
+          "Complete equipment return, incident reporting and handover before leaving duty."
+        ],
+        "hi": [
+          "स्वस्थ, पर्याप्त आराम के बाद और पूरी सतर्कता के साथ ड्यूटी पर आएँ।",
+          "सही और साफ वर्दी पहनें तथा वैध पहचान-पत्र निर्धारित तरीके से दिखाएँ।",
+          "काम के अनुसार PPE इस्तेमाल करें, उसकी जाँच करें और खराबी बताएँ; PPE असुरक्षित काम की अनुमति नहीं देता।",
+          "सुरक्षित मुद्रा और रास्ते अपनाएँ; कार्यस्थल तथा मौसम के जोखिमों से बचें।",
+          "समय पर आएँ, सतर्क रहें और पोस्ट न छोड़ें या निजी उपकरणों का गलत उपयोग न करें।",
+          "आदेश की शृंखला अपनाएँ, असुरक्षित निर्देश स्पष्ट करें और सभी रिकॉर्ड सही रखें।",
+          "सभी से सम्मानपूर्वक पेश आएँ; रिश्वत न लें और गोपनीय जानकारी सुरक्षित रखें।",
+          "ड्यूटी छोड़ने से पहले उपकरण लौटाएँ, घटनाएँ बताएँ और हैंडओवर पूरा करें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A guard is tired and being provoked at the gate",
+          "hi": "गेट पर थका हुआ गार्ड और उकसाने वाला आगंतुक"
+        },
+        "text": {
+          "en": "Near the end of a long shift, a visitor becomes angry about a delayed approval and insults the guard. The guard is tired and feels tempted to argue. Instead, the guard keeps a calm voice, maintains a safe distance, repeats the approved entry requirement and calls the supervisor for support. The guard does not leave the post, use insulting language or threaten the visitor. After the situation is controlled, the guard reports the incident factually and tells the relieving guard about the unresolved visitor issue. If fatigue is affecting safe performance, the guard informs the supervisor and requests relief according to policy.",
+          "hi": "लंबी शिफ्ट के अंत में अनुमति मिलने में देरी के कारण एक आगंतुक नाराज़ होकर गार्ड को अपशब्द कहता है। गार्ड थका हुआ है और बहस करने का मन होता है। लेकिन वह शांत आवाज़ में बात करता है, सुरक्षित दूरी रखता है, प्रवेश की स्वीकृत शर्त समझाता है और सहायता के लिए सुपरवाइज़र को बुलाता है। वह पोस्ट नहीं छोड़ता, अपमानजनक भाषा नहीं बोलता और आगंतुक को धमकी नहीं देता। स्थिति नियंत्रित होने के बाद वह घटना की तथ्यात्मक रिपोर्ट करता है और लंबित मामले की जानकारी राहत गार्ड को देता है। थकान से सुरक्षित काम प्रभावित हो रहा हो तो वह नीति के अनुसार सुपरवाइज़र को बताकर राहत माँगता है।"
+        }
+      },
+      "summary": {
+        "en": "Professional discipline means being fit, correctly equipped, properly identified, punctual, alert, honest and respectful. Protect yourself and others, follow the chain of command, safeguard confidential information and complete a responsible handover.",
+        "hi": "पेशेवर अनुशासन का अर्थ है स्वस्थ रहना, सही उपकरण और पहचान-पत्र रखना, समय पर आना, सतर्क और ईमानदार रहना तथा सभी से सम्मानपूर्वक व्यवहार करना। अपनी और दूसरों की सुरक्षा करें, आदेश की शृंखला अपनाएँ, गोपनीय जानकारी सुरक्षित रखें और जिम्मेदारी से हैंडओवर पूरा करें।"
+      }
     }
   ]
 }
