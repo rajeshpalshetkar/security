@@ -3,48 +3,82 @@
     {
       "id": "fs-l1",
       "courseId": "fire-safety-001",
-      "durationMinutes": 8,
+      "durationMinutes": 20,
       "title": {
-        "en": "Understanding Fire: The Fire Triangle",
-        "hi": "आग को समझना: अग्नि त्रिभुज"
+        "en": "Basics of Fire and Common Causes",
+        "hi": "आग की मूल बातें और आग लगने के सामान्य कारण"
       },
       "body": {
         "en": [
-          "Fire is a chemical reaction that needs three things at the same time: heat, fuel and oxygen. Together they are called the fire triangle.",
-          "Heat starts the fire, for example a spark, a hot surface or a short circuit. Fuel is anything that can burn, such as paper, wood, cloth, oil or gas. Oxygen is already present in normal air.",
-          "If you remove any one side of the triangle, the fire goes out. Cooling removes heat, closing a gas valve removes fuel, and covering the fire with a fire blanket or CO₂ removes oxygen."
+          "Fire is a rapid chemical reaction called combustion. It occurs when a combustible material reacts with oxygen and releases heat and light. A fire may begin as a small flame, smouldering material or overheating before visible flames appear. A guard's early observation and prompt reporting can prevent a small hazard from becoming a major emergency.",
+          "The basic fire triangle has three elements: heat, fuel and oxygen. Heat raises a material to the temperature at which it can ignite. Fuel is the material that burns, such as paper, wood, cloth, plastics, cooking oil, petrol, diesel, LPG or other combustible substances. Oxygen supports combustion and is normally present in the air. If one of these three elements is removed in a suitable and safe way, combustion can stop.",
+          "Heat sources include open flames, matches, lighters, cigarettes, cooking equipment, heaters, hot surfaces, sparks from tools, welding or cutting work, and electrical faults. A short circuit, overloaded socket, loose connection or damaged cable can generate enough heat to ignite nearby material. Not every electrical fault produces a visible flame at once; unusual heat, crackling, a burning smell or repeated tripping can be warning signs.",
+          "Common fuel sources in buildings include paper, cardboard, files, packaging, furniture, curtains, mattresses, textiles, plastics, cleaning chemicals, paints, solvents, fuels and cooking oils. Gas such as LPG can create a serious fire or explosion hazard if it leaks and meets an ignition source. The risk increases when combustible items are stored near electrical panels, heaters, cooking areas, generators or other heat sources.",
+          "Oxygen is present in normal air, so a fire can continue while fuel and heat remain available. Opening a door or window may supply additional air and can change how a fire develops. A guard should not open doors or windows to ventilate a fire area unless this is part of an authorised emergency plan. Do not use a fan to blow air towards smoke or flames.",
+          "Fire can spread by conduction, convection and radiation. Conduction transfers heat through materials such as metal pipes and structural elements. Convection carries hot gases and smoke upward and through corridors, stairwells or openings. Radiation transfers heat across space and can ignite nearby materials without direct contact. Closing doors behind an evacuation, when safe and without locking them, can help slow the spread of smoke and fire.",
+          "Electrical fires may be linked to overloaded extension boards, too many appliances on one socket, damaged insulation, poor connections, unauthorised wiring, faulty equipment or lack of maintenance. Do not overload sockets, use damaged cables, bypass protective devices or carry out electrical repairs unless trained and authorised. Report hot plugs, sparks, buzzing, scorch marks, burning odours and repeated circuit trips promptly.",
+          "Cooking-related fires can start when oil or fat overheats, food is left unattended, combustible packaging is kept near a stove, or gas equipment is faulty. Never throw water onto burning cooking oil or fat; it can cause violent splashing and spread the fire. Do not attempt to move a burning pan. Raise the alarm, keep people away and follow the site's trained response procedure.",
+          "Smoking materials, incense, candles, matches and other open flames can ignite waste, bedding, curtains, paper or stored goods. Follow no-smoking and open-flame rules. Ensure designated smoking areas are used where provided, and that smoking materials are fully extinguished in approved containers. Never empty a bin or ashtray when its contents may still be hot or smouldering.",
+          "Heating equipment, generators, boilers, vehicle engines, hot work and temporary electrical installations can introduce ignition sources. Keep required clearances around equipment, do not block ventilation openings and ensure contractors follow permit-to-work and fire-watch procedures where required. A guard should verify the relevant authorisation or report a suspected breach; do not independently approve hot work or operate technical equipment.",
+          "Good housekeeping reduces fire risk. Keep corridors, staircases, exits, fire doors, hydrants, hose reels, extinguishers, alarm call points and electrical panels accessible. Do not allow cartons, waste, furniture or vehicles to block escape routes or firefighting equipment. Store flammable liquids and gas cylinders only in designated approved areas, with required labels and controls. Report spills, leaks, damaged containers and unsafe storage immediately.",
+          "Recognise early warning signs: smoke, unusual burning or chemical smells, unexpected heat, sparks, glowing wires, crackling sounds, discoloured sockets, a gas odour, or an alarm activation. A warning sign may have more than one cause, so do not make a technical diagnosis. Keep a safe distance, alert the control room or supervisor and follow the site's reporting and emergency procedure.",
+          "If fire or smoke is discovered, raise the alarm and notify the control room immediately. Follow the site's emergency plan, guide people towards a safe exit if assigned and keep access clear for responders. Do not enter a smoke-filled area, use a lift, touch electrical equipment or take personal risks to investigate. Attempt to use an extinguisher only if the fire is very small, you are trained, the correct extinguisher is available, the alarm has been raised and you have a clear escape route. Evacuate if conditions are unsafe or the fire grows.",
+          "Never assume that switching off power, closing a gas valve, moving fuel or using an extinguisher is safe in every situation. Only operate an isolation switch or valve if you are trained, authorised, can reach it without approaching danger and the site's procedure directs you to do so. Do not touch damaged electrical equipment, attempt repairs or re-enter a fire-affected area. Leave technical isolation to authorised personnel when there is any doubt.",
+          "Prevention is a shared responsibility. A security guard contributes by carrying out assigned patrols, noticing unsafe conditions, keeping exits and fire equipment accessible, checking that contractors follow site rules, reporting defects and recording action taken. Do not ignore a small burning smell or a repeated alarm fault. Timely reporting, safe housekeeping and disciplined compliance with site procedures are more valuable than taking heroic risks."
         ],
         "hi": [
-          "आग एक रासायनिक अभिक्रिया है जिसके लिए तीन चीज़ें एक साथ चाहिए: ऊष्मा, ईंधन और ऑक्सीजन। इन्हें मिलाकर अग्नि त्रिभुज कहा जाता है।",
-          "ऊष्मा से आग शुरू होती है, जैसे चिंगारी, गर्म सतह या शॉर्ट सर्किट। ईंधन वह हर चीज़ है जो जल सकती है, जैसे कागज़, लकड़ी, कपड़ा, तेल या गैस। सामान्य हवा में ऑक्सीजन पहले से मौजूद रहती है।",
-          "त्रिभुज की कोई भी एक भुजा हटा देने पर आग बुझ जाती है। ठंडा करने से ऊष्मा हटती है, गैस का वाल्व बंद करने से ईंधन हटता है, और फ़ायर ब्लैंकेट या CO₂ से ढकने पर ऑक्सीजन हट जाती है।"
+          "आग एक तेज रासायनिक प्रक्रिया है जिसे दहन (Combustion) कहते हैं। इसमें जलने योग्य पदार्थ ऑक्सीजन के साथ प्रतिक्रिया करके गर्मी और प्रकाश छोड़ता है। आग छोटी लपट, सुलगती वस्तु या अत्यधिक गर्मी के रूप में शुरू हो सकती है; कई बार लपटें दिखाई देने से पहले खतरा पैदा हो जाता है। गार्ड का समय पर निरीक्षण और सूचना छोटी समस्या को बड़ी आपात स्थिति बनने से रोक सकता है।",
+          "आग के मूल अग्नि त्रिभुज में तीन तत्व होते हैं: ऊष्मा, ईंधन और ऑक्सीजन। ऊष्मा किसी पदार्थ को उस तापमान तक पहुँचाती है जहाँ वह जल सकता है। ईंधन वह सामग्री है जो जलती है, जैसे कागज़, लकड़ी, कपड़ा, प्लास्टिक, खाना पकाने का तेल, पेट्रोल, डीज़ल, LPG या अन्य ज्वलनशील पदार्थ। ऑक्सीजन दहन को सहारा देती है और सामान्य हवा में मौजूद रहती है। इन तीन तत्वों में से किसी एक को उचित और सुरक्षित तरीके से हटाने पर दहन रुक सकता है।",
+          "ऊष्मा के स्रोतों में खुली आग, माचिस, लाइटर, सिगरेट, खाना पकाने के उपकरण, हीटर, गर्म सतह, औजारों की चिंगारी, वेल्डिंग या कटिंग का काम और बिजली की खराबी शामिल हैं। शॉर्ट सर्किट, ओवरलोड सॉकेट, ढीला कनेक्शन या क्षतिग्रस्त तार इतनी गर्मी पैदा कर सकता है कि पास की सामग्री जल उठे। हर बिजली की खराबी में तुरंत लपटें दिखाई नहीं देतीं; असामान्य गर्मी, चटकने की आवाज़, जलने की गंध या बार-बार ट्रिप होना चेतावनी हो सकती है।",
+          "इमारतों में ईंधन के सामान्य स्रोत हैं: कागज़, गत्ते, फाइलें, पैकिंग सामग्री, फर्नीचर, पर्दे, गद्दे, कपड़ा, प्लास्टिक, सफाई के रसायन, पेंट, सॉल्वेंट, पेट्रोलियम पदार्थ और खाना पकाने का तेल। LPG जैसी गैस लीक होकर आग या विस्फोट का गंभीर खतरा पैदा कर सकती है, यदि उसे कोई ignition source मिल जाए। जब ज्वलनशील सामान बिजली पैनल, हीटर, खाना पकाने की जगह, जनरेटर या अन्य गर्मी के स्रोतों के पास रखा जाता है तो जोखिम बढ़ जाता है।",
+          "सामान्य हवा में ऑक्सीजन मौजूद रहती है, इसलिए जब तक ईंधन और गर्मी उपलब्ध हैं, आग जलती रह सकती है। दरवाजा या खिड़की खोलने से अतिरिक्त हवा पहुँच सकती है और आग का व्यवहार बदल सकता है। अधिकृत आपातकालीन योजना का हिस्सा न हो तो गार्ड आग वाले क्षेत्र को हवा देने के लिए दरवाजे या खिड़कियाँ न खोले। धुएँ या लपटों की दिशा में पंखा न चलाएँ।",
+          "आग का फैलाव चालन (Conduction), संवहन (Convection) और विकिरण (Radiation) से हो सकता है। चालन से गर्मी धातु के पाइप और इमारत के ढाँचे जैसी सामग्री से आगे बढ़ती है। संवहन से गर्म गैस और धुआँ ऊपर तथा गलियारों, सीढ़ियों या खुले रास्तों में फैलते हैं। विकिरण से गर्मी बिना सीधे संपर्क के भी आसपास की वस्तुओं को जला सकती है। निकासी के दौरान सुरक्षित हो तो अपने पीछे दरवाजे बंद करना, लेकिन ताला न लगाना, धुएँ और आग के फैलाव को धीमा करने में मदद कर सकता है।",
+          "बिजली से लगने वाली आग के कारणों में ओवरलोड एक्सटेंशन बोर्ड, एक सॉकेट में बहुत सारे उपकरण, खराब इन्सुलेशन, ढीले कनेक्शन, अनधिकृत वायरिंग, खराब उपकरण या रखरखाव की कमी शामिल हैं। सॉकेट पर अधिक भार न डालें, खराब तार न इस्तेमाल करें, सुरक्षा उपकरणों को बायपास न करें और प्रशिक्षण व अनुमति के बिना बिजली की मरम्मत न करें। गर्म प्लग, चिंगारी, भनभनाहट, जले निशान, जलने की गंध और बार-बार सर्किट ट्रिप होने की सूचना तुरंत दें।",
+          "खाना पकाने के दौरान तेल या चर्बी अधिक गर्म होने, भोजन बिना निगरानी छोड़ने, चूल्हे के पास ज्वलनशील पैकिंग रखने या गैस उपकरण खराब होने से आग लग सकती है। जलते हुए खाना पकाने के तेल या चर्बी पर कभी पानी न डालें; इससे गर्म तेल उछलकर आग फैला सकता है। जलते हुए बर्तन को उठाने या हटाने की कोशिश न करें। अलार्म बजाएँ, लोगों को दूर रखें और साइट की प्रशिक्षित प्रतिक्रिया प्रक्रिया अपनाएँ।",
+          "सिगरेट, अगरबत्ती, मोमबत्ती, माचिस और अन्य खुली लौ कचरे, बिस्तर, पर्दे, कागज़ या रखे हुए सामान में आग लगा सकते हैं। नो-स्मोकिंग और खुली आग से जुड़े नियम अपनाएँ। जहाँ निर्धारित धूम्रपान क्षेत्र हो, उसका उपयोग सुनिश्चित करें और धूम्रपान सामग्री को स्वीकृत पात्र में पूरी तरह बुझाएँ। ऐसी कूड़ेदान या ऐशट्रे खाली न करें जिसमें सामग्री अभी गर्म या सुलग रही हो सकती है।",
+          "हीटर, जनरेटर, बॉयलर, वाहन इंजन, hot work और अस्थायी बिजली व्यवस्था आग का स्रोत बन सकते हैं। उपकरणों के आसपास जरूरी खाली जगह रखें, हवा आने-जाने के रास्ते बंद न करें और ठेकेदारों द्वारा जहाँ जरूरी हो Permit-to-Work तथा Fire Watch प्रक्रिया अपनाना सुनिश्चित करें। गार्ड संबंधित अनुमति की पुष्टि कर सकता है या उल्लंघन की सूचना दे सकता है; वह स्वयं hot work को मंजूरी न दे और तकनीकी उपकरण न चलाए।",
+          "अच्छी हाउसकीपिंग आग का जोखिम कम करती है। गलियारे, सीढ़ियाँ, निकास, फायर डोर, हाइड्रेंट, होज रील, अग्निशामक, अलार्म कॉल पॉइंट और बिजली पैनल तक पहुँच खुली रखें। गत्ते, कचरा, फर्नीचर या वाहन से निकासी मार्ग और अग्निशमन उपकरणों को अवरुद्ध न होने दें। ज्वलनशील तरल और गैस सिलेंडर केवल निर्धारित स्वीकृत स्थानों पर, जरूरी लेबल और सुरक्षा नियंत्रण के साथ रखें। रिसाव, स्पिल, क्षतिग्रस्त कंटेनर और असुरक्षित भंडारण की सूचना तुरंत दें।",
+          "आग के शुरुआती संकेत पहचानें: धुआँ, जलने या रसायन की असामान्य गंध, अचानक गर्मी, चिंगारी, चमकते तार, चटकने की आवाज़, सॉकेट का रंग बदलना, गैस की गंध या अलार्म बजना। एक संकेत के कई कारण हो सकते हैं, इसलिए तकनीकी कारण का अनुमान न लगाएँ। सुरक्षित दूरी रखें, कंट्रोल रूम या सुपरवाइज़र को बताएँ और साइट की रिपोर्टिंग तथा आपातकालीन प्रक्रिया अपनाएँ।",
+          "आग या धुआँ दिखाई दे तो अलार्म बजाएँ और तुरंत कंट्रोल रूम को सूचना दें। साइट की आपात योजना अपनाएँ, जिम्मेदारी दी गई हो तो लोगों को सुरक्षित निकास की ओर मार्गदर्शन करें और responders के लिए रास्ता खुला रखें। धुएँ से भरे क्षेत्र में प्रवेश न करें, लिफ्ट का उपयोग न करें, बिजली उपकरण न छुएँ और जाँच के लिए अपनी जान जोखिम में न डालें। अग्निशामक का उपयोग केवल तभी करें जब आग बहुत छोटी हो, आप प्रशिक्षित हों, सही अग्निशामक उपलब्ध हो, अलार्म बज चुका हो और बाहर निकलने का रास्ता खुला हो। स्थिति असुरक्षित हो या आग बढ़े तो तुरंत बाहर निकलें।",
+          "यह न मानें कि हर स्थिति में बिजली बंद करना, गैस वाल्व बंद करना, ईंधन हटाना या अग्निशामक चलाना सुरक्षित है। Isolation switch या वाल्व तभी चलाएँ जब आप प्रशिक्षित और अधिकृत हों, खतरे के पास जाए बिना वहाँ पहुँच सकते हों और साइट प्रक्रिया ऐसा करने को कहती हो। क्षतिग्रस्त बिजली उपकरण न छुएँ, मरम्मत का प्रयास न करें और आग प्रभावित क्षेत्र में दोबारा प्रवेश न करें। संदेह होने पर तकनीकी isolation अधिकृत कर्मचारी पर छोड़ें।",
+          "आग से बचाव सभी की साझा जिम्मेदारी है। सुरक्षा गार्ड निर्धारित गश्त करके, असुरक्षित स्थिति पहचानकर, निकास और अग्निशमन उपकरणों का रास्ता खुला रखकर, ठेकेदारों के साइट नियमों का पालन देखकर, खराबी की सूचना देकर और कार्रवाई दर्ज करके योगदान देता है। जलने की हल्की गंध या बार-बार खराब होने वाले अलार्म को नजरअंदाज न करें। समय पर सूचना, सुरक्षित हाउसकीपिंग और साइट प्रक्रिया का अनुशासित पालन जोखिम भरे साहसिक कदमों से अधिक महत्वपूर्ण है।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Fire needs heat, fuel and oxygen together.",
-          "Removing any one of the three stops the fire.",
-          "Many fires start from electrical faults, cooking or careless smoking."
+          "Fire is combustion and requires heat, fuel and oxygen—the fire triangle.",
+          "Identify common ignition sources: electrical faults, cooking, smoking, open flames and hot work.",
+          "Recognise common fuels and keep them away from ignition sources.",
+          "Understand that smoke and heat can spread through openings and building materials.",
+          "Keep exits, fire doors, alarms, extinguishers and electrical panels accessible.",
+          "Notice early warning signs such as smoke, burning odour, sparks, unusual heat and gas smell.",
+          "Raise the alarm, report promptly and evacuate; never take unnecessary risks.",
+          "Operate switches, gas valves or extinguishers only when trained, authorised and safe."
         ],
         "hi": [
-          "आग के लिए ऊष्मा, ईंधन और ऑक्सीजन तीनों एक साथ चाहिए।",
-          "तीनों में से कोई एक हटाने पर आग रुक जाती है।",
-          "कई आग बिजली की खराबी, खाना पकाने या लापरवाही से धूम्रपान के कारण लगती हैं।"
+          "आग दहन है और इसके लिए ऊष्मा, ईंधन तथा ऑक्सीजन—अग्नि त्रिभुज—जरूरी हैं।",
+          "बिजली की खराबी, खाना पकाना, धूम्रपान, खुली लौ और hot work जैसे ignition sources पहचानें।",
+          "सामान्य ज्वलनशील पदार्थ पहचानें और उन्हें आग के स्रोतों से दूर रखें।",
+          "समझें कि धुआँ और गर्मी खुले रास्तों तथा इमारत की सामग्री से फैल सकते हैं।",
+          "निकास, फायर डोर, अलार्म, अग्निशामक और बिजली पैनल तक पहुँच खुली रखें।",
+          "धुआँ, जलने की गंध, चिंगारी, असामान्य गर्मी और गैस की गंध जैसे शुरुआती संकेत पहचानें।",
+          "अलार्म बजाएँ, तुरंत सूचना दें और सुरक्षित निकासी करें; अनावश्यक जोखिम न लें।",
+          "स्विच, गैस वाल्व या अग्निशामक तभी चलाएँ जब प्रशिक्षित, अधिकृत और सुरक्षित हों।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "Burning smell in the store room",
-          "hi": "स्टोर रूम में जलने की गंध"
+          "en": "Burning smell near an electrical panel",
+          "hi": "बिजली पैनल के पास जलने की गंध"
         },
         "text": {
-          "en": "During night patrol you notice a burning plastic smell near a switchboard in the store room. There is no flame yet, but the wire is hot. You switch off the supply from the main switch if it is safe, move cartons away from the board and inform your supervisor at once. You removed heat and fuel before a fire could begin.",
-          "hi": "रात की गश्त में आपको स्टोर रूम के स्विचबोर्ड के पास प्लास्टिक जलने की गंध आती है। अभी लपटें नहीं हैं, पर तार गर्म है। सुरक्षित होने पर आप मुख्य स्विच से बिजली बंद करते हैं, गत्ते के डिब्बे बोर्ड से दूर हटाते हैं और तुरंत सुपरवाइज़र को सूचित करते हैं। आपने आग शुरू होने से पहले ही ऊष्मा और ईंधन को हटा दिया।"
+          "en": "During a routine patrol, you notice a burning-plastic smell and a faint crackling sound near an electrical panel. There is no visible flame. You do not touch the panel, open it or move nearby cartons. You keep people away from the immediate area, inform the control room and supervisor, and follow the site's electrical-fault procedure. An authorised technician is asked to inspect it. You record the time, exact location, signs observed and notifications made. If smoke or fire appears, you raise the alarm and follow the emergency evacuation procedure.",
+          "hi": "नियमित गश्त के दौरान आपको बिजली पैनल के पास प्लास्टिक जलने की गंध और हल्की चटकने की आवाज़ आती है। कोई लपट दिखाई नहीं देती। आप पैनल को नहीं छूते, खोलते नहीं और पास रखे गत्ते हटाने की कोशिश नहीं करते। आप लोगों को उस जगह से दूर रखते हैं, कंट्रोल रूम और सुपरवाइज़र को सूचना देते हैं तथा साइट की electrical-fault प्रक्रिया अपनाते हैं। जाँच के लिए अधिकृत तकनीशियन को बुलाया जाता है। आप समय, सही स्थान, देखे गए संकेत और दी गई सूचनाएँ दर्ज करते हैं। धुआँ या आग दिखाई दे तो अलार्म बजाकर आपात निकासी प्रक्रिया अपनाते हैं।"
         }
       },
       "summary": {
-        "en": "Fire needs heat, fuel and oxygen. A guard who spots and removes one of them early can prevent a major fire.",
-        "hi": "आग को ऊष्मा, ईंधन और ऑक्सीजन चाहिए। जो गार्ड इनमें से किसी एक को समय रहते पहचानकर हटा दे, वह बड़ी आग रोक सकता है।"
+        "en": "Fire needs heat, fuel and oxygen. Electrical faults, cooking, smoking, open flames, hot work and unsafe storage are common risks. Guards help prevent fires through observation, housekeeping, clear access routes and prompt reporting. Never investigate, isolate equipment or fight a fire beyond your training and safe conditions.",
+        "hi": "आग के लिए ऊष्मा, ईंधन और ऑक्सीजन जरूरी हैं। बिजली की खराबी, खाना पकाना, धूम्रपान, खुली लौ, hot work और असुरक्षित भंडारण सामान्य जोखिम हैं। गार्ड निरीक्षण, हाउसकीपिंग, खुले निकास मार्ग और समय पर सूचना देकर आग रोकने में मदद करते हैं। प्रशिक्षण और सुरक्षित स्थिति से बाहर जाकर जाँच, तकनीकी isolation या आग बुझाने का प्रयास न करें।"
       }
     },
     {
