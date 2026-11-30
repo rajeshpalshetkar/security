@@ -1141,136 +1141,6 @@
       }
     },
     {
-      "id": "fa-l1",
-      "courseId": "first-aid-001",
-      "durationMinutes": 15,
-      "title": {
-        "en": "First Aid Basics and Emergency Assessment",
-        "hi": "प्राथमिक उपचार की मूल बातें और आपात स्थिति का आकलन"
-      },
-      "body": {
-        "en": [
-          "First aid is immediate, limited help given until professional medical care takes over. A security guard is not a doctor and must not diagnose, prescribe medicines or perform procedures beyond current training. The priorities are to protect life, prevent deterioration and support recovery while keeping everyone safe.",
-          "Before approaching, check for traffic, electricity, fire, smoke, gas, chemicals, violence, unstable structures and body fluids. Never enter an unsafe area. Call the control room and emergency services. Ask a colleague to guide responders. Use gloves or a suitable barrier if available and clean your hands before and after care.",
-          "Check response by speaking clearly and gently asking if the person can hear you. If there is no response, shout for help. Check normal breathing for no more than 10 seconds using your certified training. Occasional gasps or irregular gasping are not normal breathing. If unresponsive and not breathing normally, activate emergency response, send for an AED and start CPR if trained.",
-          "If unresponsive but breathing normally, use the recovery position when safe and when no suspected spinal injury requires a different approach. If conscious, ask what happened and where it hurts. Do not give food, drink or medicine to an unconscious, drowsy or confused person. Reassure them and avoid unnecessary movement.",
-          "In India call 112 or the site's designated emergency number. Give the exact location, access point, number affected, hazards, response and breathing status. Stay with the person, monitor changes, keep them warm and protect privacy. Do not move a person with possible head, neck, back or major limb injury unless there is immediate danger.",
-          "After handover, record objective facts: time and location, observed condition, actions, calls, arrival and handover times, and the role of the person receiving the casualty. Avoid guesses, blame and unnecessary medical details. Follow site privacy and incident-reporting rules."
-        ],
-        "hi": [
-          "प्राथमिक उपचार वह तुरंत दी जाने वाली सीमित मदद है जो पेशेवर चिकित्सा सहायता मिलने तक दी जाती है। सुरक्षा गार्ड डॉक्टर नहीं है; उसे निदान, दवा लिखना या अपने प्रशिक्षण से बाहर प्रक्रिया नहीं करनी चाहिए। उद्देश्य जीवन बचाना, स्थिति बिगड़ने से रोकना और सभी को सुरक्षित रखते हुए स्वस्थ होने में सहायता करना है।",
-          "पास जाने से पहले यातायात, बिजली, आग, धुआँ, गैस, रसायन, हिंसा, अस्थिर ढाँचे और शरीर के तरल पदार्थों का खतरा देखें। असुरक्षित क्षेत्र में प्रवेश न करें। कंट्रोल रूम और emergency services को कॉल करें। सहकर्मी से responders को रास्ता दिखाने को कहें। उपलब्ध हो तो दस्ताने या barrier पहनें और सहायता से पहले-बाद हाथ साफ करें।",
-          "स्पष्ट आवाज़ में बोलकर प्रतिक्रिया जाँचें। जवाब न मिले तो मदद के लिए पुकारें। प्रमाणित प्रशिक्षण के अनुसार अधिकतम 10 सेकंड तक सामान्य साँस जाँचें। कभी-कभार हाँफना सामान्य साँस नहीं है। व्यक्ति बेहोश है और सामान्य साँस नहीं ले रहा तो emergency response सक्रिय करें, AED मँगाएँ और प्रशिक्षित हों तो CPR शुरू करें।",
-          "व्यक्ति बेहोश है लेकिन सामान्य साँस ले रहा है तो सुरक्षित होने पर recovery position में रखें; रीढ़ की चोट का संदेह हो तो प्रशिक्षित निर्देश अपनाएँ। होश में हो तो पूछें क्या हुआ और कहाँ दर्द है। बेहोश, उनींदे या भ्रमित व्यक्ति को खाना, पानी या दवा न दें। भरोसा दिलाएँ और अनावश्यक movement न करें।",
-          "भारत में 112 या साइट के emergency number पर कॉल करें। सही स्थान, प्रवेश द्वार, प्रभावित लोगों की संख्या, खतरे और प्रतिक्रिया-साँस की स्थिति बताएँ। व्यक्ति के साथ रहें, बदलाव देखें, गर्म रखें और निजता बचाएँ। सिर, गर्दन, पीठ या बड़े अंग की चोट के संदेह में तत्काल खतरे के बिना न हिलाएँ।",
-          "handover के बाद समय-स्थान, देखी गई स्थिति, कार्रवाई, कॉल, सहायता पहुँचने और handover का समय तथा घायल को लेने वाले व्यक्ति का पद दर्ज करें। अनुमान, आरोप या अनावश्यक चिकित्सा जानकारी न लिखें। साइट की privacy और incident-reporting नीति अपनाएँ।"
-        ]
-      },
-      "keyPoints": {
-        "en": [
-          "First aid is temporary help, not a substitute for professional care.",
-          "Check scene safety before approaching.",
-          "Check response and normal breathing; gasping is not normal breathing.",
-          "Call 112 in India or follow the site's emergency plan.",
-          "Unresponsive and not breathing normally: get an AED and start CPR if trained.",
-          "Do not give food, drink or medicine to an unconscious person.",
-          "Monitor, reassure, protect privacy and avoid unnecessary movement.",
-          "Record facts and hand over to authorised responders."
-        ],
-        "hi": [
-          "प्राथमिक उपचार अस्थायी मदद है, पेशेवर चिकित्सा का विकल्प नहीं।",
-          "पास जाने से पहले घटनास्थल सुरक्षित है या नहीं जाँचें।",
-          "प्रतिक्रिया और सामान्य साँस जाँचें; gasping सामान्य साँस नहीं है।",
-          "भारत में 112 या साइट की emergency प्रक्रिया अपनाएँ।",
-          "बेहोश और सामान्य साँस न लेने वाले व्यक्ति के लिए AED मँगाएँ और प्रशिक्षित हों तो CPR करें।",
-          "बेहोश व्यक्ति को खाना, पानी या दवा न दें।",
-          "निगरानी करें, भरोसा दिलाएँ, निजता रखें और अनावश्यक movement न करें।",
-          "तथ्य दर्ज कर अधिकृत responders को handover करें।"
-        ]
-      },
-      "scenario": {
-        "title": {
-          "en": "Unresponsive visitor at the entrance",
-          "hi": "प्रवेश द्वार पर बेहोश आगंतुक"
-        },
-        "text": {
-          "en": "You find a visitor on the floor. You check for immediate danger, call for help, ask a colleague to call 112 and bring the AED, then assess response and breathing as trained. You do not give water. You monitor the visitor, follow the emergency plan and hand over with times and actions recorded.",
-          "hi": "आपको एक आगंतुक फर्श पर मिलता है। आप तत्काल खतरा देखते हैं, मदद बुलाते हैं, सहकर्मी से 112 पर कॉल और AED लाने को कहते हैं तथा प्रशिक्षण के अनुसार प्रतिक्रिया-साँस जाँचते हैं। पानी नहीं देते। निगरानी करते हैं, emergency plan अपनाते हैं और समय तथा कार्रवाई दर्ज करके handover करते हैं।"
-        }
-      },
-      "summary": {
-        "en": "First aid starts with scene safety, response and breathing checks, early emergency activation and care within your training.",
-        "hi": "प्राथमिक उपचार की शुरुआत सुरक्षा, प्रतिक्रिया-साँस की जाँच, तुरंत emergency call और अपने प्रशिक्षण के भीतर सहायता से होती है।"
-      }
-    },
-    {
-      "id": "fa-l2",
-      "courseId": "first-aid-001",
-      "durationMinutes": 15,
-      "title": {
-        "en": "Bleeding, Wounds and Burns",
-        "hi": "रक्तस्राव, घाव और जलना"
-      },
-      "body": {
-        "en": [
-          "Severe bleeding can cause life-threatening shock. Call emergency services for heavy, spurting or uncontrolled bleeding, a deep wound, an embedded object or signs of shock. Protect yourself from blood with gloves or a suitable barrier where available.",
-          "Expose a serious wound enough to identify the source and apply firm, continuous direct pressure with sterile gauze or a clean cloth. If blood soaks through, add material on top without removing the first layer. Do not repeatedly lift the dressing. Keep the person still and warm while urgent help is arranged.",
-          "Never pull an embedded object out or press directly on it. Apply pressure around it and support it with bulky dressings if available. Do not push exposed tissue or bone back into a wound. Do not delay emergency care to clean a deep or heavily bleeding wound.",
-          "For a small superficial cut after serious bleeding is controlled, rinse with clean running water and cover with a sterile dressing. Seek medical advice for deep, dirty, bite wounds, signs of infection or possible outdated tetanus protection. Do not apply unknown powders or home remedies.",
-          "For a thermal burn, stop the burning process safely and cool the area under cool or lukewarm running water for 20 minutes as soon as possible. Remove jewellery and loose clothing near the burn only if not stuck. Do not pull away material stuck to skin; keep the rest of the person warm.",
-          "Never apply ice, toothpaste, butter, oil, creams or powders. Do not burst blisters. After cooling, loosely cover with a sterile non-fluffy dressing or clean cling film laid over the burn; do not wrap tightly or put cling film on the face. Get urgent medical care for large, deep, chemical or electrical burns, burns to face/hands/feet/genitals/major joints, or burns in children or vulnerable people.",
-          "For chemical burns, protect yourself and follow the site's chemical procedure and product safety data. Remove dry powder carefully only if instructed, then rinse with plenty of clean water unless product-specific instructions say otherwise. Remove contaminated clothing safely and call emergency services or poison advice. Electrical burns may hide internal injury: do not touch a person still in contact with electricity; ensure authorised isolation, call for help and arrange urgent assessment.",
-          "Watch for shock: pale, cold or clammy skin, weakness, dizziness, rapid breathing, confusion or collapse. Call emergency services, keep the person warm and reassured, give no food or drink and monitor breathing. Use a tourniquet only with specific training and an approved device under site protocol."
-        ],
-        "hi": [
-          "गंभीर रक्तस्राव से जानलेवा shock हो सकता है। बहुत अधिक, फुहार की तरह या न रुकने वाला खून, गहरा घाव, फँसी वस्तु या shock के संकेत हों तो emergency services बुलाएँ। उपलब्ध हो तो दस्ताने या barrier से स्वयं को खून से बचाएँ।",
-          "गंभीर घाव को स्रोत देखने जितना खोलें और sterile gauze या साफ कपड़े से लगातार मजबूत सीधा दबाव दें। कपड़ा भीग जाए तो पहली परत हटाए बिना ऊपर और सामग्री रखें। dressing बार-बार न उठाएँ। तत्काल मदद बुलाते हुए व्यक्ति को स्थिर और गर्म रखें।",
-          "घाव में फँसी वस्तु कभी न निकालें और उस पर सीधे दबाव न दें। उसके आसपास दबाव दें और उपलब्ध हो तो मोटी dressing से सहारा दें। बाहर निकले ऊतक या हड्डी को वापस अंदर न धकेलें। गहरे या बहुत खून बहते घाव को साफ करने के लिए emergency care में देरी न करें।",
-          "छोटे सतही कट में गंभीर रक्तस्राव रुकने के बाद साफ बहते पानी से धोएँ और sterile dressing लगाएँ। गहरे, गंदे, काटने से हुए घाव, संक्रमण या tetanus सुरक्षा पुरानी होने की आशंका में चिकित्सा सलाह लें। अज्ञात पाउडर या घरेलू नुस्खे न लगाएँ।",
-          "गर्मी से जलने पर सुरक्षित तरीके से जलना रोकें और जल्द से जल्द 20 मिनट तक ठंडे या सामान्य ठंडक वाले बहते पानी से ठंडा करें। पास की jewellery और ढीले कपड़े तभी हटाएँ जब त्वचा से चिपके न हों। चिपकी सामग्री न खींचें; शरीर के बाकी हिस्से को गर्म रखें।",
-          "बर्फ, टूथपेस्ट, मक्खन, तेल, क्रीम या पाउडर न लगाएँ। फफोले न फोड़ें। ठंडा करने के बाद sterile non-fluffy dressing या साफ cling film ऊपर से ढीला रखें; कसकर न लपेटें और चेहरे पर cling film न लगाएँ। बड़े, गहरे, chemical/electrical burns, चेहरे/हाथ/पैर/जननांग/बड़े जोड़ के जलने या बच्चे/कमजोर व्यक्ति के जलने पर तत्काल चिकित्सा सहायता लें।",
-          "Chemical burn में स्वयं को सुरक्षित रखें और साइट की chemical प्रक्रिया तथा product safety data अपनाएँ। सूखा पाउडर केवल निर्देश मिलने पर सावधानी से हटाएँ, फिर product-specific निर्देश अलग न हों तो खूब साफ पानी से धोएँ। दूषित कपड़े सुरक्षित रूप से हटाएँ और emergency services या poison advice को कॉल करें। Electrical burn में अंदरूनी चोट छिपी हो सकती है: बिजली संपर्क में व्यक्ति को न छुएँ; अधिकृत isolation सुनिश्चित कर मदद बुलाएँ और तुरंत जाँच कराएँ।",
-          "Shock के संकेत देखें: पीली, ठंडी या चिपचिपी त्वचा, कमजोरी, चक्कर, तेज साँस, भ्रम या गिरना। emergency services बुलाएँ, व्यक्ति को गर्म रखें, भरोसा दिलाएँ, खाना-पानी न दें और साँस देखते रहें। Tourniquet केवल विशेष प्रशिक्षण और साइट protocol के स्वीकृत उपकरण से लगाएँ।"
-        ]
-      },
-      "keyPoints": {
-        "en": [
-          "Control severe bleeding with firm continuous direct pressure.",
-          "Do not remove an embedded object; press around it.",
-          "Do not delay emergency help for deep or uncontrolled wounds.",
-          "Cool thermal burns under cool running water for 20 minutes.",
-          "Never apply ice, toothpaste, butter, oil or powders; do not burst blisters.",
-          "Chemical/electrical burns require urgent procedure-led care and medical assessment.",
-          "Watch for shock; keep warm and give nothing to eat or drink.",
-          "Tourniquet only with specific training and approved protocol."
-        ],
-        "hi": [
-          "गंभीर रक्तस्राव पर लगातार मजबूत सीधा दबाव दें।",
-          "फँसी वस्तु न निकालें; उसके आसपास दबाव दें।",
-          "गहरे या न रुकने वाले घाव में emergency help में देरी न करें।",
-          "गर्मी से जले हिस्से को 20 मिनट बहते पानी से ठंडा करें।",
-          "बर्फ, टूथपेस्ट, मक्खन, तेल या पाउडर न लगाएँ; फफोले न फोड़ें।",
-          "Chemical/electrical burns में तुरंत सुरक्षित प्रक्रिया और medical assessment जरूरी है।",
-          "Shock के संकेत देखें; गर्म रखें और खाने-पीने को कुछ न दें।",
-          "Tourniquet केवल विशेष प्रशिक्षण और स्वीकृत protocol से लगाएँ।"
-        ]
-      },
-      "scenario": {
-        "title": {
-          "en": "Severe bleeding in a public area",
-          "hi": "सार्वजनिक स्थान पर गंभीर रक्तस्राव"
-        },
-        "text": {
-          "en": "A visitor has a deep forearm cut and heavy bleeding. You put on gloves, call 112 and ask for the first-aid kit. You apply firm direct pressure and do not lift the dressing repeatedly. When soaked, you add another layer on top. You keep the visitor still and warm and hand over to medical responders with the time and actions recorded.",
-          "hi": "एक आगंतुक के हाथ पर गहरा कट है और बहुत खून बह रहा है। आप दस्ताने पहनते हैं, 112 पर कॉल करते हैं और first-aid kit मँगाते हैं। मजबूत सीधा दबाव देते हैं और dressing बार-बार नहीं उठाते। भीगने पर उसके ऊपर दूसरी परत रखते हैं। आगंतुक को स्थिर और गर्म रखते हैं तथा समय और कार्रवाई दर्ज करके चिकित्सा कर्मियों को handover करते हैं।"
-        }
-      },
-      "summary": {
-        "en": "For serious bleeding, protect yourself, call for help and maintain direct pressure. Cool thermal burns with running water for 20 minutes. Avoid home remedies and arrange medical assessment for serious injuries.",
-        "hi": "गंभीर रक्तस्राव में स्वयं को सुरक्षित रखें, मदद बुलाएँ और सीधा दबाव बनाए रखें। गर्मी से जलने पर 20 मिनट बहते पानी से ठंडा करें। घरेलू नुस्खे न लगाएँ और गंभीर चोट में medical assessment कराएँ।"
-      }
-    },
-    {
       "id": "gb-l4",
       "courseId": "guard-basics-001",
       "durationMinutes": 24,
@@ -2605,6 +2475,89 @@
       }
     },
     {
+      "id": "fa-l1",
+      "courseId": "first-aid-001",
+      "durationMinutes": 12,
+      "status": "coming-soon",
+      "title": {
+        "en": "Checking a Person in an Emergency",
+        "hi": "आपात स्थिति में व्यक्ति की जाँच"
+      }
+    },
+    {
+      "id": "fa-l2",
+      "courseId": "first-aid-001",
+      "durationMinutes": 12,
+      "status": "coming-soon",
+      "title": {
+        "en": "Treating Cuts, Burns and Fainting",
+        "hi": "कटने, जलने और बेहोशी का उपचार"
+      }
+    },
+    {
+      "id": "fa-l5",
+      "courseId": "first-aid-001",
+      "durationMinutes": 15,
+      "title": {
+        "en": "First Aid Basics and Emergency Assessment",
+        "hi": "प्राथमिक उपचार की मूल बातें और आपात स्थिति का आकलन"
+      },
+      "body": {
+        "en": [
+          "First aid is immediate, limited help given until professional medical care takes over. A security guard is not a doctor and must not diagnose, prescribe medicines or perform procedures beyond current training. The priorities are to protect life, prevent deterioration and support recovery while keeping everyone safe.",
+          "Before approaching, check for traffic, electricity, fire, smoke, gas, chemicals, violence, unstable structures and body fluids. Never enter an unsafe area. Call the control room and emergency services. Ask a colleague to guide responders. Use gloves or a suitable barrier if available and clean your hands before and after care.",
+          "Check response by speaking clearly and gently asking if the person can hear you. If there is no response, shout for help. Check normal breathing for no more than 10 seconds using your certified training. Occasional gasps or irregular gasping are not normal breathing. If unresponsive and not breathing normally, activate emergency response, send for an AED and start CPR if trained.",
+          "If unresponsive but breathing normally, use the recovery position when safe and when no suspected spinal injury requires a different approach. If conscious, ask what happened and where it hurts. Do not give food, drink or medicine to an unconscious, drowsy or confused person. Reassure them and avoid unnecessary movement.",
+          "In India call 112 or the site's designated emergency number. Give the exact location, access point, number affected, hazards, response and breathing status. Stay with the person, monitor changes, keep them warm and protect privacy. Do not move a person with possible head, neck, back or major limb injury unless there is immediate danger.",
+          "After handover, record objective facts: time and location, observed condition, actions, calls, arrival and handover times, and the role of the person receiving the casualty. Avoid guesses, blame and unnecessary medical details. Follow site privacy and incident-reporting rules."
+        ],
+        "hi": [
+          "प्राथमिक उपचार वह तुरंत दी जाने वाली सीमित मदद है जो पेशेवर चिकित्सा सहायता मिलने तक दी जाती है। सुरक्षा गार्ड डॉक्टर नहीं है; उसे निदान, दवा लिखना या अपने प्रशिक्षण से बाहर प्रक्रिया नहीं करनी चाहिए। उद्देश्य जीवन बचाना, स्थिति बिगड़ने से रोकना और सभी को सुरक्षित रखते हुए स्वस्थ होने में सहायता करना है।",
+          "पास जाने से पहले यातायात, बिजली, आग, धुआँ, गैस, रसायन, हिंसा, अस्थिर ढाँचे और शरीर के तरल पदार्थों का खतरा देखें। असुरक्षित क्षेत्र में प्रवेश न करें। कंट्रोल रूम और emergency services को कॉल करें। सहकर्मी से responders को रास्ता दिखाने को कहें। उपलब्ध हो तो दस्ताने या barrier पहनें और सहायता से पहले-बाद हाथ साफ करें।",
+          "स्पष्ट आवाज़ में बोलकर प्रतिक्रिया जाँचें। जवाब न मिले तो मदद के लिए पुकारें। प्रमाणित प्रशिक्षण के अनुसार अधिकतम 10 सेकंड तक सामान्य साँस जाँचें। कभी-कभार हाँफना सामान्य साँस नहीं है। व्यक्ति बेहोश है और सामान्य साँस नहीं ले रहा तो emergency response सक्रिय करें, AED मँगाएँ और प्रशिक्षित हों तो CPR शुरू करें।",
+          "व्यक्ति बेहोश है लेकिन सामान्य साँस ले रहा है तो सुरक्षित होने पर recovery position में रखें; रीढ़ की चोट का संदेह हो तो प्रशिक्षित निर्देश अपनाएँ। होश में हो तो पूछें क्या हुआ और कहाँ दर्द है। बेहोश, उनींदे या भ्रमित व्यक्ति को खाना, पानी या दवा न दें। भरोसा दिलाएँ और अनावश्यक movement न करें।",
+          "भारत में 112 या साइट के emergency number पर कॉल करें। सही स्थान, प्रवेश द्वार, प्रभावित लोगों की संख्या, खतरे और प्रतिक्रिया-साँस की स्थिति बताएँ। व्यक्ति के साथ रहें, बदलाव देखें, गर्म रखें और निजता बचाएँ। सिर, गर्दन, पीठ या बड़े अंग की चोट के संदेह में तत्काल खतरे के बिना न हिलाएँ।",
+          "handover के बाद समय-स्थान, देखी गई स्थिति, कार्रवाई, कॉल, सहायता पहुँचने और handover का समय तथा घायल को लेने वाले व्यक्ति का पद दर्ज करें। अनुमान, आरोप या अनावश्यक चिकित्सा जानकारी न लिखें। साइट की privacy और incident-reporting नीति अपनाएँ।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "First aid is temporary help, not a substitute for professional care.",
+          "Check scene safety before approaching.",
+          "Check response and normal breathing; gasping is not normal breathing.",
+          "Call 112 in India or follow the site's emergency plan.",
+          "Unresponsive and not breathing normally: get an AED and start CPR if trained.",
+          "Do not give food, drink or medicine to an unconscious person.",
+          "Monitor, reassure, protect privacy and avoid unnecessary movement.",
+          "Record facts and hand over to authorised responders."
+        ],
+        "hi": [
+          "प्राथमिक उपचार अस्थायी मदद है, पेशेवर चिकित्सा का विकल्प नहीं।",
+          "पास जाने से पहले घटनास्थल सुरक्षित है या नहीं जाँचें।",
+          "प्रतिक्रिया और सामान्य साँस जाँचें; gasping सामान्य साँस नहीं है।",
+          "भारत में 112 या साइट की emergency प्रक्रिया अपनाएँ।",
+          "बेहोश और सामान्य साँस न लेने वाले व्यक्ति के लिए AED मँगाएँ और प्रशिक्षित हों तो CPR करें।",
+          "बेहोश व्यक्ति को खाना, पानी या दवा न दें।",
+          "निगरानी करें, भरोसा दिलाएँ, निजता रखें और अनावश्यक movement न करें।",
+          "तथ्य दर्ज कर अधिकृत responders को handover करें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Unresponsive visitor at the entrance",
+          "hi": "प्रवेश द्वार पर बेहोश आगंतुक"
+        },
+        "text": {
+          "en": "You find a visitor on the floor. You check for immediate danger, call for help, ask a colleague to call 112 and bring the AED, then assess response and breathing as trained. You do not give water. You monitor the visitor, follow the emergency plan and hand over with times and actions recorded.",
+          "hi": "आपको एक आगंतुक फर्श पर मिलता है। आप तत्काल खतरा देखते हैं, मदद बुलाते हैं, सहकर्मी से 112 पर कॉल और AED लाने को कहते हैं तथा प्रशिक्षण के अनुसार प्रतिक्रिया-साँस जाँचते हैं। पानी नहीं देते। निगरानी करते हैं, emergency plan अपनाते हैं और समय तथा कार्रवाई दर्ज करके handover करते हैं।"
+        }
+      },
+      "summary": {
+        "en": "First aid starts with scene safety, response and breathing checks, early emergency activation and care within your training.",
+        "hi": "प्राथमिक उपचार की शुरुआत सुरक्षा, प्रतिक्रिया-साँस की जाँच, तुरंत emergency call और अपने प्रशिक्षण के भीतर सहायता से होती है।"
+      }
+    },
+    {
       "id": "fa-l3",
       "courseId": "first-aid-001",
       "durationMinutes": 15,
@@ -2665,6 +2618,73 @@
       "summary": {
         "en": "Early CPR and AED use matter. Follow device prompts, keep everyone clear during analysis and shock, and minimise interruptions.",
         "hi": "जल्दी CPR और AED का उपयोग महत्वपूर्ण है। Device के निर्देश मानें, analysis और shock के समय सभी को दूर रखें तथा रुकावट कम रखें।"
+      }
+    },
+    {
+      "id": "fa-l6",
+      "courseId": "first-aid-001",
+      "durationMinutes": 15,
+      "title": {
+        "en": "Bleeding, Wounds and Burns",
+        "hi": "रक्तस्राव, घाव और जलना"
+      },
+      "body": {
+        "en": [
+          "Severe bleeding can cause life-threatening shock. Call emergency services for heavy, spurting or uncontrolled bleeding, a deep wound, an embedded object or signs of shock. Protect yourself from blood with gloves or a suitable barrier where available.",
+          "Expose a serious wound enough to identify the source and apply firm, continuous direct pressure with sterile gauze or a clean cloth. If blood soaks through, add material on top without removing the first layer. Do not repeatedly lift the dressing. Keep the person still and warm while urgent help is arranged.",
+          "Never pull an embedded object out or press directly on it. Apply pressure around it and support it with bulky dressings if available. Do not push exposed tissue or bone back into a wound. Do not delay emergency care to clean a deep or heavily bleeding wound.",
+          "For a small superficial cut after serious bleeding is controlled, rinse with clean running water and cover with a sterile dressing. Seek medical advice for deep, dirty, bite wounds, signs of infection or possible outdated tetanus protection. Do not apply unknown powders or home remedies.",
+          "For a thermal burn, stop the burning process safely and cool the area under cool or lukewarm running water for 20 minutes as soon as possible. Remove jewellery and loose clothing near the burn only if not stuck. Do not pull away material stuck to skin; keep the rest of the person warm.",
+          "Never apply ice, toothpaste, butter, oil, creams or powders. Do not burst blisters. After cooling, loosely cover with a sterile non-fluffy dressing or clean cling film laid over the burn; do not wrap tightly or put cling film on the face. Get urgent medical care for large, deep, chemical or electrical burns, burns to face/hands/feet/genitals/major joints, or burns in children or vulnerable people.",
+          "For chemical burns, protect yourself and follow the site's chemical procedure and product safety data. Remove dry powder carefully only if instructed, then rinse with plenty of clean water unless product-specific instructions say otherwise. Remove contaminated clothing safely and call emergency services or poison advice. Electrical burns may hide internal injury: do not touch a person still in contact with electricity; ensure authorised isolation, call for help and arrange urgent assessment.",
+          "Watch for shock: pale, cold or clammy skin, weakness, dizziness, rapid breathing, confusion or collapse. Call emergency services, keep the person warm and reassured, give no food or drink and monitor breathing. Use a tourniquet only with specific training and an approved device under site protocol."
+        ],
+        "hi": [
+          "गंभीर रक्तस्राव से जानलेवा shock हो सकता है। बहुत अधिक, फुहार की तरह या न रुकने वाला खून, गहरा घाव, फँसी वस्तु या shock के संकेत हों तो emergency services बुलाएँ। उपलब्ध हो तो दस्ताने या barrier से स्वयं को खून से बचाएँ।",
+          "गंभीर घाव को स्रोत देखने जितना खोलें और sterile gauze या साफ कपड़े से लगातार मजबूत सीधा दबाव दें। कपड़ा भीग जाए तो पहली परत हटाए बिना ऊपर और सामग्री रखें। dressing बार-बार न उठाएँ। तत्काल मदद बुलाते हुए व्यक्ति को स्थिर और गर्म रखें।",
+          "घाव में फँसी वस्तु कभी न निकालें और उस पर सीधे दबाव न दें। उसके आसपास दबाव दें और उपलब्ध हो तो मोटी dressing से सहारा दें। बाहर निकले ऊतक या हड्डी को वापस अंदर न धकेलें। गहरे या बहुत खून बहते घाव को साफ करने के लिए emergency care में देरी न करें।",
+          "छोटे सतही कट में गंभीर रक्तस्राव रुकने के बाद साफ बहते पानी से धोएँ और sterile dressing लगाएँ। गहरे, गंदे, काटने से हुए घाव, संक्रमण या tetanus सुरक्षा पुरानी होने की आशंका में चिकित्सा सलाह लें। अज्ञात पाउडर या घरेलू नुस्खे न लगाएँ।",
+          "गर्मी से जलने पर सुरक्षित तरीके से जलना रोकें और जल्द से जल्द 20 मिनट तक ठंडे या सामान्य ठंडक वाले बहते पानी से ठंडा करें। पास की jewellery और ढीले कपड़े तभी हटाएँ जब त्वचा से चिपके न हों। चिपकी सामग्री न खींचें; शरीर के बाकी हिस्से को गर्म रखें।",
+          "बर्फ, टूथपेस्ट, मक्खन, तेल, क्रीम या पाउडर न लगाएँ। फफोले न फोड़ें। ठंडा करने के बाद sterile non-fluffy dressing या साफ cling film ऊपर से ढीला रखें; कसकर न लपेटें और चेहरे पर cling film न लगाएँ। बड़े, गहरे, chemical/electrical burns, चेहरे/हाथ/पैर/जननांग/बड़े जोड़ के जलने या बच्चे/कमजोर व्यक्ति के जलने पर तत्काल चिकित्सा सहायता लें।",
+          "Chemical burn में स्वयं को सुरक्षित रखें और साइट की chemical प्रक्रिया तथा product safety data अपनाएँ। सूखा पाउडर केवल निर्देश मिलने पर सावधानी से हटाएँ, फिर product-specific निर्देश अलग न हों तो खूब साफ पानी से धोएँ। दूषित कपड़े सुरक्षित रूप से हटाएँ और emergency services या poison advice को कॉल करें। Electrical burn में अंदरूनी चोट छिपी हो सकती है: बिजली संपर्क में व्यक्ति को न छुएँ; अधिकृत isolation सुनिश्चित कर मदद बुलाएँ और तुरंत जाँच कराएँ।",
+          "Shock के संकेत देखें: पीली, ठंडी या चिपचिपी त्वचा, कमजोरी, चक्कर, तेज साँस, भ्रम या गिरना। emergency services बुलाएँ, व्यक्ति को गर्म रखें, भरोसा दिलाएँ, खाना-पानी न दें और साँस देखते रहें। Tourniquet केवल विशेष प्रशिक्षण और साइट protocol के स्वीकृत उपकरण से लगाएँ।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Control severe bleeding with firm continuous direct pressure.",
+          "Do not remove an embedded object; press around it.",
+          "Do not delay emergency help for deep or uncontrolled wounds.",
+          "Cool thermal burns under cool running water for 20 minutes.",
+          "Never apply ice, toothpaste, butter, oil or powders; do not burst blisters.",
+          "Chemical/electrical burns require urgent procedure-led care and medical assessment.",
+          "Watch for shock; keep warm and give nothing to eat or drink.",
+          "Tourniquet only with specific training and approved protocol."
+        ],
+        "hi": [
+          "गंभीर रक्तस्राव पर लगातार मजबूत सीधा दबाव दें।",
+          "फँसी वस्तु न निकालें; उसके आसपास दबाव दें।",
+          "गहरे या न रुकने वाले घाव में emergency help में देरी न करें।",
+          "गर्मी से जले हिस्से को 20 मिनट बहते पानी से ठंडा करें।",
+          "बर्फ, टूथपेस्ट, मक्खन, तेल या पाउडर न लगाएँ; फफोले न फोड़ें।",
+          "Chemical/electrical burns में तुरंत सुरक्षित प्रक्रिया और medical assessment जरूरी है।",
+          "Shock के संकेत देखें; गर्म रखें और खाने-पीने को कुछ न दें।",
+          "Tourniquet केवल विशेष प्रशिक्षण और स्वीकृत protocol से लगाएँ।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Severe bleeding in a public area",
+          "hi": "सार्वजनिक स्थान पर गंभीर रक्तस्राव"
+        },
+        "text": {
+          "en": "A visitor has a deep forearm cut and heavy bleeding. You put on gloves, call 112 and ask for the first-aid kit. You apply firm direct pressure and do not lift the dressing repeatedly. When soaked, you add another layer on top. You keep the visitor still and warm and hand over to medical responders with the time and actions recorded.",
+          "hi": "एक आगंतुक के हाथ पर गहरा कट है और बहुत खून बह रहा है। आप दस्ताने पहनते हैं, 112 पर कॉल करते हैं और first-aid kit मँगाते हैं। मजबूत सीधा दबाव देते हैं और dressing बार-बार नहीं उठाते। भीगने पर उसके ऊपर दूसरी परत रखते हैं। आगंतुक को स्थिर और गर्म रखते हैं तथा समय और कार्रवाई दर्ज करके चिकित्सा कर्मियों को handover करते हैं।"
+        }
+      },
+      "summary": {
+        "en": "For serious bleeding, protect yourself, call for help and maintain direct pressure. Cool thermal burns with running water for 20 minutes. Avoid home remedies and arrange medical assessment for serious injuries.",
+        "hi": "गंभीर रक्तस्राव में स्वयं को सुरक्षित रखें, मदद बुलाएँ और सीधा दबाव बनाए रखें। गर्मी से जलने पर 20 मिनट बहते पानी से ठंडा करें। घरेलू नुस्खे न लगाएँ और गंभीर चोट में medical assessment कराएँ।"
       }
     },
     {
