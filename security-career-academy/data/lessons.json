@@ -339,48 +339,90 @@
     {
       "id": "fs-l5",
       "courseId": "fire-safety-001",
-      "durationMinutes": 7,
+      "durationMinutes": 22,
       "title": {
-        "en": "Raising the Alarm and Reporting",
-        "hi": "अलार्म बजाना और सूचना देना"
+        "en": "Evacuation, Assembly Points and Crowd Control",
+        "hi": "निकासी, सुरक्षित सभा स्थल और भीड़ नियंत्रण"
       },
       "body": {
         "en": [
-          "The first action in any fire is to raise the alarm. Press the nearest manual call point and shout a warning so that nobody is left unaware.",
-          "Call the fire brigade on 101 (112 also works across India). Clearly state the full address, a nearby landmark, what is burning and your name. Do not hang up until the operator ends the call.",
-          "Inform your supervisor and keep the road and gate clear so fire engines can enter. Afterwards write the time, place, action taken and people informed in the register."
+          "Evacuation means moving people away from danger to a place or area that has been assessed as safer. It must be orderly, quick enough for the risk and guided by the building's approved emergency plan. Security guards support the plan; they do not invent a route or change the evacuation strategy during an incident.",
+          "Know the primary and alternate escape routes for your post before an emergency occurs. Identify staircases, fire exits, refuge areas where provided, assembly points, fire doors and access routes for emergency vehicles. Report locked exits, damaged signs, poor emergency lighting or obstructions immediately.",
+          "When evacuation is ordered, give short, clear instructions in a calm voice: 'Fire alarm—please leave by this exit. Do not use the lift. Keep moving and follow staff instructions.' Use the public-address system or radio only as directed. Repeat essential messages and avoid rumours, speculation or confusing announcements.",
+          "Direct people away from the reported fire, smoke and other hazards. Use the designated safe route and the alternate route if the primary route is blocked or unsafe. Never send people towards smoke to save time. Do not allow people to return for phones, bags, vehicles or personal belongings.",
+          "Keep movement steady and avoid creating a rush. Do not shout, push, pull or physically force people unless an immediate life-threatening situation requires an authorised intervention. Keep groups moving without running, leave space at doors and stair landings, and prevent people from stopping to take photographs or collect belongings.",
+          "Prevent counterflow wherever possible. People trying to enter while others are evacuating can create a dangerous bottleneck. Security staff assigned to access control should stop incoming visitors and non-emergency traffic, while keeping all designated exit routes usable. Do not block an exit with a barricade, vehicle or security post.",
+          "Pay particular attention to narrow corridors, staircases, doorways, turnstiles and ramps. These are potential bottlenecks. Keep the route free of trolleys, furniture, delivery items and parked vehicles. Open only the gates and doors designated in the emergency plan; never defeat a fire door or access-control system in a way that compromises fire separation.",
+          "Assist people who may need additional support, including children, older adults, pregnant people, people with disabilities, injured persons and visitors unfamiliar with the building. Follow the site's personal emergency evacuation plans, buddy arrangements and instructions from trained responders. Ask for trained help rather than attempting an unsafe lift or carry.",
+          "In hospitals and other healthcare facilities, evacuation may be progressive rather than moving everyone outdoors at once. Under the facility's approved plan, patients may first be moved horizontally to a safe adjoining compartment on the same floor, with vertical evacuation if required. Clinical staff and the incident lead determine patient priorities, equipment and movement method; security must not independently move patients or disconnect medical equipment or gases.",
+          "Keep the assembly point clear of the building, fire lanes, hydrants, emergency vehicle routes, falling-glass risks, smoke and other hazards. Use the location identified in the site plan. Healthcare guidance recommends designated outdoor assembly zones at least 30 metres from the building perimeter, but the actual safe location must follow the facility's approved plan and incident conditions.",
+          "If the normal assembly point is affected by smoke, wind, traffic, chemical release or another hazard, do not direct people there. Use the alternate assembly area specified in the emergency plan or instructed by the incident controller. Communicate the change clearly so groups do not split between locations.",
+          "At the assembly point, keep people together in designated groups or reporting areas. Supervisors, ward or department representatives should account for their teams using the approved roll call, visitor register or patient tracking process. Security can help maintain order and pass information, but should not claim that everyone is safe until the responsible team confirms the count.",
+          "If someone is missing, report the person's name, role or description, last known location and any relevant mobility or medical information to the incident controller or fire service. Do not send guards or colleagues back inside to search. Rescue and search operations belong to trained emergency responders.",
+          "Crowd control is about keeping routes open and movement predictable, not using force. Give people one clear direction at a time, keep the public away from the incident perimeter and prevent gathering at entrances or windows. Use calm verbal guidance and approved barriers only where they do not obstruct exits or emergency access.",
+          "If a crowd begins to compress or surge, do not push against the movement or try to hold a dense crowd with a rigid barrier. Alert the incident controller, create space by opening a safe side route if authorised, and guide people away from pinch points and walls when a safe alternative exists. Never create a new route through smoke, fire or another hazard.",
+          "Separate pedestrian movement from vehicle movement where the site plan allows. Keep the fire tender route, ambulance access, hydrants, fire brigade inlet and main gate clear. Stop routine deliveries and unauthorised vehicles. Assign a guard to meet emergency vehicles and guide them to the correct entrance if this duty is part of the plan.",
+          "Do not permit re-entry until the fire service or authorised incident controller gives an explicit all-clear. Keep the assembly area organised, protect the privacy of patients and visitors, and direct media or enquiries to the authorised spokesperson. Do not share unverified casualty information or photographs.",
+          "After the event or drill, report blocked routes, crowding, communication failures, missing signage, delayed assistance and any difficulty at the assembly point. Record the time, location, instructions received, actions taken and persons informed. The purpose of the review is to correct weaknesses and improve the next response—not to assign blame without evidence.",
+          "Every guard should be able to explain the site's primary and alternate exits, assembly point, crowd-control role, assistance arrangements, radio channel and who has authority to order evacuation or re-entry. Participate in drills and follow the incident controller's instructions. A disciplined evacuation protects lives more effectively than panic or individual improvisation."
         ],
         "hi": [
-          "किसी भी आग में पहली कार्रवाई अलार्म बजाना है। सबसे नज़दीकी मैनुअल कॉल पॉइंट दबाएं और ज़ोर से चेतावनी दें ताकि कोई अनजान न रहे।",
-          "दमकल विभाग को 101 पर कॉल करें (पूरे भारत में 112 भी काम करता है)। पूरा पता, पास का कोई प्रसिद्ध स्थान, क्या जल रहा है और अपना नाम साफ़ बताएं। जब तक ऑपरेटर कॉल समाप्त न करे, फ़ोन न रखें।",
-          "सुपरवाइज़र को सूचित करें और सड़क व गेट खाली रखें ताकि दमकल गाड़ियाँ अंदर आ सकें। बाद में समय, स्थान, की गई कार्रवाई और सूचित किए गए लोगों को रजिस्टर में लिखें।"
+          "निकासी का अर्थ है लोगों को खतरे से हटाकर ऐसे स्थान या क्षेत्र में ले जाना जिसका सुरक्षित होना आंका गया हो। यह व्यवस्थित होनी चाहिए, खतरे के अनुसार पर्याप्त तेज़ होनी चाहिए और भवन की स्वीकृत आपातकालीन योजना के अनुसार होनी चाहिए। सुरक्षा गार्ड योजना को लागू करने में मदद करते हैं; घटना के समय अपनी ओर से नया रास्ता या रणनीति तय नहीं करते।",
+          "आपातस्थिति से पहले अपनी पोस्ट के मुख्य और वैकल्पिक निकास मार्ग जान लें। सीढ़ियाँ, फायर एग्ज़िट, जहाँ उपलब्ध हों वहाँ refuge area, असेंबली पॉइंट, फायर डोर और आपातकालीन वाहनों के रास्ते पहचानें। बंद निकास, खराब संकेत, आपातकालीन रोशनी की खराबी या रास्ते में रुकावट तुरंत रिपोर्ट करें।",
+          "निकासी का निर्देश मिलने पर शांत आवाज़ में छोटे और स्पष्ट निर्देश दें: 'फायर अलार्म—कृपया इस निकास से बाहर जाएँ। लिफ्ट का उपयोग न करें। चलते रहें और कर्मचारियों के निर्देश मानें।' पब्लिक-अनाउंसमेंट सिस्टम या रेडियो का उपयोग केवल निर्देशानुसार करें। जरूरी संदेश दोहराएँ और अफवाह, अनुमान या भ्रमित करने वाली घोषणा न करें।",
+          "लोगों को बताई गई आग, धुएँ और अन्य खतरों से दूर ले जाएँ। निर्धारित सुरक्षित मार्ग अपनाएँ और मुख्य मार्ग बंद या असुरक्षित हो तो योजना में दिया वैकल्पिक मार्ग लें। समय बचाने के लिए लोगों को धुएँ की ओर न भेजें। फोन, बैग, वाहन या निजी सामान लेने के लिए किसी को वापस न जाने दें।",
+          "लोगों की आवाजाही नियमित रखें और भगदड़ न बनने दें। चिल्लाएँ नहीं, धक्का न दें, खींचें नहीं और शारीरिक बल से लोगों को मजबूर न करें—सिवाय उस स्थिति के जहाँ तत्काल जीवन-जोखिम हो और अधिकृत हस्तक्षेप जरूरी हो। समूहों को बिना दौड़ाए आगे बढ़ाएँ, दरवाज़ों और सीढ़ियों के मोड़ों पर जगह रखें और लोगों को फोटो लेने या सामान उठाने के लिए रुकने न दें।",
+          "जहाँ संभव हो, विपरीत दिशा में आने-जाने वाली भीड़ रोकें। निकासी के दौरान अंदर आने की कोशिश करने वाले लोग खतरनाक रुकावट बना सकते हैं। प्रवेश नियंत्रण की ड्यूटी वाले सुरक्षा कर्मी नए आगंतुकों और गैर-आपातकालीन वाहनों को रोकें, लेकिन सभी निर्धारित निकास मार्ग खुले रखें। किसी निकास को बैरिकेड, वाहन या सुरक्षा पोस्ट से बंद न करें।",
+          "संकरे गलियारों, सीढ़ियों, दरवाज़ों, टर्नस्टाइल और रैंप पर विशेष ध्यान दें। यहाँ भीड़ अटक सकती है। ट्रॉली, फर्नीचर, डिलीवरी सामान और खड़े वाहनों को रास्ते से हटवाएँ। आपातकालीन योजना में बताए गए गेट और दरवाज़े ही खोलें; फायर डोर या access-control system को इस तरह निष्क्रिय न करें जिससे आग और धुएँ का फैलाव रोकने वाली व्यवस्था प्रभावित हो।",
+          "बच्चों, बुज़ुर्गों, गर्भवती व्यक्तियों, दिव्यांग लोगों, घायलों और भवन से अपरिचित आगंतुकों को अतिरिक्त सहायता दें। स्थल की व्यक्तिगत आपातकालीन निकासी योजना, buddy व्यवस्था और प्रशिक्षित प्रतिक्रिया दल के निर्देशों का पालन करें। असुरक्षित तरीके से उठाने या ले जाने के बजाय प्रशिक्षित सहायता माँगें।",
+          "अस्पताल और अन्य स्वास्थ्य संस्थानों में निकासी का अर्थ हमेशा सभी को एक साथ बाहर ले जाना नहीं होता। संस्थान की स्वीकृत योजना के अनुसार मरीजों को पहले उसी मंज़िल पर सुरक्षित निकटवर्ती compartment में क्षैतिज रूप से स्थानांतरित किया जा सकता है; आवश्यकता पड़ने पर ऊर्ध्वाधर निकासी की जाती है। मरीजों की प्राथमिकता, उपकरण और स्थानांतरण का तरीका क्लिनिकल स्टाफ तथा घटना प्रमुख तय करते हैं; सुरक्षा कर्मी अपने आप मरीजों को न ले जाएँ और न ही मेडिकल उपकरण या गैस बंद करें।",
+          "असेंबली पॉइंट भवन, दमकल मार्ग, हाइड्रेंट, आपातकालीन वाहन मार्ग, काँच गिरने के खतरे, धुएँ और अन्य जोखिमों से दूर होना चाहिए। स्थल योजना में निर्धारित स्थान का उपयोग करें। स्वास्थ्य संस्थानों के लिए दिशानिर्देश भवन की बाहरी सीमा से कम-से-कम 30 मीटर दूर बाहरी सभा क्षेत्र की सिफारिश करते हैं, लेकिन वास्तविक सुरक्षित स्थान संस्थान की स्वीकृत योजना और घटना की परिस्थिति के अनुसार तय होगा।",
+          "यदि सामान्य असेंबली पॉइंट धुएँ, हवा की दिशा, यातायात, रासायनिक रिसाव या किसी अन्य खतरे से प्रभावित हो तो लोगों को वहाँ न भेजें। आपातकालीन योजना में दिए वैकल्पिक स्थान या घटना नियंत्रक के निर्देश का पालन करें। बदलाव स्पष्ट रूप से बताएं ताकि समूह अलग-अलग स्थानों पर न बँटें।",
+          "असेंबली पॉइंट पर लोगों को निर्धारित समूहों या रिपोर्टिंग क्षेत्रों में साथ रखें। सुपरवाइज़र, वार्ड या विभाग प्रतिनिधि स्वीकृत उपस्थिति सूची, आगंतुक रजिस्टर या मरीज ट्रैकिंग प्रक्रिया से अपनी टीम की गिनती करें। सुरक्षा कर्मी व्यवस्था बनाए रखने और जानकारी पहुँचाने में मदद कर सकते हैं, लेकिन जिम्मेदार टीम की पुष्टि के बिना यह घोषित न करें कि सभी सुरक्षित हैं।",
+          "कोई व्यक्ति लापता हो तो उसका नाम, भूमिका या पहचान, आखिरी बार देखा गया स्थान और चलने-फिरने या चिकित्सकीय सहायता से जुड़ी जरूरी जानकारी घटना नियंत्रक या अग्निशमन सेवा को दें। किसी गार्ड या सहकर्मी को खोजने के लिए वापस अंदर न भेजें। खोज और बचाव का काम प्रशिक्षित आपातकालीन दल का है।",
+          "भीड़ नियंत्रण का उद्देश्य रास्ते खुले रखना और आवाजाही को व्यवस्थित बनाना है, बल प्रयोग करना नहीं। एक समय में एक स्पष्ट दिशा दें, लोगों को घटना क्षेत्र से दूर रखें और प्रवेश द्वारों या खिड़कियों के पास भीड़ जमा न होने दें। शांत मौखिक निर्देश और केवल स्वीकृत बैरियर का उपयोग करें, बशर्ते वे निकास या आपातकालीन पहुँच को बाधित न करें।",
+          "यदि भीड़ दबने लगे या तेज़ी से एक दिशा में धकेली जाने लगे तो उसके विरुद्ध धक्का न दें और न ही कठोर बैरियर से घनी भीड़ को रोकने की कोशिश करें। घटना नियंत्रक को तुरंत सूचना दें, अनुमति होने पर सुरक्षित पार्श्व मार्ग से जगह बनाएँ और जहाँ सुरक्षित विकल्प हो वहाँ लोगों को संकरे मोड़ों तथा दीवारों से दूर मार्गदर्शन दें। धुएँ, आग या अन्य खतरे से होकर नया रास्ता न बनाएँ।",
+          "स्थल योजना अनुमति दे तो पैदल लोगों की आवाजाही और वाहनों की आवाजाही अलग रखें। दमकल वाहन मार्ग, एम्बुलेंस पहुँच, हाइड्रेंट, फायर ब्रिगेड इनलेट और मुख्य गेट खुले रखें। सामान्य डिलीवरी और अनधिकृत वाहन रोकें। योजना में जिम्मेदारी हो तो एक गार्ड आपातकालीन वाहनों से मिले और उन्हें सही प्रवेश द्वार तक पहुँचाए।",
+          "अग्निशमन सेवा या अधिकृत घटना नियंत्रक की स्पष्ट अनुमति मिलने तक किसी को वापस प्रवेश न दें। असेंबली क्षेत्र में व्यवस्था बनाए रखें, मरीजों और आगंतुकों की निजता का ध्यान रखें और मीडिया या पूछताछ को अधिकृत प्रवक्ता के पास भेजें। अपुष्ट घायल या मृतकों की जानकारी अथवा तस्वीरें साझा न करें।",
+          "घटना या मॉक ड्रिल के बाद बंद रास्ते, भीड़ की रुकावट, संचार में विफलता, गायब संकेत, सहायता में देरी और असेंबली पॉइंट की समस्याएँ रिपोर्ट करें। समय, स्थान, मिले निर्देश, की गई कार्रवाई और सूचना दिए गए लोगों का रिकॉर्ड रखें। समीक्षा का उद्देश्य कमियाँ सुधारना और अगली प्रतिक्रिया बेहतर करना है—बिना प्रमाण किसी पर दोष डालना नहीं।",
+          "हर गार्ड को स्थल के मुख्य और वैकल्पिक निकास, असेंबली पॉइंट, भीड़ नियंत्रण की भूमिका, सहायता व्यवस्था, रेडियो चैनल और निकासी या पुनः प्रवेश का आदेश देने वाले अधिकारी की जानकारी होनी चाहिए। मॉक ड्रिल में भाग लें और घटना नियंत्रक के निर्देश मानें। अनुशासित निकासी घबराहट या व्यक्तिगत मनमानी से अधिक प्रभावी ढंग से जान बचाती है।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Raise the alarm first.",
-          "Call 101 and give address, landmark and what is burning.",
-          "Keep access clear for fire engines and record the incident."
+          "Follow the approved site evacuation plan; know primary and alternate exits before an incident.",
+          "Give short, calm instructions and direct people away from fire and smoke.",
+          "Keep movement steady; prevent pushing, counterflow and bottlenecks without blocking exits.",
+          "Assist vulnerable occupants through assigned plans and trained responders.",
+          "In hospitals, follow progressive horizontal evacuation and clinical direction; security does not make patient-care decisions.",
+          "Use the designated safe assembly point; use an authorised alternate if the location is threatened.",
+          "Account for people and report missing persons with their last known location; never re-enter to search.",
+          "Keep emergency vehicle access clear and allow re-entry only after formal all-clear."
         ],
         "hi": [
-          "सबसे पहले अलार्म बजाएं।",
-          "101 पर कॉल करें और पता, पास का स्थान और क्या जल रहा है, बताएं।",
-          "दमकल गाड़ियों के लिए रास्ता खाली रखें और घटना दर्ज करें।"
+          "स्थल की स्वीकृत निकासी योजना अपनाएँ; घटना से पहले मुख्य और वैकल्पिक निकास जानें।",
+          "शांत और छोटे निर्देश दें तथा लोगों को आग और धुएँ से दूर ले जाएँ।",
+          "आवाजाही नियमित रखें; धक्का-मुक्की, विपरीत दिशा की भीड़ और रुकावट रोकें, लेकिन निकास बंद न करें।",
+          "अतिरिक्त सहायता चाहने वाले लोगों को निर्धारित योजना और प्रशिक्षित कर्मियों की मदद से निकालें।",
+          "अस्पताल में progressive horizontal evacuation और क्लिनिकल निर्देश अपनाएँ; सुरक्षा कर्मी मरीजों के चिकित्सकीय निर्णय न लें।",
+          "निर्धारित सुरक्षित असेंबली पॉइंट अपनाएँ; खतरा हो तो अधिकृत वैकल्पिक स्थान का उपयोग करें।",
+          "लोगों की गिनती करें और लापता व्यक्ति का आखिरी ज्ञात स्थान बताएं; खोजने के लिए वापस अंदर न जाएँ।",
+          "आपातकालीन वाहनों का रास्ता खुला रखें और औपचारिक अनुमति के बाद ही पुनः प्रवेश दें।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "Calling the fire brigade",
-          "hi": "दमकल को कॉल करना"
+          "en": "Evacuation during a hospital fire alarm",
+          "hi": "अस्पताल में फायर अलार्म के दौरान निकासी"
         },
         "text": {
-          "en": "Smoke is coming out of a first-floor window. You press the alarm, call 101 and say: \"Fire at Sunrise Complex, near the bus stop. First floor is burning.\" Then you open the main gate wide and stand there to guide the fire engine inside.",
-          "hi": "पहली मंज़िल की खिड़की से धुआँ निकल रहा है। आप अलार्म दबाते हैं, 101 पर कॉल करते हैं और कहते हैं: \"सनराइज़ कॉम्प्लेक्स, बस स्टॉप के पास, आग लगी है। पहली मंज़िल जल रही है।\" फिर आप मुख्य गेट पूरा खोलकर वहीं खड़े हो जाते हैं ताकि दमकल गाड़ी को अंदर पहुँचा सकें।"
+          "en": "A fire alarm is activated near a hospital ward. The incident controller orders relocation of the affected zone. You guide visitors away from the corridor, keep the exit and fire tender access clear, and stop new visitors from entering. Clinical staff move patients according to the hospital's progressive horizontal evacuation plan. At the designated safe assembly area, ward representatives account for staff and visitors and report one missing contractor's last known location. You pass the information to the incident controller and do not send anyone back inside. The area remains closed until the authorised team gives an all-clear.",
+          "hi": "अस्पताल के एक वार्ड के पास फायर अलार्म सक्रिय होता है। घटना नियंत्रक प्रभावित क्षेत्र को स्थानांतरित करने का निर्देश देता है। आप आगंतुकों को गलियारे से दूर ले जाते हैं, निकास और दमकल वाहन का रास्ता खुला रखते हैं तथा नए आगंतुकों का प्रवेश रोकते हैं। क्लिनिकल स्टाफ अस्पताल की progressive horizontal evacuation योजना के अनुसार मरीजों को स्थानांतरित करता है। निर्धारित सुरक्षित असेंबली क्षेत्र में वार्ड प्रतिनिधि कर्मचारियों और आगंतुकों की गिनती करते हैं और एक लापता ठेकेदार का आखिरी ज्ञात स्थान बताते हैं। आप यह जानकारी घटना नियंत्रक तक पहुँचाते हैं और किसी को वापस अंदर नहीं भेजते। अधिकृत दल की अनुमति मिलने तक क्षेत्र बंद रहता है।"
         }
       },
       "summary": {
-        "en": "Alarm first, call 101 with clear details, clear the way for the fire engine and record everything.",
-        "hi": "पहले अलार्म, फिर साफ़ जानकारी के साथ 101 पर कॉल, दमकल के लिए रास्ता साफ़ और सब कुछ दर्ज करें।"
+        "en": "A safe evacuation is planned, calm and accountable. Guide people along safe routes, prevent crowd pressure and counterflow, support vulnerable occupants, account for everyone at a safe assembly point and keep emergency access open. Never re-enter or improvise beyond your authority.",
+        "hi": "सुरक्षित निकासी योजनाबद्ध, शांत और जवाबदेह होती है। लोगों को सुरक्षित रास्ते से ले जाएँ, भीड़ का दबाव और विपरीत दिशा की आवाजाही रोकें, जरूरतमंद लोगों की सहायता करें, सुरक्षित असेंबली पॉइंट पर गिनती करें और आपातकालीन रास्ता खुला रखें। अपनी अनुमति से बाहर जाकर कोई कदम न उठाएँ और वापस प्रवेश न करें।"
       }
     },
     {
