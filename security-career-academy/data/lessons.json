@@ -1738,6 +1738,87 @@
         "en": "Professional confidence grows through preparation and honest practice. Speak clearly, listen carefully, respect your limits, verify job terms and demonstrate the calm judgement expected from a responsible security professional.",
         "hi": "पेशेवर आत्मविश्वास तैयारी और ईमानदार अभ्यास से बढ़ता है। स्पष्ट बोलें, ध्यान से सुनें, अपनी सीमाओं का सम्मान करें, नौकरी की शर्तें जांचें और जिम्मेदार सिक्योरिटी कर्मचारी से अपेक्षित शांत निर्णय क्षमता दिखाएं।"
       }
+    },
+    {
+      "id": "sv-l3",
+      "courseId": "supervisor-001",
+      "durationMinutes": 22,
+      "title": {
+        "en": "Guard Briefing, Instructions and Discipline",
+        "hi": "गार्ड ब्रीफिंग, निर्देश और अनुशासन"
+      },
+      "body": {
+        "en": [
+          "A guard briefing is a planned communication between the supervisor and the security team before duty or when an important situation changes. Its purpose is to make sure every guard understands the assignment, current risks, site instructions and expected standard of conduct. A briefing is not merely a roll call or a lecture; it is a practical safety and coordination tool.",
+          "Prepare before calling the team together. Review the previous shift handover, occurrence book, incident updates, visitor or contractor alerts, maintenance work, planned events and instructions received from authorised management. Separate confirmed information from assumptions. Do not pass rumours as facts.",
+          "Begin by confirming attendance and identifying who is present, late, absent or assigned as relief. Check that each guard is fit for duty, properly dressed and carrying authorised equipment. If a person appears unwell, impaired or unable to perform safely, follow the site's reporting and replacement procedure rather than ignoring the concern.",
+          "Explain the deployment clearly. State each guard's post, shift timing, relief arrangement, patrol responsibility and reporting line. Identify who is covering breaks and who must be contacted if a post needs temporary relief. Ask guards to repeat critical assignments when confusion could create a security gap.",
+          "Give instructions in simple, direct and respectful language. Use short sentences and explain unfamiliar terms. Avoid vague directions such as 'keep an eye on everything'. Instead say what to observe, where to observe it, what record to make and whom to inform when an exception occurs.",
+          "Cover the site's standing orders and post orders. Remind the team about visitor verification, vehicle checks, delivery procedures, access permissions, restricted areas, key control, emergency exits and prohibited actions. Emphasise that guards must follow approved procedures and must not invent their own rules or promise exceptions without authority.",
+          "Discuss current risks and alerts relevant to the shift. These may include a lost access card, a maintenance contractor, a blocked passage, a suspicious call, a planned gathering or a recent incident. Share only the information needed for duty, protect confidential details and explain the action expected from each post.",
+          "Reinforce observation and reporting standards. Guards should note time, location, persons or vehicle details where appropriate, what they actually observed and what action they took. They should distinguish direct observation from information received from another person. Prompt reporting helps the supervisor assess a situation before it grows.",
+          "Set expectations for communication. Explain which radio channel or approved communication method to use, the correct call signs, how to make a concise message and how to acknowledge an instruction. Sensitive personal information should not be broadcast over an open channel. For urgent emergencies, use the site's emergency communication and escalation process.",
+          "Professional discipline begins with punctuality, alertness, proper uniform, respectful behaviour and compliance with lawful site instructions. Guards must not sleep on duty, abandon a post, use personal phones in prohibited areas, argue with visitors, misuse access credentials or allow unauthorised persons to use security equipment.",
+          "Discipline must be fair and consistent. Correct a mistake privately where possible, explain the rule and the risk behind it, and give the employee an opportunity to respond. Do not humiliate, threaten, discriminate against or physically punish a guard. Serious misconduct, repeated violations or safety concerns must be documented and escalated under company policy.",
+          "Invite questions and check understanding. Ask guards to explain what they would do in a realistic situation, such as a visitor without approval or an alarm at an unattended area. A quiet team does not necessarily mean an informed team. Clarify doubts before deployment and arrange additional coaching for any skill gap.",
+          "Record the briefing when site procedure requires it. The record may include date, time, topic, instructions issued, attendance, questions raised and the supervisor's name. Obtain acknowledgements only in the approved manner. A signature confirms that the briefing was received; it does not remove the supervisor's responsibility to communicate clearly.",
+          "During the shift, verify that instructions are being followed through observation, patrol checks, radio contact and post inspections. If conditions change, issue a clear update to the affected guards and confirm they received it. Avoid contradictory instructions from different supervisors; use the designated chain of command.",
+          "At the end of the shift, review whether the briefing was effective. Note recurring misunderstandings, missed instructions, incidents and training needs. Use those findings to improve the next briefing. A strong briefing creates a team that knows its duties, communicates early and acts consistently under pressure."
+        ],
+        "hi": [
+          "गार्ड ब्रीफिंग ड्यूटी से पहले या किसी महत्वपूर्ण परिस्थिति में बदलाव होने पर सुपरवाइज़र और सुरक्षा टीम के बीच की योजनाबद्ध बातचीत है। इसका उद्देश्य यह सुनिश्चित करना है कि हर गार्ड अपनी जिम्मेदारी, मौजूदा जोखिम, साइट निर्देश और अपेक्षित व्यवहार समझे। ब्रीफिंग केवल हाजिरी या भाषण नहीं, बल्कि सुरक्षा और समन्वय का व्यावहारिक साधन है।",
+          "टीम को इकट्ठा करने से पहले तैयारी करें। पिछली शिफ्ट का हैंडओवर, ऑकरेन्स बुक, घटना संबंधी अपडेट, विजिटर या ठेकेदार अलर्ट, मरम्मत कार्य, नियोजित कार्यक्रम और अधिकृत मैनेजमेंट के निर्देश देखें। पुष्ट जानकारी और अनुमान को अलग रखें। अफवाह को तथ्य बनाकर न बताएं।",
+          "शुरुआत में उपस्थिति की पुष्टि करें और पहचानें कि कौन मौजूद है, देर से आया है, अनुपस्थित है या रिलीफ पर है। जांचें कि हर गार्ड ड्यूटी के लिए सक्षम है, सही यूनिफॉर्म में है और अधिकृत उपकरण साथ रखता है। कोई कर्मचारी अस्वस्थ, नशे के प्रभाव में या सुरक्षित रूप से काम करने में असमर्थ लगे तो चिंता को नजरअंदाज न करें; साइट की रिपोर्टिंग और प्रतिस्थापन प्रक्रिया अपनाएं।",
+          "तैनाती स्पष्ट रूप से समझाएं। हर गार्ड की पोस्ट, शिफ्ट का समय, रिलीफ व्यवस्था, पेट्रोलिंग जिम्मेदारी और रिपोर्टिंग अधिकारी बताएं। ब्रेक के समय कौन पोस्ट संभालेगा और अस्थायी रिलीफ के लिए किससे संपर्क करना है, यह भी तय करें। जहां भ्रम से सुरक्षा में खालीपन आ सकता है, वहां गार्ड से जिम्मेदारी दोहराने को कहें।",
+          "निर्देश सरल, सीधे और सम्मानजनक भाषा में दें। छोटे वाक्य बोलें और अपरिचित शब्दों का अर्थ समझाएं। 'हर चीज पर नजर रखो' जैसे अस्पष्ट निर्देश न दें। इसके बजाय बताएं कि क्या देखना है, कहां देखना है, कौन-सी एंट्री करनी है और कोई असामान्य बात होने पर किसे सूचना देनी है।",
+          "साइट के स्थायी आदेश और पोस्ट ऑर्डर समझाएं। विजिटर सत्यापन, वाहन जांच, डिलीवरी प्रक्रिया, प्रवेश अनुमति, प्रतिबंधित क्षेत्र, चाबी नियंत्रण, आपातकालीन निकास और निषिद्ध कार्यों की याद दिलाएं। गार्ड केवल स्वीकृत प्रक्रिया का पालन करें; अपनी ओर से नियम न बनाएं और बिना अधिकार किसी को छूट देने का वादा न करें।",
+          "शिफ्ट से जुड़े मौजूदा जोखिम और अलर्ट बताएं। इनमें खोया हुआ एक्सेस कार्ड, मरम्मत करने वाला ठेकेदार, बंद रास्ता, संदिग्ध फोन, नियोजित भीड़ या हाल की घटना शामिल हो सकती है। ड्यूटी के लिए जरूरी जानकारी ही साझा करें, गोपनीय विवरण सुरक्षित रखें और हर पोस्ट से अपेक्षित कार्रवाई स्पष्ट करें।",
+          "निरीक्षण और रिपोर्टिंग का मानक मजबूत करें। गार्ड उचित स्थिति में समय, स्थान, व्यक्ति या वाहन का विवरण, स्वयं देखी गई बात और की गई कार्रवाई दर्ज करें। प्रत्यक्ष निरीक्षण और किसी दूसरे व्यक्ति से मिली जानकारी में अंतर रखें। समय पर सूचना देने से सुपरवाइज़र स्थिति बढ़ने से पहले उसका आकलन कर सकता है।",
+          "संचार की अपेक्षाएं स्पष्ट करें। कौन-सा रेडियो चैनल या स्वीकृत माध्यम इस्तेमाल करना है, कॉल साइन क्या हैं, संक्षिप्त संदेश कैसे देना है और निर्देश मिलने की पुष्टि कैसे करनी है, यह बताएं। निजी संवेदनशील जानकारी खुले रेडियो चैनल पर न बोलें। आपात स्थिति में साइट की आपातकालीन संचार और एस्केलेशन प्रक्रिया अपनाएं।",
+          "व्यावसायिक अनुशासन समय पर आना, सतर्क रहना, सही यूनिफॉर्म पहनना, सम्मानजनक व्यवहार और वैध साइट निर्देशों का पालन करना है। ड्यूटी पर सोना, पोस्ट छोड़ना, प्रतिबंधित स्थान पर निजी फोन चलाना, विजिटर से बहस करना, एक्सेस आईडी का दुरुपयोग या अनधिकृत व्यक्ति को सुरक्षा उपकरण देना स्वीकार्य नहीं है।",
+          "अनुशासन निष्पक्ष और समान होना चाहिए। संभव हो तो गलती को निजी रूप से सुधारें, नियम और उससे जुड़े जोखिम को समझाएं तथा कर्मचारी को अपनी बात रखने का अवसर दें। गार्ड का अपमान, धमकी, भेदभाव या शारीरिक दंड न दें। गंभीर अनुशासनहीनता, बार-बार उल्लंघन या सुरक्षा संबंधी चिंता को कंपनी नीति के अनुसार दर्ज करके आगे भेजें।",
+          "प्रश्न पूछने का अवसर दें और समझ की जांच करें। गार्ड से किसी वास्तविक परिस्थिति में कार्रवाई बताने को कहें, जैसे बिना अनुमति आया विजिटर या खाली क्षेत्र में अलार्म। टीम का चुप रहना इस बात का प्रमाण नहीं कि सभी ने निर्देश समझ लिए हैं। तैनाती से पहले शंका दूर करें और कौशल की कमी पर अतिरिक्त प्रशिक्षण दें।",
+          "जहां साइट प्रक्रिया कहती है, वहां ब्रीफिंग का रिकॉर्ड रखें। इसमें तारीख, समय, विषय, दिए गए निर्देश, उपस्थिति, पूछे गए प्रश्न और सुपरवाइज़र का नाम हो सकता है। स्वीकृत तरीके से ही पावती लें। हस्ताक्षर यह बताते हैं कि ब्रीफिंग मिली; इससे स्पष्ट निर्देश देने की सुपरवाइज़र की जिम्मेदारी समाप्त नहीं होती।",
+          "शिफ्ट के दौरान निरीक्षण, पेट्रोलिंग, रेडियो संपर्क और पोस्ट जांच से देखें कि निर्देशों का पालन हो रहा है या नहीं। परिस्थिति बदलने पर संबंधित गार्डों को स्पष्ट अपडेट दें और प्राप्ति की पुष्टि करें। अलग-अलग सुपरवाइज़र से विरोधाभासी निर्देश न जाने दें; निर्धारित कमांड चैनल का उपयोग करें।",
+          "शिफ्ट के अंत में देखें कि ब्रीफिंग कितनी प्रभावी रही। बार-बार होने वाली गलतफहमी, छूटे हुए निर्देश, घटनाएं और प्रशिक्षण की जरूरतें नोट करें। अगली ब्रीफिंग बेहतर बनाने के लिए इन निष्कर्षों का उपयोग करें। अच्छी ब्रीफिंग ऐसी टीम बनाती है जो जिम्मेदारी समझती है, समय पर संवाद करती है और दबाव में भी एकसमान कार्रवाई करती है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Prepare using the previous handover, site records, current alerts and authorised instructions.",
+          "Confirm attendance, fitness for duty, uniform and authorised equipment before deployment.",
+          "State each guard's post, timing, relief arrangement and reporting line clearly.",
+          "Give specific, simple instructions and explain the reason behind important rules.",
+          "Discuss relevant risks, emergency actions, communication methods and reporting standards.",
+          "Correct misconduct fairly and respectfully; document and escalate serious or repeated issues.",
+          "Ask questions and test understanding before guards take up their posts.",
+          "Record briefings where required and verify compliance throughout the shift."
+        ],
+        "hi": [
+          "पिछले हैंडओवर, साइट रिकॉर्ड, मौजूदा अलर्ट और अधिकृत निर्देशों के आधार पर तैयारी करें।",
+          "तैनाती से पहले उपस्थिति, ड्यूटी की क्षमता, यूनिफॉर्म और अधिकृत उपकरण जांचें।",
+          "हर गार्ड की पोस्ट, समय, रिलीफ व्यवस्था और रिपोर्टिंग अधिकारी स्पष्ट बताएं।",
+          "विशिष्ट और सरल निर्देश दें तथा महत्वपूर्ण नियमों का कारण समझाएं।",
+          "संबंधित जोखिम, आपात कार्रवाई, संचार माध्यम और रिपोर्टिंग मानक बताएं।",
+          "अनुशासनहीनता को निष्पक्ष और सम्मानपूर्वक सुधारें; गंभीर या बार-बार की समस्या दर्ज कर आगे भेजें।",
+          "गार्डों को पोस्ट संभालने से पहले प्रश्न पूछने दें और उनकी समझ जांचें।",
+          "जहां जरूरी हो ब्रीफिंग दर्ज करें और पूरी शिफ्ट में अनुपालन की जांच करें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A New Access Rule Before the Evening Shift",
+          "hi": "शाम की शिफ्ट से पहले नया प्रवेश नियम"
+        },
+        "text": {
+          "en": "Management informs the supervisor that, from today, delivery personnel must wait at a designated holding point until the resident or department confirms entry. Before the evening shift starts, the supervisor checks the written instruction, identifies the affected gate and posts, explains the new verification steps and radio message to the guards, and asks one guard to repeat the process. The supervisor records attendance and the briefing, updates the post instruction through the authorised channel and checks the gate during the shift. When a delivery worker arrives without confirmation, the guard politely follows the instruction and contacts the designated person instead of making an exception. The supervisor later reviews the entry record and answers the team's questions.",
+          "hi": "मैनेजमेंट सुपरवाइज़र को बताता है कि आज से डिलीवरी कर्मचारियों को निवासी या संबंधित विभाग की पुष्टि मिलने तक निर्धारित प्रतीक्षा स्थान पर रुकना होगा। शाम की शिफ्ट शुरू होने से पहले सुपरवाइज़र लिखित निर्देश जांचता है, प्रभावित गेट और पोस्ट पहचानता है, गार्डों को सत्यापन के नए चरण और रेडियो संदेश समझाता है तथा एक गार्ड से प्रक्रिया दोहराने को कहता है। वह उपस्थिति और ब्रीफिंग दर्ज करता है, अधिकृत माध्यम से पोस्ट निर्देश अपडेट करता है और शिफ्ट के दौरान गेट की जांच करता है। पुष्टि के बिना डिलीवरी कर्मचारी आने पर गार्ड विनम्रता से नियम का पालन करता है और छूट देने के बजाय निर्धारित व्यक्ति से संपर्क करता है। बाद में सुपरवाइज़र प्रवेश रिकॉर्ड की समीक्षा करता है और टीम के प्रश्नों का उत्तर देता है।"
+        }
+      },
+      "summary": {
+        "en": "A useful guard briefing is prepared, specific, two-way and recorded where required. Explain deployment, post orders, current risks, communication and professional conduct. Check understanding, correct issues respectfully and follow up during the shift. Consistent briefings help every guard work with clarity, discipline and confidence.",
+        "hi": "अच्छी गार्ड ब्रीफिंग तैयारी के साथ, स्पष्ट, संवादपूर्ण और जहां जरूरी हो वहां रिकॉर्ड की जाती है। तैनाती, पोस्ट ऑर्डर, मौजूदा जोखिम, संचार और व्यावसायिक व्यवहार समझाएं। समझ की जांच करें, समस्याओं को सम्मानपूर्वक सुधारें और शिफ्ट के दौरान पालन देखें। नियमित ब्रीफिंग से हर गार्ड स्पष्टता, अनुशासन और आत्मविश्वास के साथ काम करता है।"
+      }
     }
   ]
 }
