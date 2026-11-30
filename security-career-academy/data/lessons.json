@@ -4,7 +4,10 @@
       "id": "fs-l1",
       "courseId": "fire-safety-001",
       "durationMinutes": 8,
-      "title": { "en": "Understanding Fire: The Fire Triangle", "hi": "आग को समझना: अग्नि त्रिभुज" },
+      "title": {
+        "en": "Understanding Fire: The Fire Triangle",
+        "hi": "आग को समझना: अग्नि त्रिभुज"
+      },
       "body": {
         "en": [
           "Fire is a chemical reaction that needs three things at the same time: heat, fuel and oxygen. Together they are called the fire triangle.",
@@ -30,7 +33,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Burning smell in the store room", "hi": "स्टोर रूम में जलने की गंध" },
+        "title": {
+          "en": "Burning smell in the store room",
+          "hi": "स्टोर रूम में जलने की गंध"
+        },
         "text": {
           "en": "During night patrol you notice a burning plastic smell near a switchboard in the store room. There is no flame yet, but the wire is hot. You switch off the supply from the main switch if it is safe, move cartons away from the board and inform your supervisor at once. You removed heat and fuel before a fire could begin.",
           "hi": "रात की गश्त में आपको स्टोर रूम के स्विचबोर्ड के पास प्लास्टिक जलने की गंध आती है। अभी लपटें नहीं हैं, पर तार गर्म है। सुरक्षित होने पर आप मुख्य स्विच से बिजली बंद करते हैं, गत्ते के डिब्बे बोर्ड से दूर हटाते हैं और तुरंत सुपरवाइज़र को सूचित करते हैं। आपने आग शुरू होने से पहले ही ऊष्मा और ईंधन को हटा दिया।"
@@ -45,7 +51,10 @@
       "id": "fs-l2",
       "courseId": "fire-safety-001",
       "durationMinutes": 9,
-      "title": { "en": "Classes of Fire and Fire Extinguishers", "hi": "आग के प्रकार और अग्निशामक यंत्र" },
+      "title": {
+        "en": "Classes of Fire and Fire Extinguishers",
+        "hi": "आग के प्रकार और अग्निशामक यंत्र"
+      },
       "body": {
         "en": [
           "Fires are grouped into classes according to what is burning. Using the wrong extinguisher can make a fire worse, so every guard must know the basic classes.",
@@ -71,7 +80,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Fire in the server room", "hi": "सर्वर रूम में आग" },
+        "title": {
+          "en": "Fire in the server room",
+          "hi": "सर्वर रूम में आग"
+        },
         "text": {
           "en": "A small fire starts in a power socket of the server room. A water extinguisher is nearest, but a CO₂ extinguisher is two doors away. You choose the CO₂ extinguisher because water on live electrical equipment can cause shock and spread the fire.",
           "hi": "सर्वर रूम के एक पावर सॉकेट में छोटी आग लग जाती है। सबसे नज़दीक पानी वाला अग्निशामक है, पर CO₂ वाला दो दरवाज़े दूर है। आप CO₂ अग्निशामक चुनते हैं, क्योंकि चालू बिजली उपकरण पर पानी डालने से करंट लग सकता है और आग फैल सकती है।"
@@ -86,7 +98,10 @@
       "id": "fs-l3",
       "courseId": "fire-safety-001",
       "durationMinutes": 8,
-      "title": { "en": "Using an Extinguisher: The PASS Method", "hi": "अग्निशामक का उपयोग: PASS विधि" },
+      "title": {
+        "en": "Using an Extinguisher: The PASS Method",
+        "hi": "अग्निशामक का उपयोग: PASS विधि"
+      },
       "body": {
         "en": [
           "Use an extinguisher only on a small fire that has just started, and only if you have a clear exit behind you. If the fire is larger than a dustbin or the room is filling with smoke, leave and raise the alarm.",
@@ -112,7 +127,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Fire in a lobby dustbin", "hi": "लॉबी के कूड़ेदान में आग" },
+        "title": {
+          "en": "Fire in a lobby dustbin",
+          "hi": "लॉबी के कूड़ेदान में आग"
+        },
         "text": {
           "en": "A discarded cigarette sets a lobby dustbin on fire. The flames are small and the exit is behind you. You pull the pin, aim at the base, squeeze and sweep. The fire goes out in seconds. You then inform your supervisor and note the incident in the register.",
           "hi": "फेंकी हुई सिगरेट से लॉबी के कूड़ेदान में आग लग जाती है। लपटें छोटी हैं और आपके पीछे निकास है। आप पिन खींचते हैं, जड़ पर निशाना लगाते हैं, हैंडल दबाते हैं और घुमाते हैं। आग कुछ सेकंड में बुझ जाती है। इसके बाद आप सुपरवाइज़र को बताते हैं और घटना रजिस्टर में दर्ज करते हैं।"
@@ -127,7 +145,10 @@
       "id": "fs-l4",
       "courseId": "fire-safety-001",
       "durationMinutes": 10,
-      "title": { "en": "Evacuation and the Assembly Point", "hi": "निकासी और सभा स्थल" },
+      "title": {
+        "en": "Evacuation and the Assembly Point",
+        "hi": "निकासी और सभा स्थल"
+      },
       "body": {
         "en": [
           "When the alarm sounds, stay calm and speak in a clear, steady voice. Guide people to the nearest safe exit and tell them to leave their belongings behind. Never use lifts during a fire; use the staircase.",
@@ -153,7 +174,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Alarm during office hours", "hi": "ऑफ़िस समय में अलार्म" },
+        "title": {
+          "en": "Alarm during office hours",
+          "hi": "ऑफ़िस समय में अलार्म"
+        },
         "text": {
           "en": "The fire alarm rings at 11 a.m. and visitors are waiting in the lobby. You ask them to follow you calmly, lead them to the assembly point through the staircase and count them with the reception list. One visitor is missing, so you immediately tell the fire officer where he was last seen.",
           "hi": "सुबह 11 बजे फ़ायर अलार्म बजता है और लॉबी में आगंतुक इंतज़ार कर रहे हैं। आप उनसे शांति से साथ चलने को कहते हैं, सीढ़ियों से उन्हें सभा स्थल तक ले जाते हैं और रिसेप्शन की सूची से गिनती करते हैं। एक आगंतुक कम है, इसलिए आप तुरंत फ़ायर अधिकारी को बताते हैं कि उसे आख़िरी बार कहाँ देखा गया था।"
@@ -168,7 +192,10 @@
       "id": "fs-l5",
       "courseId": "fire-safety-001",
       "durationMinutes": 7,
-      "title": { "en": "Raising the Alarm and Reporting", "hi": "अलार्म बजाना और सूचना देना" },
+      "title": {
+        "en": "Raising the Alarm and Reporting",
+        "hi": "अलार्म बजाना और सूचना देना"
+      },
       "body": {
         "en": [
           "The first action in any fire is to raise the alarm. Press the nearest manual call point and shout a warning so that nobody is left unaware.",
@@ -194,7 +221,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Calling the fire brigade", "hi": "दमकल को कॉल करना" },
+        "title": {
+          "en": "Calling the fire brigade",
+          "hi": "दमकल को कॉल करना"
+        },
         "text": {
           "en": "Smoke is coming out of a first-floor window. You press the alarm, call 101 and say: \"Fire at Sunrise Complex, near the bus stop. First floor is burning.\" Then you open the main gate wide and stand there to guide the fire engine inside.",
           "hi": "पहली मंज़िल की खिड़की से धुआँ निकल रहा है। आप अलार्म दबाते हैं, 101 पर कॉल करते हैं और कहते हैं: \"सनराइज़ कॉम्प्लेक्स, बस स्टॉप के पास, आग लगी है। पहली मंज़िल जल रही है।\" फिर आप मुख्य गेट पूरा खोलकर वहीं खड़े हो जाते हैं ताकि दमकल गाड़ी को अंदर पहुँचा सकें।"
@@ -208,47 +238,78 @@
     {
       "id": "gb-l1",
       "courseId": "guard-basics-001",
-      "durationMinutes": 10,
-      "title": { "en": "Role and Responsibilities of a Security Guard", "hi": "सिक्योरिटी गार्ड की भूमिका और ज़िम्मेदारियाँ" },
+      "durationMinutes": 18,
+      "title": {
+        "en": "Role, Authority and Professional Responsibilities of a Security Guard",
+        "hi": "सिक्योरिटी गार्ड की भूमिका, अधिकार-सीमा और पेशेवर ज़िम्मेदारियाँ"
+      },
       "body": {
         "en": [
-          "A security guard protects people, property and information. The guard is the first person a visitor meets, so appearance, behaviour and communication reflect the whole organisation.",
-          "Core duties include controlling entry and exit, patrolling, watching for unusual activity, reporting incidents and helping in emergencies. A guard observes and reports; a guard does not take the law into his own hands."
+          "A professional security guard helps protect people, property, premises and sensitive information. The guard reduces risk through a visible presence, alert observation, controlled access, timely reporting and a calm response to unusual situations. Security is not about showing power; it is about preventing harm while treating people fairly.",
+          "Your exact duties depend on the site, the employer’s instructions, the post orders and the approved Standard Operating Procedures (SOPs). A guard at a hospital, residential society, office, factory or mall may perform different tasks. Before starting a post, understand the site layout, restricted areas, emergency exits, communication method, reporting chain and the instructions specific to that shift.",
+          "The core responsibilities usually include: checking entry and exit according to the approved procedure; verifying visitor, contractor and delivery details; monitoring people, vehicles and vulnerable areas; carrying out scheduled patrols; protecting keys, passes and records; keeping accurate registers; reporting hazards and incidents promptly; and assisting the authorised response team during emergencies.",
+          "A guard must understand the difference between observing, reporting and taking action. Notice what happened, where and when; record objective facts; and inform the supervisor or the designated control room. Do not make assumptions, threaten people, punish anyone, conduct an unauthorised search, seize property or use force outside the law, your training and the site's approved procedure. If a situation may become violent, keep a safe distance, call for authorised help and protect bystanders.",
+          "Professional conduct is part of the security function. Report on time, arrive fit for duty, wear the prescribed uniform and identity card, maintain personal hygiene, keep the post tidy and remain attentive. Do not sleep, leave the post without relief or approval, misuse a mobile phone, accept unauthorised gifts, share access credentials or discuss confidential site information with outsiders.",
+          "Treat residents, patients, visitors, staff, delivery workers and contractors with courtesy and consistency. Explain the procedure briefly and respectfully. Do not discriminate, argue, insult or make promises that are outside your authority. If someone refuses a security check or challenges an instruction, remain calm, follow the escalation process and inform the supervisor rather than turning the disagreement into a confrontation.",
+          "Accurate records protect people and help the organisation understand what happened. Enter information at the time of the event whenever possible. Write the date, time, location, names or identifying details permitted by policy, what you personally observed, what action you took and whom you informed. Separate facts from opinions; never invent details, alter an entry to hide an error or share photographs and personal information through unauthorised channels.",
+          "Before taking charge of a post, confirm the handover: pending visitors or contractors, keys and equipment, unusual observations, alarms or faults, restricted areas, expected deliveries and any instructions from the outgoing guard. At the end of duty, brief the relieving guard and record unresolved issues through the approved handover process. Never assume that the next shift already knows about a problem.",
+          "A useful decision rule is: observe carefully, keep people safe, follow the site procedure, communicate through the correct channel and document the facts. When an instruction is unclear or appears unsafe, pause if possible and seek clarification from the supervisor or the designated authority."
         ],
         "hi": [
-          "सिक्योरिटी गार्ड लोगों, संपत्ति और जानकारी की रक्षा करता है। आगंतुक सबसे पहले गार्ड से मिलता है, इसलिए उसका पहनावा, व्यवहार और बातचीत पूरे संस्थान की छवि दिखाती है।",
-          "मुख्य कर्तव्यों में प्रवेश और निकास पर नियंत्रण, गश्त, असामान्य गतिविधि पर नज़र, घटनाओं की रिपोर्टिंग और आपात स्थिति में सहायता शामिल हैं। गार्ड निरीक्षण और रिपोर्ट करता है; वह कानून अपने हाथ में नहीं लेता।"
+          "एक पेशेवर सिक्योरिटी गार्ड लोगों, संपत्ति, परिसर और संवेदनशील जानकारी की सुरक्षा में मदद करता है। उसकी सतर्क उपस्थिति, ध्यानपूर्वक निरीक्षण, नियंत्रित प्रवेश, समय पर रिपोर्टिंग और असामान्य स्थिति में शांत प्रतिक्रिया से जोखिम कम होता है। सुरक्षा का अर्थ रौब दिखाना नहीं, बल्कि लोगों के साथ निष्पक्ष व्यवहार करते हुए नुकसान रोकना है।",
+          "आपकी वास्तविक ड्यूटी साइट, नियोक्ता के निर्देशों, पोस्ट ऑर्डर और स्वीकृत मानक संचालन प्रक्रिया (SOP) पर निर्भर करती है। अस्पताल, आवासीय सोसायटी, कार्यालय, फैक्टरी या मॉल में गार्ड की जिम्मेदारियाँ अलग हो सकती हैं। ड्यूटी संभालने से पहले परिसर का नक्शा, प्रतिबंधित क्षेत्र, आपातकालीन निकास, संपर्क का तरीका, रिपोर्टिंग अधिकारी और उस शिफ्ट के विशेष निर्देश समझ लें।",
+          "आम तौर पर मुख्य जिम्मेदारियों में स्वीकृत प्रक्रिया के अनुसार प्रवेश और निकास की जाँच करना; आगंतुकों, ठेकेदारों और डिलीवरी कर्मचारियों का विवरण सत्यापित करना; लोगों, वाहनों और संवेदनशील क्षेत्रों पर नज़र रखना; निर्धारित गश्त करना; चाबियों, पास और रिकॉर्ड की सुरक्षा करना; रजिस्टर सही रखना; खतरे और घटनाओं की तुरंत सूचना देना; तथा आपात स्थिति में अधिकृत टीम की सहायता करना शामिल है।",
+          "गार्ड को निरीक्षण, रिपोर्टिंग और कार्रवाई के बीच का अंतर समझना चाहिए। क्या हुआ, कहाँ और कब हुआ—इसे ध्यान से देखें, तथ्य लिखें और सुपरवाइज़र या निर्धारित कंट्रोल रूम को सूचित करें। अनुमान न लगाएँ, किसी को धमकाएँ या दंड न दें, बिना अनुमति तलाशी न लें, किसी की वस्तु जब्त न करें और कानून, अपने प्रशिक्षण तथा साइट की स्वीकृत प्रक्रिया से बाहर बल प्रयोग न करें। स्थिति हिंसक होने की आशंका हो तो सुरक्षित दूरी रखें, अधिकृत सहायता बुलाएँ और आसपास के लोगों की सुरक्षा पर ध्यान दें।",
+          "पेशेवर व्यवहार भी सुरक्षा ड्यूटी का हिस्सा है। समय पर पहुँचें, ड्यूटी के लिए शारीरिक और मानसिक रूप से तैयार रहें, निर्धारित वर्दी और पहचान-पत्र पहनें, व्यक्तिगत स्वच्छता रखें, पोस्ट व्यवस्थित रखें और सतर्क रहें। सोना, बिना राहत या अनुमति पोस्ट छोड़ना, मोबाइल का गलत उपयोग करना, अनधिकृत उपहार लेना, प्रवेश संबंधी पासवर्ड साझा करना या परिसर की गोपनीय जानकारी बाहर बताना उचित नहीं है।",
+          "निवासियों, मरीजों, आगंतुकों, कर्मचारियों, डिलीवरी कर्मियों और ठेकेदारों से विनम्रता और समान व्यवहार करें। नियम को संक्षेप में और सम्मानपूर्वक समझाएँ। भेदभाव, बहस, अपमान या अपने अधिकार से बाहर कोई वादा न करें। कोई व्यक्ति जाँच से मना करे या निर्देश पर आपत्ति करे, तो शांत रहें, तय एस्केलेशन प्रक्रिया अपनाएँ और विवाद बढ़ाने के बजाय सुपरवाइज़र को सूचित करें।",
+          "सही रिकॉर्ड लोगों की सुरक्षा करता है और संस्था को घटना समझने में मदद करता है। जहाँ संभव हो, घटना के समय ही प्रविष्टि करें। तारीख, समय, स्थान, नीति के अनुसार आवश्यक नाम या पहचान संबंधी विवरण, आपने स्वयं क्या देखा, आपने क्या कदम उठाया और किसे सूचित किया—यह लिखें। तथ्य और राय अलग रखें; जानकारी गढ़ें नहीं, गलती छिपाने के लिए प्रविष्टि न बदलें और फोटो या व्यक्तिगत जानकारी अनधिकृत माध्यम से साझा न करें।",
+          "पोस्ट संभालने से पहले हैंडओवर की जानकारी लें: लंबित आगंतुक या ठेकेदार, चाबियाँ और उपकरण, असामान्य घटनाएँ, अलार्म या खराबी, प्रतिबंधित क्षेत्र, अपेक्षित डिलीवरी और पिछली शिफ्ट के निर्देश। ड्यूटी समाप्त होने पर राहत देने वाले गार्ड को जरूरी जानकारी दें और लंबित मुद्दे स्वीकृत हैंडओवर प्रक्रिया में दर्ज करें। यह न मानें कि अगली शिफ्ट को समस्या पहले से पता है।",
+          "निर्णय लेने का सरल नियम है: ध्यान से देखें, लोगों को सुरक्षित रखें, साइट की प्रक्रिया का पालन करें, सही माध्यम से सूचना दें और तथ्य दर्ज करें। कोई निर्देश अस्पष्ट हो या असुरक्षित लगे, तो जहाँ संभव हो रुककर सुपरवाइज़र या निर्धारित अधिकारी से स्पष्टता लें।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Be punctual, neat and alert on duty.",
-          "Observe, record and report. Do not use force.",
-          "Treat every visitor with respect."
+          "Know your post orders, site SOPs, reporting chain and emergency arrangements before taking charge.",
+          "Control access and patrol only according to the approved site procedure.",
+          "Observe, report and record facts; do not make assumptions or alter records.",
+          "Stay within your legal authority, training and assigned role. Do not threaten, punish or conduct unauthorised searches.",
+          "Be punctual, alert, properly dressed, courteous and consistent with everyone.",
+          "Protect keys, passes, records, personal information and confidential site details.",
+          "Complete a clear handover and report unresolved issues to the relieving guard and supervisor."
         ],
         "hi": [
-          "ड्यूटी पर समय के पाबंद, साफ़-सुथरे और सतर्क रहें।",
-          "देखें, दर्ज करें और रिपोर्ट करें। बल प्रयोग न करें।",
-          "हर आगंतुक से सम्मान से पेश आएं।"
+          "ड्यूटी संभालने से पहले पोस्ट ऑर्डर, साइट SOP, रिपोर्टिंग अधिकारी और आपातकालीन व्यवस्था समझें।",
+          "प्रवेश नियंत्रण और गश्त केवल स्वीकृत साइट प्रक्रिया के अनुसार करें।",
+          "तथ्य देखें, रिपोर्ट करें और दर्ज करें; अनुमान न लगाएँ और रिकॉर्ड में बदलाव न करें।",
+          "कानूनी अधिकार, प्रशिक्षण और निर्धारित भूमिका की सीमा में रहें। धमकी, दंड या अनधिकृत तलाशी न करें।",
+          "समय के पाबंद, सतर्क, साफ-सुथरे, विनम्र और सभी के साथ निष्पक्ष रहें।",
+          "चाबियों, पास, रिकॉर्ड, व्यक्तिगत जानकारी और परिसर की गोपनीय जानकारी की रक्षा करें।",
+          "स्पष्ट हैंडओवर करें और लंबित मुद्दों की जानकारी अगली शिफ्ट तथा सुपरवाइज़र को दें।"
         ]
       },
       "scenario": {
-        "title": { "en": "An argument at the gate", "hi": "गेट पर बहस" },
+        "title": {
+          "en": "A visitor refuses the entry procedure",
+          "hi": "एक आगंतुक प्रवेश प्रक्रिया मानने से मना करता है"
+        },
         "text": {
-          "en": "Two drivers start shouting at the gate over parking. You stay calm, ask them to move their vehicles aside and call your supervisor. You do not take sides and you write the incident in the register.",
-          "hi": "पार्किंग को लेकर दो ड्राइवर गेट पर चिल्लाने लगते हैं। आप शांत रहते हैं, उनसे गाड़ियाँ किनारे करने को कहते हैं और सुपरवाइज़र को बुलाते हैं। आप किसी का पक्ष नहीं लेते और घटना रजिस्टर में लिखते हैं।"
+          "en": "At the main gate of an office, a visitor says that a senior manager knows him and demands immediate entry. He refuses to show the required identification or wait for confirmation. You do not argue or allow entry merely because of the claim. You explain the site's visitor procedure politely, keep the access point controlled, contact the person being visited or the supervisor through the approved channel, and record the outcome as required. If the visitor becomes aggressive, you keep a safe distance and call the authorised support team. You do not threaten, touch or detain the person on your own authority.",
+          "hi": "एक कार्यालय के मुख्य गेट पर आगंतुक कहता है कि वरिष्ठ मैनेजर उसे जानते हैं और तुरंत अंदर जाने की माँग करता है। वह आवश्यक पहचान दिखाने या पुष्टि होने तक इंतज़ार करने से मना करता है। आप बहस नहीं करते और केवल उसके कहने पर प्रवेश नहीं देते। आप विनम्रता से साइट की आगंतुक प्रक्रिया समझाते हैं, प्रवेश बिंदु नियंत्रित रखते हैं, स्वीकृत माध्यम से संबंधित व्यक्ति या सुपरवाइज़र से पुष्टि करते हैं और आवश्यकता के अनुसार परिणाम दर्ज करते हैं। आगंतुक आक्रामक हो जाए तो सुरक्षित दूरी रखें और अधिकृत सहायता बुलाएँ। अपने अधिकार से बाहर उसे धमकाएँ, छुएँ या रोककर न रखें।"
         }
       },
       "summary": {
-        "en": "A guard protects, observes and reports with discipline and politeness.",
-        "hi": "गार्ड अनुशासन और विनम्रता के साथ रक्षा करता है, निरीक्षण करता है और रिपोर्ट करता है।"
+        "en": "A professional guard protects through alert observation, controlled access, respectful communication, accurate reporting and disciplined handover—always within the law, training and site SOP.",
+        "hi": "एक पेशेवर गार्ड सतर्क निरीक्षण, नियंत्रित प्रवेश, सम्मानजनक संवाद, सही रिपोर्टिंग और अनुशासित हैंडओवर से सुरक्षा करता है—हमेशा कानून, प्रशिक्षण और साइट SOP की सीमा में।"
       }
     },
     {
       "id": "gb-l2",
       "courseId": "guard-basics-001",
       "durationMinutes": 12,
-      "title": { "en": "Gate Duty: Visitor Checking and Register", "hi": "गेट ड्यूटी: आगंतुक जाँच और रजिस्टर" },
+      "title": {
+        "en": "Gate Duty: Visitor Checking and Register",
+        "hi": "गेट ड्यूटी: आगंतुक जाँच और रजिस्टर"
+      },
       "body": {
         "en": [
           "Every visitor must be asked for the purpose of the visit, the person to be met and a valid photo identity. Confirm with the host before allowing entry and issue a visitor pass.",
@@ -272,7 +333,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "A delivery person without an ID", "hi": "बिना पहचान पत्र वाला डिलीवरी व्यक्ति" },
+        "title": {
+          "en": "A delivery person without an ID",
+          "hi": "बिना पहचान पत्र वाला डिलीवरी व्यक्ति"
+        },
         "text": {
           "en": "A delivery person has no ID card. You politely explain the rule, call the resident for approval and keep the parcel at the gate desk if the resident agrees. You note this in the register.",
           "hi": "एक डिलीवरी व्यक्ति के पास पहचान पत्र नहीं है। आप विनम्रता से नियम समझाते हैं, निवासी से अनुमति के लिए फ़ोन करते हैं और निवासी की सहमति पर पार्सल गेट डेस्क पर रखवाते हैं। आप यह रजिस्टर में लिखते हैं।"
@@ -287,7 +351,10 @@
       "id": "gb-l3",
       "courseId": "guard-basics-001",
       "durationMinutes": 10,
-      "title": { "en": "Patrolling and Observation", "hi": "गश्त और निरीक्षण" },
+      "title": {
+        "en": "Patrolling and Observation",
+        "hi": "गश्त और निरीक्षण"
+      },
       "body": {
         "en": [
           "A good patrol is irregular in timing and thorough in coverage. Check doors, windows, locks, lights, fire equipment and any unusual objects or people.",
@@ -311,7 +378,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "An unlocked door at night", "hi": "रात में खुला दरवाज़ा" },
+        "title": {
+          "en": "An unlocked door at night",
+          "hi": "रात में खुला दरवाज़ा"
+        },
         "text": {
           "en": "At 2 a.m. you find a back door unlocked. You do not enter alone. You inform the control room, wait for a colleague and then check the area together before locking the door and recording the time.",
           "hi": "रात 2 बजे आपको पीछे का दरवाज़ा खुला मिलता है। आप अकेले अंदर नहीं जाते। आप कंट्रोल रूम को सूचित करते हैं, साथी का इंतज़ार करते हैं और फिर साथ मिलकर क्षेत्र जाँचते हैं, उसके बाद दरवाज़ा बंद करके समय दर्ज करते हैं।"
@@ -326,7 +396,10 @@
       "id": "ip-l1",
       "courseId": "interview-prep-001",
       "durationMinutes": 10,
-      "title": { "en": "Tell Me About Yourself: The Most Common Question", "hi": "\"अपने बारे में बताइए\": सबसे आम सवाल" },
+      "title": {
+        "en": "Tell Me About Yourself: The Most Common Question",
+        "hi": "\"अपने बारे में बताइए\": सबसे आम सवाल"
+      },
       "body": {
         "en": [
           "Almost every interview starts with this question. Use a simple structure: who you are, what experience you have and why you are suitable for this job.",
@@ -350,7 +423,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "A sample answer", "hi": "एक नमूना उत्तर" },
+        "title": {
+          "en": "A sample answer",
+          "hi": "एक नमूना उत्तर"
+        },
         "text": {
           "en": "\"My name is Ramesh Kumar. I have three years of experience as a guard in a residential society, where I handled gate duty and night patrols. I am disciplined, punctual and alert, and I would like to grow into a supervisor role with your company.\"",
           "hi": "\"मेरा नाम रमेश कुमार है। मुझे एक आवासीय सोसायटी में गार्ड के रूप में तीन साल का अनुभव है, जहाँ मैंने गेट ड्यूटी और रात की गश्त संभाली। मैं अनुशासित, समय का पाबंद और सतर्क हूँ, और आपकी कंपनी में आगे चलकर सुपरवाइज़र बनना चाहता हूँ।\""
@@ -365,7 +441,10 @@
       "id": "ip-l2",
       "courseId": "interview-prep-001",
       "durationMinutes": 8,
-      "title": { "en": "Grooming, Punctuality and Body Language", "hi": "पहनावा, समय की पाबंदी और हाव-भाव" },
+      "title": {
+        "en": "Grooming, Punctuality and Body Language",
+        "hi": "पहनावा, समय की पाबंदी और हाव-भाव"
+      },
       "body": {
         "en": [
           "Arrive 15 minutes early in clean, ironed clothes with polished shoes. Carry your documents in a neat folder. Punctuality itself shows that you can be trusted with duty timings.",
@@ -389,7 +468,10 @@
         ]
       },
       "scenario": {
-        "title": { "en": "Two candidates, one result", "hi": "दो उम्मीदवार, एक नतीजा" },
+        "title": {
+          "en": "Two candidates, one result",
+          "hi": "दो उम्मीदवार, एक नतीजा"
+        },
         "text": {
           "en": "Two candidates have the same experience. One arrives late in crumpled clothes and keeps looking at his phone. The other arrives early, neat and attentive. The interviewer selects the second candidate.",
           "hi": "दो उम्मीदवारों का अनुभव एक जैसा है। एक देर से, सिलवटों वाले कपड़ों में आता है और बार-बार फ़ोन देखता है। दूसरा समय से पहले, साफ़-सुथरा और ध्यान देने वाला है। इंटरव्यू लेने वाला दूसरे उम्मीदवार को चुनता है।"
@@ -405,42 +487,60 @@
       "courseId": "supervisor-001",
       "durationMinutes": 15,
       "status": "coming-soon",
-      "title": { "en": "Duties of a Security Supervisor", "hi": "सिक्योरिटी सुपरवाइज़र के कर्तव्य" }
+      "title": {
+        "en": "Duties of a Security Supervisor",
+        "hi": "सिक्योरिटी सुपरवाइज़र के कर्तव्य"
+      }
     },
     {
       "id": "sv-l2",
       "courseId": "supervisor-001",
       "durationMinutes": 15,
       "status": "coming-soon",
-      "title": { "en": "Shift Handover and Incident Reporting", "hi": "शिफ्ट हैंडओवर और घटना रिपोर्टिंग" }
+      "title": {
+        "en": "Shift Handover and Incident Reporting",
+        "hi": "शिफ्ट हैंडओवर और घटना रिपोर्टिंग"
+      }
     },
     {
       "id": "es-l1",
       "courseId": "english-speaking-001",
       "durationMinutes": 10,
       "status": "coming-soon",
-      "title": { "en": "Greeting Visitors Politely", "hi": "आगंतुकों का विनम्र अभिवादन" }
+      "title": {
+        "en": "Greeting Visitors Politely",
+        "hi": "आगंतुकों का विनम्र अभिवादन"
+      }
     },
     {
       "id": "es-l2",
       "courseId": "english-speaking-001",
       "durationMinutes": 10,
       "status": "coming-soon",
-      "title": { "en": "Useful Phrases at the Gate", "hi": "गेट पर काम आने वाले वाक्य" }
+      "title": {
+        "en": "Useful Phrases at the Gate",
+        "hi": "गेट पर काम आने वाले वाक्य"
+      }
     },
     {
       "id": "fa-l1",
       "courseId": "first-aid-001",
       "durationMinutes": 12,
       "status": "coming-soon",
-      "title": { "en": "Checking a Person in an Emergency", "hi": "आपात स्थिति में व्यक्ति की जाँच" }
+      "title": {
+        "en": "Checking a Person in an Emergency",
+        "hi": "आपात स्थिति में व्यक्ति की जाँच"
+      }
     },
     {
       "id": "fa-l2",
       "courseId": "first-aid-001",
       "durationMinutes": 12,
       "status": "coming-soon",
-      "title": { "en": "Treating Cuts, Burns and Fainting", "hi": "कटने, जलने और बेहोशी का उपचार" }
+      "title": {
+        "en": "Treating Cuts, Burns and Fainting",
+        "hi": "कटने, जलने और बेहोशी का उपचार"
+      }
     }
   ]
 }
