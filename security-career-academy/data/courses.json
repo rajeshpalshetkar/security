@@ -126,7 +126,7 @@
       "id": "supervisor-001",
       "category": "security-supervisor",
       "level": "advanced",
-      "durationMinutes": 60,
+      "durationMinutes": 37,
       "featured": true,
       "icon": "users",
       "gradient": [
