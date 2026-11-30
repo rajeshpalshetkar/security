@@ -1987,6 +1987,93 @@
         "en": "Effective client coordination depends on listening, clear communication, verified facts, timely updates and respectful follow-through. Classify complaints by risk, protect people first, investigate through authorised records and resolve within your authority. Coordinate with other departments, document corrective action, protect privacy and use recurring complaints to improve the security service.",
         "hi": "प्रभावी क्लाइंट समन्वय सुनने, स्पष्ट संवाद, पुष्ट तथ्यों, समय पर अपडेट और सम्मानजनक फॉलो-अप पर निर्भर करता है। शिकायत को जोखिम के अनुसार वर्गीकृत करें, पहले लोगों की सुरक्षा करें, अधिकृत रिकॉर्ड से जांच करें और अपने अधिकार में समाधान करें। दूसरे विभागों से समन्वय रखें, सुधार दर्ज करें, गोपनीयता बचाएं और बार-बार आने वाली शिकायतों से सुरक्षा सेवा बेहतर बनाएं।"
       }
+    },
+    {
+      "id": "sv-l6",
+      "courseId": "supervisor-001",
+      "durationMinutes": 23,
+      "title": {
+        "en": "Incident Management and Report Writing",
+        "hi": "घटना प्रबंधन और रिपोर्ट लेखन"
+      },
+      "body": {
+        "en": [
+          "Incident management is the organised process of receiving information, protecting people, controlling immediate risk, coordinating the response, recording facts and following up until the matter is closed. A security supervisor must stay calm and act within the site's emergency plan, post orders and level of authority. The first priority is life safety, not paperwork or blame.",
+          "An incident may be a security breach, unauthorised entry, theft, property damage, fire alarm, medical emergency, violence, suspicious object, crowd disturbance, equipment failure or any unusual event affecting safety or operations. Near misses and hazards should also be reported because they may reveal a weakness before someone is injured or a major loss occurs.",
+          "When information arrives, establish the basic facts quickly: what has happened, where it is happening, when it began, who may be affected and whether danger is continuing. Do not delay urgent protective action while trying to collect every detail. If the report is unclear, ask concise questions while another authorised person initiates the response where possible.",
+          "Protect life and prevent further harm. Raise the alarm, call emergency services or the site response team when required, guide people away from danger and keep access routes clear. Provide first aid only within your training and competence. Do not enter smoke-filled, electrically unsafe, structurally damaged or violent areas unless specifically trained, equipped and authorised under the emergency plan.",
+          "Take command of coordination only to the extent assigned by the site's incident command structure. Identify who is leading the response, who is contacting emergency services, who is controlling access, who is guiding responders and who is maintaining communication. Avoid conflicting orders. If a higher authority takes command, support that person and follow the established chain.",
+          "Communicate messages that are short, accurate and actionable. State the location, type of incident, immediate danger, people affected, assistance required and safe access point. Use the designated emergency channel and confirm that critical messages were received. Do not speculate about causes, casualties or responsibility when facts are not confirmed.",
+          "Control the scene safely. Establish an appropriate boundary, keep unnecessary people away, preserve emergency access and prevent unauthorised photography or interference where site rules allow. Do not touch, move, clean or rearrange items that may be evidence unless needed to save life or remove an immediate hazard. Record any necessary movement and the reason for it.",
+          "Coordinate with police, fire services, ambulance staff, facilities, hospital teams or other responders according to the nature of the incident. Give responders clear directions and relevant site information. Do not obstruct their work or make public statements on behalf of the organisation unless authorised. Record the agency or official contacted and the time of contact when appropriate.",
+          "Identify people involved and witnesses without conducting an unauthorised interrogation. Obtain names and contact details only where permitted and necessary. Keep witnesses separate when appropriate so their accounts are not influenced by one another. Treat injured, distressed or vulnerable people with dignity and protect their personal information.",
+          "A good incident report is factual, chronological, clear and impartial. Record the date, exact time or time range, location, incident category, persons involved, witnesses, what was observed, what was reported by others, actions taken, notifications made and the outcome known at the time of writing. Use plain language and explain site-specific abbreviations.",
+          "Separate direct observation from information received. Write 'I saw water spreading from the electrical room doorway at 10:12' if you personally observed it. Write 'The receptionist reported hearing a loud sound' if that information came from another person. Do not present an assumption, rumour or unverified explanation as established fact.",
+          "Use a clear timeline. Include when the incident was first noticed, when the supervisor was informed, when the alarm was raised, when responders arrived, what immediate controls were introduced and when the area was handed over or reopened. If exact times are unavailable, say that the time is approximate rather than inventing precision.",
+          "Preserve records and potential evidence through authorised procedures. Note relevant CCTV camera locations, access logs, visitor entries, radio communications, photographs or equipment details, but do not copy, delete, edit or circulate material without permission. Follow the organisation's evidence-handling, privacy and retention rules. Record who received any item or record and when, if a formal handover is required.",
+          "Write the report as soon as practical while details are fresh, after immediate safety actions are under control. Use the approved form or occurrence-book process. If a correction is needed, follow the formal correction method so the original entry remains traceable. Never backdate, fabricate, exaggerate, conceal an error or sign for another person.",
+          "Describe actions and outcomes precisely. State what was done, by whom, under whose instruction and what result was confirmed. Avoid emotional language, accusations and conclusions about guilt. A security report records information for review; it does not replace an investigation by police, medical professionals, fire authorities or management.",
+          "Escalate serious incidents and statutory or client-notifiable matters through the required reporting chain without delay. Provide a concise initial alert first if the full report will take time, then submit the complete record within the required deadline. Do not assume that entering an incident in a log automatically satisfies every notification requirement.",
+          "After the immediate event, support recovery and follow-up. Confirm whether the area is safe to reopen through the authorised person, arrange relief for affected staff, secure damaged equipment and identify outstanding risks. Record pending maintenance, welfare support, witness follow-up and corrective actions with responsible persons and target dates.",
+          "Review the incident to identify lessons, not just fault. Ask what controls worked, what failed, whether instructions were clear, whether training or equipment was adequate and whether the risk assessment needs updating. Share lessons with the team without disclosing unnecessary personal details. Track corrective actions to completion and verify that the same weakness does not remain."
+        ],
+        "hi": [
+          "घटना प्रबंधन वह व्यवस्थित प्रक्रिया है जिसमें सूचना प्राप्त करना, लोगों की सुरक्षा करना, तत्काल जोखिम नियंत्रित करना, प्रतिक्रिया का समन्वय करना, तथ्य दर्ज करना और मामला बंद होने तक फॉलो-अप करना शामिल है। सिक्योरिटी सुपरवाइज़र को शांत रहकर साइट की आपात योजना, पोस्ट ऑर्डर और अपने अधिकार के अनुसार काम करना चाहिए। पहली प्राथमिकता जीवन की सुरक्षा है, कागजी कार्रवाई या दोष तय करना नहीं।",
+          "घटना में सुरक्षा उल्लंघन, अनधिकृत प्रवेश, चोरी, संपत्ति को नुकसान, फायर अलार्म, मेडिकल इमरजेंसी, हिंसा, संदिग्ध वस्तु, भीड़ की समस्या, उपकरण खराब होना या सुरक्षा तथा कामकाज को प्रभावित करने वाली असामान्य स्थिति शामिल हो सकती है। छोटी दुर्घटना से बचाव और संभावित खतरे भी दर्ज करें, क्योंकि वे चोट या बड़े नुकसान से पहले कमजोरी दिखा सकते हैं।",
+          "सूचना मिलते ही बुनियादी तथ्य जल्दी समझें: क्या हुआ, कहां हो रहा है, कब शुरू हुआ, कौन प्रभावित हो सकता है और क्या खतरा अभी जारी है। हर विवरण जुटाने के चक्कर में जरूरी सुरक्षा कार्रवाई देर से न करें। सूचना अस्पष्ट हो तो संक्षिप्त प्रश्न पूछें और संभव हो तो दूसरा अधिकृत व्यक्ति उसी समय प्रतिक्रिया शुरू करे।",
+          "जीवन की रक्षा करें और आगे का नुकसान रोकें। जरूरत के अनुसार अलार्म बजाएं, आपातकालीन सेवाओं या साइट रिस्पॉन्स टीम को बुलाएं, लोगों को खतरे से दूर ले जाएं और रास्ते खुले रखें। प्राथमिक उपचार केवल अपनी ट्रेनिंग और क्षमता के भीतर दें। धुएं, बिजली के खतरे, क्षतिग्रस्त ढांचे या हिंसा वाले क्षेत्र में तब तक प्रवेश न करें जब तक आप आपात योजना के अनुसार प्रशिक्षित, सुसज्जित और अधिकृत न हों।",
+          "साइट की घटना कमांड व्यवस्था में जितनी जिम्मेदारी दी गई है, उतना ही समन्वय संभालें। पहचानें कि प्रतिक्रिया का नेतृत्व कौन कर रहा है, आपात सेवाओं से कौन संपर्क करेगा, प्रवेश कौन नियंत्रित करेगा, राहत दल को रास्ता कौन दिखाएगा और संचार कौन संभालेगा। विरोधाभासी आदेश न दें। उच्च अधिकारी कमान संभाले तो उनका सहयोग करें और निर्धारित प्रक्रिया अपनाएं।",
+          "संदेश छोटे, सही और कार्रवाई योग्य रखें। स्थान, घटना का प्रकार, तत्काल खतरा, प्रभावित लोग, जरूरी सहायता और सुरक्षित प्रवेश मार्ग बताएं। निर्धारित आपात चैनल का उपयोग करें और जरूरी संदेश मिलने की पुष्टि करें। कारण, घायल लोगों की संख्या या जिम्मेदारी के बारे में अपुष्ट अनुमान न लगाएं।",
+          "घटनास्थल को सुरक्षित तरीके से नियंत्रित करें। उचित सीमा तय करें, अनावश्यक लोगों को दूर रखें, आपात रास्ते खुले रखें और साइट नियमों के अनुसार अनधिकृत फोटो या हस्तक्षेप रोकें। जीवन बचाने या तत्काल खतरा हटाने की जरूरत न हो तो संभावित प्रमाण को छुएं, हटाएं, साफ करें या व्यवस्थित न करें। जरूरी बदलाव किया हो तो कारण और कार्रवाई दर्ज करें।",
+          "घटना के अनुसार पुलिस, अग्निशमन सेवा, एम्बुलेंस, फैसिलिटी, अस्पताल टीम या अन्य सहायता दल से समन्वय करें। उन्हें स्पष्ट रास्ता और जरूरी साइट जानकारी दें। उनके काम में बाधा न डालें और अनुमति के बिना संगठन की ओर से सार्वजनिक बयान न दें। जरूरत के अनुसार संपर्क किए गए विभाग या अधिकारी का नाम और समय दर्ज करें।",
+          "संबंधित लोगों और गवाहों की पहचान करें, लेकिन बिना अधिकार पूछताछ न करें। अनुमति और जरूरत होने पर ही नाम तथा संपर्क जानकारी लें। जहां उचित हो गवाहों को अलग रखें ताकि एक-दूसरे का बयान प्रभावित न हो। घायल, परेशान या कमजोर स्थिति वाले लोगों के साथ सम्मान से व्यवहार करें और उनकी निजी जानकारी सुरक्षित रखें।",
+          "अच्छी घटना रिपोर्ट तथ्यात्मक, समयक्रम के अनुसार, स्पष्ट और निष्पक्ष होती है। तारीख, सही समय या समय अवधि, स्थान, घटना श्रेणी, संबंधित व्यक्ति, गवाह, स्वयं देखी गई बात, दूसरों से मिली जानकारी, की गई कार्रवाई, दी गई सूचना और लिखते समय तक ज्ञात परिणाम दर्ज करें। सरल भाषा लिखें और साइट के विशेष संक्षिप्त शब्दों का अर्थ स्पष्ट करें।",
+          "प्रत्यक्ष निरीक्षण और दूसरे व्यक्ति से मिली जानकारी अलग रखें। यदि आपने स्वयं देखा तो लिखें, '10:12 बजे मैंने बिजली कक्ष के दरवाजे से पानी बाहर फैलते देखा।' यदि जानकारी किसी दूसरे से मिली तो लिखें, 'रिसेप्शनिस्ट ने तेज आवाज सुनने की सूचना दी।' अनुमान, अफवाह या अपुष्ट कारण को पक्का तथ्य बनाकर न लिखें।",
+          "स्पष्ट समयरेखा बनाएं। घटना पहली बार कब दिखी, सुपरवाइज़र को कब बताया गया, अलार्म कब बजा, सहायता दल कब पहुंचा, तत्काल नियंत्रण कब लागू हुए और क्षेत्र कब सौंपा या दोबारा खोला गया, यह दर्ज करें। सही समय उपलब्ध न हो तो समय को अनुमानित बताएं; झूठी सटीकता न दिखाएं।",
+          "अधिकृत प्रक्रिया के अनुसार रिकॉर्ड और संभावित प्रमाण सुरक्षित रखें। संबंधित CCTV कैमरे का स्थान, एक्सेस लॉग, विजिटर एंट्री, रेडियो संदेश, फोटो या उपकरण का विवरण नोट करें, लेकिन अनुमति के बिना सामग्री कॉपी, डिलीट, एडिट या साझा न करें। संगठन के प्रमाण प्रबंधन, गोपनीयता और रिकॉर्ड रखने के नियम अपनाएं। औपचारिक हस्तांतरण जरूरी हो तो किसे और कब सामग्री दी, यह दर्ज करें।",
+          "तत्काल सुरक्षा कार्रवाई नियंत्रित होने के बाद और संभव हो तो विवरण ताजा रहते ही रिपोर्ट लिखें। स्वीकृत फॉर्म या ऑकरेन्स बुक प्रक्रिया अपनाएं। सुधार करना हो तो औपचारिक तरीका अपनाएं ताकि मूल एंट्री का रिकॉर्ड बना रहे। पीछे की तारीख न डालें, तथ्य न बनाएं, बढ़ा-चढ़ाकर न लिखें, गलती न छिपाएं और किसी दूसरे व्यक्ति के नाम से हस्ताक्षर न करें।",
+          "कार्रवाई और परिणाम सटीक रूप से लिखें। क्या किया गया, किसने किया, किसके निर्देश पर किया और कौन-सा परिणाम पुष्ट हुआ, यह बताएं। भावनात्मक भाषा, आरोप और दोष का निष्कर्ष न लिखें। सुरक्षा रिपोर्ट समीक्षा के लिए जानकारी दर्ज करती है; यह पुलिस, चिकित्सा विशेषज्ञ, अग्निशमन अधिकारी या मैनेजमेंट की जांच का विकल्प नहीं है।",
+          "गंभीर घटना और कानून या क्लाइंट के अनुसार सूचित करने वाली स्थिति को निर्धारित रिपोर्टिंग प्रक्रिया से बिना देरी आगे भेजें। पूरी रिपोर्ट तैयार होने में समय लगे तो पहले संक्षिप्त प्रारंभिक सूचना दें और तय समय में पूरी रिपोर्ट जमा करें। यह न मानें कि लॉग में एंट्री करने से हर जरूरी सूचना देने की जिम्मेदारी पूरी हो गई।",
+          "घटना के बाद स्थिति सामान्य करने और फॉलो-अप में मदद करें। अधिकृत व्यक्ति से क्षेत्र दोबारा खोलने की सुरक्षा पुष्टि लें, प्रभावित कर्मचारियों के लिए रिलीफ की व्यवस्था करें, खराब उपकरण सुरक्षित करें और बाकी जोखिम पहचानें। लंबित मेंटेनेंस, सहायता, गवाहों से फॉलो-अप और सुधारात्मक कार्रवाई के लिए जिम्मेदार व्यक्ति तथा लक्ष्य तारीख दर्ज करें।",
+          "घटना की समीक्षा दोष खोजने के बजाय सीखने के लिए करें। देखें कि कौन-से नियंत्रण काम आए, क्या विफल हुआ, निर्देश स्पष्ट थे या नहीं, प्रशिक्षण और उपकरण पर्याप्त थे या नहीं और जोखिम आकलन अपडेट करना चाहिए या नहीं। अनावश्यक निजी जानकारी साझा किए बिना टीम को सीख बताएं। सुधारात्मक कार्रवाई पूरी होने तक ट्रैक करें और पुष्टि करें कि वही कमजोरी बनी न रहे।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Protect life first, control immediate hazards and follow the site's emergency command structure.",
+          "Establish what, where, when, who and whether danger is continuing; do not delay urgent action.",
+          "Communicate concise, verified information and coordinate with authorised responders.",
+          "Secure the scene and preserve potential evidence without interfering with life-saving action.",
+          "Write reports in chronological order, separating direct observations from information received.",
+          "Record times, people, actions, notifications and outcomes accurately; never fabricate or backdate.",
+          "Escalate serious incidents promptly and meet all required notification and reporting deadlines.",
+          "Review root causes, assign corrective actions and verify completion to prevent recurrence."
+        ],
+        "hi": [
+          "पहले जीवन की सुरक्षा करें, तत्काल खतरा नियंत्रित करें और साइट की आपात कमांड प्रक्रिया अपनाएं।",
+          "क्या, कहां, कब, कौन और खतरा जारी है या नहीं—यह समझें; जरूरी कार्रवाई देर से न करें।",
+          "संक्षिप्त और पुष्ट जानकारी दें तथा अधिकृत सहायता दलों से समन्वय करें।",
+          "जीवन बचाने की कार्रवाई में बाधा डाले बिना घटनास्थल सुरक्षित रखें और संभावित प्रमाण बचाएं।",
+          "रिपोर्ट समयक्रम में लिखें और प्रत्यक्ष निरीक्षण को मिली हुई जानकारी से अलग रखें।",
+          "समय, व्यक्ति, कार्रवाई, सूचना और परिणाम सही दर्ज करें; तथ्य न बनाएं और पीछे की तारीख न डालें।",
+          "गंभीर घटना तुरंत आगे भेजें और जरूरी सूचना तथा रिपोर्ट की समय-सीमा पूरी करें।",
+          "मूल कारण की समीक्षा करें, सुधार की जिम्मेदारी तय करें और पुनरावृत्ति रोकने के लिए पूरा होना जांचें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A Visitor Collapses Near the Main Lobby",
+          "hi": "मुख्य लॉबी के पास विजिटर अचानक गिर पड़ा"
+        },
+        "text": {
+          "en": "A guard radios the supervisor that a visitor has collapsed near the main lobby. The supervisor directs the guard to call the site's medical response or ambulance process, asks another trained person to bring the first-aid kit or AED if available, and keeps the surrounding area clear. The supervisor does not move the person unnecessarily and ensures first aid is provided only by someone trained. After responders take over, the supervisor records the time of the call, arrival and handover, identifies witnesses through the approved process, and protects the visitor's privacy. The incident report distinguishes what the guard saw from what others later reported. The supervisor notifies the authorised manager and follows up on any safety or operational actions without speculating about the medical cause.",
+          "hi": "एक गार्ड रेडियो पर सुपरवाइज़र को बताता है कि मुख्य लॉबी के पास एक विजिटर गिर पड़ा है। सुपरवाइज़र गार्ड को साइट की मेडिकल सहायता या एम्बुलेंस प्रक्रिया शुरू करने का निर्देश देता है, किसी दूसरे प्रशिक्षित व्यक्ति से उपलब्ध होने पर फर्स्ट-एड किट या AED लाने को कहता है और आसपास की जगह खाली रखता है। वह व्यक्ति को बिना जरूरत नहीं हिलाता और सुनिश्चित करता है कि प्राथमिक उपचार केवल प्रशिक्षित व्यक्ति दे। सहायता दल के जिम्मेदारी संभालने के बाद सुपरवाइज़र कॉल, सहायता दल के पहुंचने और हैंडओवर का समय दर्ज करता है, स्वीकृत प्रक्रिया से गवाहों की पहचान करता है और विजिटर की गोपनीयता बचाता है। रिपोर्ट में गार्ड के प्रत्यक्ष निरीक्षण और बाद में दूसरों से मिली जानकारी अलग रखी जाती है। सुपरवाइज़र अधिकृत मैनेजर को सूचना देता है और मेडिकल कारण का अनुमान लगाए बिना सुरक्षा तथा ऑपरेशनल फॉलो-अप करता है।"
+        }
+      },
+      "summary": {
+        "en": "Effective incident management protects life, controls immediate risk, coordinates authorised responders and preserves reliable information. A strong report is prompt, chronological, factual and impartial. Record what was seen, what was reported, what action was taken and what was confirmed. Escalate on time, protect privacy and use the review to correct weaknesses and prevent recurrence.",
+        "hi": "प्रभावी घटना प्रबंधन जीवन की सुरक्षा करता है, तत्काल जोखिम नियंत्रित करता है, अधिकृत सहायता दलों से समन्वय करता है और विश्वसनीय जानकारी सुरक्षित रखता है। अच्छी रिपोर्ट समय पर, क्रमबद्ध, तथ्यात्मक और निष्पक्ष होती है। क्या देखा गया, क्या बताया गया, क्या कार्रवाई हुई और क्या पुष्ट हुआ, यह दर्ज करें। समय पर सूचना दें, गोपनीयता बचाएं और समीक्षा से कमजोरियां सुधारकर घटना की पुनरावृत्ति रोकें।"
+      }
     }
   ]
 }
