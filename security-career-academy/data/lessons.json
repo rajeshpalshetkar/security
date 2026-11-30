@@ -645,46 +645,82 @@
     {
       "id": "ip-l1",
       "courseId": "interview-prep-001",
-      "durationMinutes": 10,
+      "durationMinutes": 20,
       "title": {
-        "en": "Tell Me About Yourself: The Most Common Question",
-        "hi": "\"अपने बारे में बताइए\": सबसे आम सवाल"
+        "en": "Security Job Interview: Basic Preparation",
+        "hi": "सिक्योरिटी जॉब इंटरव्यू: बुनियादी तैयारी"
       },
       "body": {
         "en": [
-          "Almost every interview starts with this question. Use a simple structure: who you are, what experience you have and why you are suitable for this job.",
-          "Keep your answer between 45 and 60 seconds. Speak slowly, look at the interviewer and avoid unnecessary personal details. End with a positive line about your wish to work and grow."
+          "A security job interview is not only a test of confidence. The employer wants to know whether you can follow instructions, remain alert, communicate respectfully and respond responsibly during routine duty and emergencies. Prepare to show these qualities through clear examples.",
+          "Read the job advertisement or message carefully. Note the job title, work location, shift pattern, required experience, eligibility, salary range if stated and documents requested. If anything is unclear, contact the recruiter politely before travelling. Never assume that every security post has the same duties.",
+          "Find out basic information about the employer and the site. A hospital, residential society, office, factory, mall and warehouse have different risks and procedures. Learn the employer's name, site type and the main responsibilities mentioned in the vacancy. Do not claim to know internal procedures that you have not been told.",
+          "Prepare a short self-introduction of about 45 to 60 seconds. Include your name, relevant work experience, types of sites where you have worked, two or three job-related strengths and the kind of role you are applying for. Keep it factual and easy to understand.",
+          "Review your previous duties so you can explain them accurately. Think about gate access control, visitor entries, vehicle checking, patrolling, CCTV observation, reporting, fire alarm response, emergency communication or shift handover—only include tasks you have actually performed or been trained to do.",
+          "Prepare two real examples from your experience. One may show how you noticed and reported an unusual situation; another may show how you handled a visitor or disagreement calmly. Explain what happened, what action you took within your authority, whom you informed and what the outcome was. Do not exaggerate or reveal confidential information.",
+          "Know your limits as a security guard. Your role is to observe, prevent unauthorised access, communicate, report and follow site procedures. You are not expected to act as police, doctor, electrician or firefighter. In an emergency, raise the alarm, follow the emergency plan, protect life and call the authorised response team.",
+          "Prepare your documents in a clean folder. Carry the documents specifically requested by the employer. Commonly requested items may include an updated resume, identity and address proof, education or training certificates, experience or relieving letters, passport-size photographs and police verification documents where applicable. Requirements vary by employer and state.",
+          "Check that the information on your resume matches your documents and your spoken answers. Be ready to explain employment dates, gaps, previous site names, job duties and reasons for leaving in a calm and truthful way. If you do not remember an exact date, say so rather than inventing one.",
+          "Plan your travel in advance. Confirm the interview address, reporting time, contact person's name and a working phone number. Check the route and allow extra time for traffic, public transport delays or security checks at the entrance. Aim to arrive around 10 to 15 minutes early, not so early that you disrupt the workplace.",
+          "Choose clean, neat and comfortable clothes suitable for a professional interview. Keep footwear clean, hair and nails tidy, and personal hygiene appropriate. A candidate does not need expensive clothing; a clean appearance and respectful conduct matter more than fashion.",
+          "Keep your phone charged and on silent before entering. Greet the receptionist or security staff politely, state your name and interview purpose, and follow entry instructions. Do not walk into restricted areas, photograph the premises or question staff about confidential site matters.",
+          "Listen to each question fully. If you do not understand, politely ask the interviewer to repeat or clarify it. Answer the question directly, use simple language and avoid arguing, blaming former employers or giving long unrelated stories. It is acceptable to pause briefly to organise your thoughts.",
+          "Prepare sensible questions about the actual job: duty location, shift timing, weekly off, reporting supervisor, uniform, training, salary payment cycle and documents or checks required. Ask respectfully and clarify important terms before accepting an offer. Do not pay an unofficial recruitment fee or hand over original documents for the employer to keep.",
+          "Before the interview, practise your introduction and examples aloud two or three times. Ask a trusted person to listen, or practise in front of a mirror. Focus on speaking clearly, maintaining a natural posture and giving honest answers. Confidence comes from preparation, not memorised or false claims."
         ],
         "hi": [
-          "लगभग हर इंटरव्यू इसी सवाल से शुरू होता है। एक सरल ढाँचा अपनाएं: आप कौन हैं, आपके पास क्या अनुभव है और आप इस नौकरी के लिए क्यों उपयुक्त हैं।",
-          "उत्तर 45 से 60 सेकंड में पूरा करें। धीरे बोलें, इंटरव्यू लेने वाले की ओर देखें और अनावश्यक निजी बातों से बचें। काम करने और आगे बढ़ने की इच्छा की सकारात्मक पंक्ति से समाप्त करें।"
+          "सिक्योरिटी की नौकरी का इंटरव्यू केवल आत्मविश्वास की परीक्षा नहीं है। नियोक्ता यह जानना चाहता है कि आप निर्देशों का पालन कर सकते हैं या नहीं, सतर्क रहते हैं या नहीं, सम्मानपूर्वक संवाद करते हैं या नहीं और सामान्य ड्यूटी तथा आपात स्थिति में जिम्मेदारी से काम करते हैं या नहीं। अपने वास्तविक उदाहरणों से ये गुण दिखाने की तैयारी करें।",
+          "नौकरी का विज्ञापन या संदेश ध्यान से पढ़ें। पद का नाम, कार्यस्थल, शिफ्ट का समय, आवश्यक अनुभव, पात्रता, बताई गई वेतन-सीमा और मांगे गए दस्तावेज़ नोट करें। कोई बात स्पष्ट न हो तो यात्रा करने से पहले भर्ती करने वाले व्यक्ति से विनम्रता से पूछें। यह न मानें कि हर सिक्योरिटी पोस्ट की जिम्मेदारियां एक जैसी होती हैं।",
+          "नियोक्ता और कार्यस्थल के बारे में बुनियादी जानकारी जुटाएं। अस्पताल, आवासीय सोसायटी, कार्यालय, फैक्टरी, मॉल और गोदाम के जोखिम तथा प्रक्रियाएं अलग-अलग होती हैं। कंपनी का नाम, साइट का प्रकार और रिक्ति में बताई गई मुख्य जिम्मेदारियां समझें। ऐसी अंदरूनी प्रक्रिया जानने का दावा न करें जिसके बारे में आपको जानकारी नहीं दी गई है।",
+          "लगभग 45 से 60 सेकंड का छोटा परिचय तैयार करें। इसमें अपना नाम, संबंधित कार्य-अनुभव, पहले काम किए गए स्थलों के प्रकार, नौकरी से जुड़ी दो या तीन खूबियां और जिस पद के लिए आवेदन कर रहे हैं उसका उल्लेख करें। जानकारी सही और सरल रखें।",
+          "अपनी पिछली ड्यूटी की जिम्मेदारियों को दोहराकर समझें ताकि आप उन्हें ठीक से बता सकें। गेट पर प्रवेश नियंत्रण, विजिटर एंट्री, वाहन जांच, पेट्रोलिंग, CCTV पर नजर, रिपोर्टिंग, फायर अलार्म पर प्रतिक्रिया, आपातकालीन सूचना या शिफ्ट हैंडओवर का उल्लेख तभी करें जब आपने वास्तव में वह काम किया हो या उसका प्रशिक्षण लिया हो।",
+          "अपने अनुभव से दो वास्तविक उदाहरण तैयार रखें। एक उदाहरण में बताएं कि आपने किसी असामान्य स्थिति को कैसे देखा और रिपोर्ट किया। दूसरे में बताएं कि आपने किसी विजिटर या मतभेद को शांतिपूर्वक कैसे संभाला। क्या हुआ, आपने अपने अधिकार की सीमा में क्या कदम उठाया, किसे सूचना दी और परिणाम क्या रहा—यह स्पष्ट करें। बढ़ा-चढ़ाकर न बताएं और गोपनीय जानकारी साझा न करें।",
+          "सिक्योरिटी गार्ड के रूप में अपनी सीमाएं समझें। आपकी भूमिका निरीक्षण करना, अनधिकृत प्रवेश रोकना, संवाद करना, रिपोर्ट देना और साइट की प्रक्रिया का पालन करना है। आपसे पुलिस अधिकारी, डॉक्टर, इलेक्ट्रीशियन या फायरफाइटर की तरह काम करने की अपेक्षा नहीं है। आपात स्थिति में अलार्म दें, आपात योजना का पालन करें, जीवन की सुरक्षा को प्राथमिकता दें और अधिकृत सहायता टीम को बुलाएं।",
+          "दस्तावेज़ साफ-सुथरी फाइल में रखें। नियोक्ता ने जो दस्तावेज़ मांगे हैं, वही साथ ले जाएं। सामान्य तौर पर अपडेटेड रिज्यूमे, पहचान और पते का प्रमाण, शिक्षा या प्रशिक्षण प्रमाणपत्र, अनुभव या रिलीविंग लेटर, पासपोर्ट आकार के फोटो और जहां लागू हो पुलिस वेरिफिकेशन दस्तावेज़ मांगे जा सकते हैं। आवश्यकताएं नियोक्ता और राज्य के अनुसार बदल सकती हैं।",
+          "रिज्यूमे की जानकारी आपके दस्तावेज़ों और मौखिक जवाबों से मेल खानी चाहिए। नौकरी की तारीखें, बीच का अंतर, पुराने साइट के नाम, काम की जिम्मेदारियां और नौकरी छोड़ने का कारण समझाने के लिए तैयार रहें। कोई सही तारीख याद न हो तो अनुमान लगाकर गलत जानकारी देने के बजाय स्पष्ट कहें।",
+          "यात्रा की योजना पहले बना लें। इंटरव्यू का पता, रिपोर्टिंग समय, संपर्क व्यक्ति का नाम और चालू फोन नंबर पक्का करें। रास्ता जांचें और ट्रैफिक, सार्वजनिक परिवहन की देरी या प्रवेश द्वार की सुरक्षा जांच के लिए अतिरिक्त समय रखें। लगभग 10 से 15 मिनट पहले पहुंचने का लक्ष्य रखें; इतना पहले नहीं कि कार्यस्थल का काम बाधित हो।",
+          "इंटरव्यू के लिए साफ, सुथरे और आरामदायक कपड़े पहनें। जूते साफ रखें, बाल और नाखून व्यवस्थित हों तथा व्यक्तिगत स्वच्छता का ध्यान रखें। पेशेवर दिखने के लिए महंगे कपड़े जरूरी नहीं हैं; साफ-सफाई और सम्मानजनक व्यवहार फैशन से अधिक महत्वपूर्ण हैं।",
+          "कार्यस्थल में प्रवेश करने से पहले फोन चार्ज रखें और साइलेंट कर दें। रिसेप्शन या सुरक्षा कर्मचारी का विनम्रता से अभिवादन करें, अपना नाम और इंटरव्यू का उद्देश्य बताएं तथा प्रवेश संबंधी निर्देशों का पालन करें। प्रतिबंधित क्षेत्र में न जाएं, परिसर की फोटो न लें और कर्मचारियों से गोपनीय साइट जानकारी न पूछें।",
+          "हर सवाल पूरा सुनें। समझ न आए तो विनम्रता से दोबारा पूछने या स्पष्ट करने का अनुरोध करें। सवाल का सीधा जवाब दें, सरल भाषा बोलें और बहस करने, पुराने नियोक्ता को दोष देने या असंबंधित लंबी कहानी सुनाने से बचें। जवाब सोचने के लिए कुछ पल रुकना बिल्कुल ठीक है।",
+          "नौकरी से जुड़े उचित सवाल पहले से तैयार करें: ड्यूटी का स्थान, शिफ्ट का समय, साप्ताहिक छुट्टी, रिपोर्टिंग सुपरवाइजर, यूनिफॉर्म, प्रशिक्षण, वेतन भुगतान की तारीख और आवश्यक दस्तावेज़ या जांच। सम्मानपूर्वक पूछें और ऑफर स्वीकार करने से पहले जरूरी शर्तें स्पष्ट करें। किसी अनधिकृत भर्ती शुल्क का भुगतान न करें और नियोक्ता को अपने मूल दस्तावेज़ अपने पास रखने के लिए न दें।",
+          "इंटरव्यू से पहले अपना परिचय और उदाहरण दो-तीन बार बोलकर अभ्यास करें। किसी भरोसेमंद व्यक्ति से सुनने को कहें या आईने के सामने अभ्यास करें। स्पष्ट बोलने, स्वाभाविक मुद्रा रखने और ईमानदार जवाब देने पर ध्यान दें। आत्मविश्वास तैयारी से आता है, रटे हुए या झूठे दावों से नहीं।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Structure: who you are, experience, why suitable.",
-          "Keep it between 45 and 60 seconds.",
-          "Stay positive and honest."
+          "Read the vacancy and understand the exact role, site and shift.",
+          "Research the employer and the type of workplace.",
+          "Prepare a truthful 45–60 second self-introduction.",
+          "Use real examples of observation, reporting and calm communication.",
+          "Carry only the requested documents in an organised folder.",
+          "Make your resume, documents and spoken answers consistent.",
+          "Arrive about 10–15 minutes early and follow entry instructions.",
+          "Ask clearly about shifts, salary, training, uniform and reporting."
         ],
         "hi": [
-          "ढाँचा: आप कौन हैं, अनुभव, उपयुक्तता।",
-          "उत्तर 45 से 60 सेकंड का रखें।",
-          "सकारात्मक और ईमानदार रहें।"
+          "विज्ञापन पढ़ें और पद, साइट तथा शिफ्ट को ठीक से समझें।",
+          "नियोक्ता और कार्यस्थल के प्रकार की जानकारी लें।",
+          "45–60 सेकंड का सच्चा परिचय तैयार करें।",
+          "निरीक्षण, रिपोर्टिंग और शांत संवाद के वास्तविक उदाहरण दें।",
+          "मांगे गए दस्तावेज़ व्यवस्थित फाइल में रखें।",
+          "रिज्यूमे, दस्तावेज़ और मौखिक जवाबों में एकरूपता रखें।",
+          "10–15 मिनट पहले पहुंचें और प्रवेश निर्देशों का पालन करें।",
+          "शिफ्ट, वेतन, प्रशिक्षण, यूनिफॉर्म और रिपोर्टिंग के बारे में पूछें।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "A sample answer",
-          "hi": "एक नमूना उत्तर"
+          "en": "A prepared candidate at the interview",
+          "hi": "इंटरव्यू में तैयार उम्मीदवार"
         },
         "text": {
-          "en": "\"My name is Ramesh Kumar. I have three years of experience as a guard in a residential society, where I handled gate duty and night patrols. I am disciplined, punctual and alert, and I would like to grow into a supervisor role with your company.\"",
-          "hi": "\"मेरा नाम रमेश कुमार है। मुझे एक आवासीय सोसायटी में गार्ड के रूप में तीन साल का अनुभव है, जहाँ मैंने गेट ड्यूटी और रात की गश्त संभाली। मैं अनुशासित, समय का पाबंद और सतर्क हूँ, और आपकी कंपनी में आगे चलकर सुपरवाइज़र बनना चाहता हूँ।\""
+          "en": "A candidate is applying for a hospital security post. Before the interview, he reads the vacancy, checks the hospital address, prepares his resume and requested certificates, and practises a short introduction. When asked about an emergency, he explains that he would raise the alarm, inform the control room and follow the hospital emergency procedure rather than attempting a task beyond his training. He asks about shift timings, reporting arrangements and training. His answers are clear, realistic and honest.",
+          "hi": "एक उम्मीदवार अस्पताल में सिक्योरिटी की नौकरी के लिए आवेदन करता है। इंटरव्यू से पहले वह नौकरी का विज्ञापन पढ़ता है, अस्पताल का पता जांचता है, रिज्यूमे और मांगे गए प्रमाणपत्र तैयार करता है तथा अपना छोटा परिचय बोलकर अभ्यास करता है। आपात स्थिति के बारे में पूछे जाने पर वह बताता है कि वह अलार्म देगा, कंट्रोल रूम को सूचना देगा और अपनी ट्रेनिंग से बाहर का काम करने के बजाय अस्पताल की आपात प्रक्रिया का पालन करेगा। वह शिफ्ट, रिपोर्टिंग व्यवस्था और प्रशिक्षण के बारे में भी पूछता है। उसके जवाब स्पष्ट, व्यावहारिक और ईमानदार हैं।"
         }
       },
       "summary": {
-        "en": "A short, clear and honest introduction creates a strong first impression.",
-        "hi": "छोटा, स्पष्ट और ईमानदार परिचय पहली छाप मज़बूत बनाता है।"
+        "en": "Strong interview performance begins before you enter the interview room: understand the role, prepare truthful examples and documents, plan your arrival and communicate respectfully.",
+        "hi": "अच्छा इंटरव्यू इंटरव्यू कक्ष में पहुंचने से पहले शुरू होता है: पद को समझें, सच्चे उदाहरण और दस्तावेज़ तैयार करें, समय पर पहुंचने की योजना बनाएं और सम्मानपूर्वक संवाद करें।"
       }
     },
     {
