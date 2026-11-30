@@ -726,46 +726,82 @@
     {
       "id": "ip-l2",
       "courseId": "interview-prep-001",
-      "durationMinutes": 8,
+      "durationMinutes": 22,
       "title": {
-        "en": "Grooming, Punctuality and Body Language",
-        "hi": "पहनावा, समय की पाबंदी और हाव-भाव"
+        "en": "Common Interview Questions and Best Answers",
+        "hi": "सामान्य इंटरव्यू प्रश्न और उनके बेहतर उत्तर"
       },
       "body": {
         "en": [
-          "Arrive 15 minutes early in clean, ironed clothes with polished shoes. Carry your documents in a neat folder. Punctuality itself shows that you can be trusted with duty timings.",
-          "Greet with a smile, sit upright and keep your hands relaxed. Do not check your phone. Listen fully before answering and say thank you at the end."
+          "Security job interviews usually test more than physical fitness or previous experience. An interviewer wants to know whether you are alert, dependable, disciplined, polite and able to follow site instructions. Your answers should show safe judgement and a service-minded attitude.",
+          "Question: Tell me about yourself. A useful answer is: “My name is ____. I have experience in ____ / I am beginning my career in security. I am punctual, observant and comfortable following instructions. I understand that a security guard must protect people and property, report concerns and treat visitors respectfully.” Fill the blanks truthfully.",
+          "Question: Why do you want to work as a security guard? You may say: “I am interested in responsible work where discipline, alertness and public interaction matter. I want to contribute to a safe environment, learn the site's procedures and perform my duties reliably.” Avoid saying that you only want an easy job.",
+          "Question: What are the main duties of a security guard? Explain that duties depend on the site and post orders. Common duties include access control, visitor verification, patrolling, observing hazards, protecting property, guiding people, maintaining registers and reporting incidents to the supervisor.",
+          "Question: What would you do if an unknown person asks to enter? A strong answer is: “I would greet the person, ask the purpose of the visit, follow the site's visitor-verification process, contact the concerned employee or control room and allow entry only after the required approval. I would remain polite and would not bypass the procedure.”",
+          "Question: What would you do if a visitor becomes angry? Say that you would remain calm, listen without arguing, explain the entry rule politely and seek help from the supervisor if the situation escalates. Maintain a safe distance and never threaten, insult or use force merely because someone is upset.",
+          "Question: What would you do if you notice smoke or fire? Explain the site's emergency procedure: raise the alarm, inform the control room and supervisor, call the designated emergency service as instructed, guide people towards a safe exit and use an extinguisher only if trained, the fire is small and an escape route remains clear. Never delay evacuation to fight a fire.",
+          "Question: What would you do if you found an unattended bag or suspicious object? Do not touch, open or move it. Keep people away without creating panic, inform the control room and supervisor immediately, and follow the site's suspicious-object procedure. Leave assessment to authorised responders.",
+          "Question: What would you do if you saw a colleague sleeping or leaving the post? Explain that you would first protect the post and ensure coverage, then report the matter through the proper supervisory channel. Do not abandon your own post, start a public argument or falsify the duty register.",
+          "Question: Can you work night shifts, weekends or rotating shifts? Answer honestly based on your actual availability. If you can work them, say so clearly. If you have a genuine limitation, explain it respectfully rather than promising availability you cannot maintain.",
+          "Question: How do you handle confidential information? Say that you do not share visitor details, resident information, access codes, CCTV observations or internal incidents with unauthorised people. You follow company policy and report any suspected information leak to the supervisor.",
+          "Question: What are your strengths and weaknesses? Choose job-related strengths you can demonstrate, such as punctuality, patience, observation or clear communication. For a weakness, name a real but manageable area and explain what you are doing to improve it. Do not claim to have no weaknesses.",
+          "Question: Why should we hire you? Connect your answer to the job: “I understand the importance of alertness, discipline, respectful communication and following post orders. I will report accurately, attend duty on time and ask for guidance whenever a situation is beyond my authority.” Do not make unrealistic promises.",
+          "If you have no previous security experience, do not invent a site, employer or incident. Explain transferable experience such as customer service, teamwork, punctual attendance or handling responsibility. Then state that you are ready to complete the required training and learn the employer's procedures.",
+          "Keep every answer brief, direct and relevant. Listen to the complete question, pause briefly, answer in your own words and give a real example when possible. If you do not know a technical answer, say that you would follow training and site procedure and contact the supervisor rather than guessing."
         ],
         "hi": [
-          "साफ़, इस्त्री किए कपड़ों और पॉलिश किए जूतों में 15 मिनट पहले पहुँचें। अपने दस्तावेज़ साफ़ फ़ाइल में रखें। समय की पाबंदी ही दिखाती है कि ड्यूटी के समय में आप पर भरोसा किया जा सकता है।",
-          "मुस्कुराकर अभिवादन करें, सीधे बैठें और हाथ सहज रखें। फ़ोन न देखें। जवाब देने से पहले पूरी बात सुनें और अंत में धन्यवाद कहें।"
+          "सिक्योरिटी की नौकरी के इंटरव्यू में केवल शारीरिक क्षमता या पुराने अनुभव की जांच नहीं होती। इंटरव्यू लेने वाला यह समझना चाहता है कि आप सतर्क, भरोसेमंद, अनुशासित, विनम्र और साइट के निर्देशों का पालन करने वाले हैं या नहीं। आपके जवाबों में सुरक्षित निर्णय और सेवा-भाव दिखाई देना चाहिए।",
+          "प्रश्न: अपने बारे में बताइए। एक उपयोगी उत्तर है: “मेरा नाम ____ है। मुझे ____ का अनुभव है / मैं सिक्योरिटी क्षेत्र में अपना करियर शुरू कर रहा हूँ। मैं समय का पाबंद, सतर्क और निर्देशों का पालन करने वाला व्यक्ति हूँ। मैं समझता हूँ कि गार्ड का काम लोगों और संपत्ति की सुरक्षा करना, जोखिम की सूचना देना और आगंतुकों से सम्मानपूर्वक व्यवहार करना है।” खाली जगह में सही जानकारी भरें।",
+          "प्रश्न: आप सिक्योरिटी गार्ड की नौकरी क्यों करना चाहते हैं? आप कह सकते हैं: “मुझे ऐसा जिम्मेदारी वाला काम पसंद है जिसमें अनुशासन, सतर्कता और लोगों से अच्छा व्यवहार जरूरी हो। मैं सुरक्षित वातावरण बनाने में योगदान देना, साइट की प्रक्रिया सीखना और भरोसेमंद तरीके से ड्यूटी करना चाहता हूँ।” यह न कहें कि आपको केवल आसान नौकरी चाहिए।",
+          "प्रश्न: सिक्योरिटी गार्ड के मुख्य काम क्या हैं? बताएं कि काम साइट और पोस्ट ऑर्डर के अनुसार बदलते हैं। आम जिम्मेदारियों में प्रवेश नियंत्रण, आगंतुकों की जांच, गश्त, जोखिम पर नजर, संपत्ति की सुरक्षा, लोगों को सही दिशा बताना, रजिस्टर भरना और घटनाओं की सूचना देना शामिल है।",
+          "प्रश्न: कोई अनजान व्यक्ति अंदर आने की मांग करे तो आप क्या करेंगे? अच्छा उत्तर है: “मैं व्यक्ति का अभिवादन करूँगा, आने का कारण पूछूँगा, साइट की आगंतुक-जांच प्रक्रिया अपनाऊँगा, संबंधित कर्मचारी या कंट्रोल रूम से संपर्क करूँगा और जरूरी अनुमति मिलने पर ही प्रवेश दूँगा। मैं विनम्र रहूँगा और प्रक्रिया को दरकिनार नहीं करूँगा।”",
+          "प्रश्न: कोई आगंतुक गुस्सा हो जाए तो आप क्या करेंगे? बताएं कि आप शांत रहेंगे, बिना बहस किए उसकी बात सुनेंगे, प्रवेश का नियम विनम्रता से समझाएंगे और स्थिति बिगड़ने पर सुपरवाइजर की मदद लेंगे। सुरक्षित दूरी रखें। केवल किसी के नाराज होने पर उसे धमकाएं, अपमानित करें या बल प्रयोग न करें।",
+          "प्रश्न: धुआँ या आग दिखाई दे तो आप क्या करेंगे? साइट की आपातकालीन प्रक्रिया समझाएं: अलार्म बजाएं, कंट्रोल रूम और सुपरवाइजर को सूचना दें, निर्देशानुसार निर्धारित आपातकालीन सेवा को कॉल करें, लोगों को सुरक्षित निकास की ओर ले जाएं और अग्निशामक का उपयोग तभी करें जब आप प्रशिक्षित हों, आग छोटी हो और बाहर निकलने का रास्ता खुला हो। आग बुझाने के प्रयास में निकासी में देर न करें।",
+          "प्रश्न: बिना देखरेख वाला बैग या संदिग्ध वस्तु मिले तो क्या करेंगे? उसे छुएं, खोलें या हटाएं नहीं। घबराहट फैलाए बिना लोगों को दूर रखें, तुरंत कंट्रोल रूम और सुपरवाइजर को बताएं और साइट की संदिग्ध वस्तु संबंधी प्रक्रिया अपनाएं। जांच अधिकृत कर्मचारियों पर छोड़ें।",
+          "प्रश्न: आपका सहकर्मी सोता हुआ मिले या पोस्ट छोड़ दे तो क्या करेंगे? बताएं कि आप पहले पोस्ट की सुरक्षा और आवश्यक कवरेज सुनिश्चित करेंगे, फिर उचित सुपरवाइजरी माध्यम से सूचना देंगे। अपनी पोस्ट न छोड़ें, सबके सामने झगड़ा न करें और ड्यूटी रजिस्टर में गलत जानकारी न लिखें।",
+          "प्रश्न: क्या आप रात की शिफ्ट, सप्ताहांत या बदलती शिफ्ट में काम कर सकते हैं? अपनी वास्तविक उपलब्धता के अनुसार ईमानदारी से जवाब दें। कर सकते हैं तो स्पष्ट कहें। कोई वास्तविक सीमा है तो सम्मानपूर्वक बताएं; ऐसी उपलब्धता का वादा न करें जिसे निभा न सकें।",
+          "प्रश्न: गोपनीय जानकारी को कैसे संभालेंगे? कहें कि आप आगंतुकों का विवरण, निवासियों की जानकारी, प्रवेश कोड, CCTV में देखी गई बातें या अंदरूनी घटनाओं की जानकारी अनधिकृत लोगों को नहीं देंगे। कंपनी की नीति का पालन करेंगे और जानकारी लीक होने की आशंका सुपरवाइजर को बताएंगे।",
+          "प्रश्न: आपकी खूबियां और कमजोरियां क्या हैं? ऐसी खूबियां चुनें जिन्हें आप साबित कर सकें, जैसे समय की पाबंदी, धैर्य, निरीक्षण क्षमता या स्पष्ट बातचीत। कमजोरी के लिए कोई वास्तविक लेकिन सुधारी जा सकने वाली बात बताएं और समझाएं कि आप उसे बेहतर करने के लिए क्या कर रहे हैं। यह दावा न करें कि आपमें कोई कमजोरी नहीं है।",
+          "प्रश्न: हम आपको नौकरी पर क्यों रखें? जवाब को नौकरी से जोड़ें: “मैं सतर्कता, अनुशासन, सम्मानपूर्वक बातचीत और पोस्ट ऑर्डर का महत्व समझता हूँ। मैं समय पर ड्यूटी करूंगा, सही रिपोर्ट दूंगा और जो स्थिति मेरे अधिकार से बाहर होगी उसमें मार्गदर्शन लेकर काम करूंगा।” अवास्तविक वादे न करें।",
+          "यदि आपको पहले सिक्योरिटी का अनुभव नहीं है, तो किसी साइट, कंपनी या घटना का झूठा अनुभव न बताएं। ग्राहक सेवा, टीमवर्क, नियमित उपस्थिति या जिम्मेदारी निभाने जैसे दूसरे अनुभव बताएं। फिर कहें कि आप जरूरी प्रशिक्षण लेकर नियोक्ता की प्रक्रिया सीखने के लिए तैयार हैं।",
+          "हर जवाब छोटा, सीधा और सवाल से जुड़ा रखें। पूरा सवाल सुनें, एक पल सोचें, अपने शब्दों में जवाब दें और संभव हो तो वास्तविक उदाहरण दें। तकनीकी जवाब नहीं पता हो तो अनुमान लगाने के बजाय कहें कि आप प्रशिक्षण और साइट की प्रक्रिया का पालन करेंगे तथा सुपरवाइजर से संपर्क करेंगे।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Reach 15 minutes early.",
-          "Neat uniform-style clothing and a document folder.",
-          "Smile, sit upright and listen carefully."
+          "Be honest; never invent experience, employers or certificates.",
+          "Keep answers short, clear and related to the security role.",
+          "Explain access control and visitor verification step by step.",
+          "Stay calm with angry visitors and escalate when needed.",
+          "For fire, raise the alarm and prioritise safe evacuation.",
+          "Never touch a suspicious unattended object.",
+          "Protect confidential information and follow post orders.",
+          "If unsure, do not guess; follow procedure and contact the supervisor."
         ],
         "hi": [
-          "15 मिनट पहले पहुँचें।",
-          "साफ़ वर्दी जैसा पहनावा और दस्तावेज़ों की फ़ाइल।",
-          "मुस्कुराएं, सीधे बैठें और ध्यान से सुनें।"
+          "ईमानदार रहें; अनुभव, कंपनी या प्रमाणपत्र के बारे में झूठ न बोलें।",
+          "जवाब छोटे, स्पष्ट और सिक्योरिटी की नौकरी से जुड़े रखें।",
+          "प्रवेश नियंत्रण और आगंतुक जांच की प्रक्रिया समझाएं।",
+          "गुस्से वाले आगंतुक के सामने शांत रहें और जरूरत पर सूचना दें।",
+          "आग लगने पर अलार्म दें और सुरक्षित निकासी को प्राथमिकता दें।",
+          "संदिग्ध लावारिस वस्तु को कभी न छुएं।",
+          "गोपनीय जानकारी सुरक्षित रखें और पोस्ट ऑर्डर मानें।",
+          "उत्तर न पता हो तो अनुमान न लगाएं; प्रक्रिया अपनाएं और सुपरवाइजर को बताएं।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "Two candidates, one result",
-          "hi": "दो उम्मीदवार, एक नतीजा"
+          "en": "The visitor who refuses verification",
+          "hi": "जांच से इनकार करने वाला आगंतुक"
         },
         "text": {
-          "en": "Two candidates have the same experience. One arrives late in crumpled clothes and keeps looking at his phone. The other arrives early, neat and attentive. The interviewer selects the second candidate.",
-          "hi": "दो उम्मीदवारों का अनुभव एक जैसा है। एक देर से, सिलवटों वाले कपड़ों में आता है और बार-बार फ़ोन देखता है। दूसरा समय से पहले, साफ़-सुथरा और ध्यान देने वाला है। इंटरव्यू लेने वाला दूसरे उम्मीदवार को चुनता है।"
+          "en": "During an interview, the recruiter asks what you would do if a visitor says, “I am in a hurry; let me enter without calling anyone.” A weak answer is, “I will let him in to avoid an argument.” A professional answer is, “I will remain polite, explain that verification is compulsory, contact the concerned person or control room and follow the site's approval process. I will not bypass access rules, and I will call my supervisor if the visitor becomes aggressive.” This answer shows courtesy, procedure and sound judgement.",
+          "hi": "इंटरव्यू में भर्ती अधिकारी पूछता है कि यदि कोई आगंतुक कहे, “मुझे जल्दी है; बिना किसी को फोन किए अंदर जाने दो,” तो आप क्या करेंगे? कमजोर जवाब होगा, “बहस से बचने के लिए मैं उसे अंदर जाने दूंगा।” पेशेवर जवाब है, “मैं विनम्र रहूंगा, समझाऊंगा कि जांच जरूरी है, संबंधित व्यक्ति या कंट्रोल रूम से संपर्क करूंगा और साइट की अनुमति प्रक्रिया का पालन करूंगा। मैं प्रवेश नियम नहीं तोड़ूंगा और आगंतुक आक्रामक हो तो सुपरवाइजर को बुलाऊंगा।” इस जवाब से विनम्रता, प्रक्रिया और सही निर्णय क्षमता दिखाई देती है।"
         }
       },
       "summary": {
-        "en": "Before you speak, your appearance and manner have already spoken for you.",
-        "hi": "आपके बोलने से पहले ही आपका पहनावा और व्यवहार बहुत कुछ कह देता है।"
+        "en": "Strong interview answers are honest, concise and safety-focused. Show that you can follow procedures, communicate respectfully, observe carefully and escalate matters beyond your authority.",
+        "hi": "अच्छे इंटरव्यू जवाब ईमानदार, संक्षिप्त और सुरक्षा पर केंद्रित होते हैं। दिखाएं कि आप प्रक्रिया का पालन, सम्मानपूर्वक बातचीत, सावधानीपूर्वक निरीक्षण और अपने अधिकार से बाहर के मामलों को सही अधिकारी तक पहुंचाना जानते हैं।"
       }
     },
     {
