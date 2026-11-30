@@ -4,7 +4,7 @@
       "id": "fire-safety-001",
       "category": "fire-safety",
       "level": "beginner",
-      "durationMinutes": 107,
+      "durationMinutes": 127,
       "featured": true,
       "icon": "flame",
       "gradient": [
@@ -41,7 +41,8 @@
           "lessons": [
             "fs-l3",
             "fs-l4",
-            "fs-l5"
+            "fs-l5",
+            "fs-l6"
           ]
         }
       ]
