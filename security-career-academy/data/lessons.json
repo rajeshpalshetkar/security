@@ -1428,6 +1428,89 @@
         "en": "For situational questions, show calm judgement, safe action, clear communication, correct escalation and accurate reporting. A security guard follows procedure and works within authorised limits rather than trying to solve every problem alone.",
         "hi": "परिस्थिति-आधारित प्रश्नों में शांत निर्णय, सुरक्षित कार्रवाई, स्पष्ट बातचीत, सही अधिकारी को सूचना और सटीक रिपोर्टिंग दिखाएं। सिक्योरिटी गार्ड हर समस्या अकेले हल करने की कोशिश नहीं करता, बल्कि प्रक्रिया और अपने अधिकृत अधिकारों के भीतर काम करता है।"
       }
+    },
+    {
+      "id": "ip-l4",
+      "courseId": "interview-prep-001",
+      "durationMinutes": 22,
+      "title": {
+        "en": "Resume, Documents and Police Verification",
+        "hi": "रिज्यूमे, जरूरी दस्तावेज़ और पुलिस वेरिफिकेशन"
+      },
+      "body": {
+        "en": [
+          "A security job application is stronger when your resume is clear, accurate and easy to verify. Employers may receive many applications, so present your name, contact details, education, work history, skills and relevant training in a simple, organised format. Do not decorate the resume so heavily that important information becomes difficult to find.",
+          "Write your full name exactly as it appears on your identity documents. Use a phone number and email address that you check regularly. Make sure the contact details are correct and that your voicemail, if used, has a professional greeting. Do not include another person's number without permission.",
+          "Mention your current address and, if requested, your permanent address. Keep the information consistent with the documents you submit. If you have recently moved, explain the difference honestly and provide supporting address proof as required by the employer. Never create a false address to appear closer to the worksite.",
+          "List your education and relevant training accurately. Include the institution, qualification and year where applicable. Mention security training, fire safety, first aid, customer service, computer skills or language ability only if you have actually completed the training or can genuinely demonstrate the skill.",
+          "For each previous job, write the employer or agency name, site or assignment where appropriate, designation, employment period and main responsibilities. Use clear dates and avoid unexplained gaps where possible. If you worked through a contractor, state the contractor's name correctly rather than presenting the client organisation as your direct employer.",
+          "If you are a fresher, prepare a one-page resume focused on education, practical skills, punctuality, communication, physical readiness where relevant and willingness to learn. Do not invent previous security experience, client names, certificates or references. Honesty protects your credibility during verification.",
+          "Keep a document folder ready. Depending on the employer's requirements, this may include identity proof, address proof, recent photographs, education certificates, experience or relieving letters, training certificates, bank details for salary processing and any forms supplied by the employer. The exact list varies; ask for the official checklist before submitting documents.",
+          "Carry original documents for inspection when requested, but normally submit photocopies or secure digital copies as instructed. Do not leave original certificates with an unknown person or without a written acknowledgement. If an employer needs to retain an original for a specific lawful process, ask for the reason, receipt and return date, and verify the request with the authorised HR contact.",
+          "Check every copy before submission. Make sure the name, date of birth and address are readable and match the information on your application. Do not alter a document, edit a photograph of a certificate, hide a relevant mismatch or create a fake experience letter. If a genuine spelling or address difference exists, disclose it and ask HR how it should be documented.",
+          "Police verification is a background-check process that may be required for a security role, site access or employer policy. The process and responsible authority can differ by state, district, employer and type of assignment. Follow the current instructions given by the employer and the relevant police authority; do not assume one procedure applies everywhere.",
+          "The employer may ask you to complete a verification form and provide identity, address and other details. Fill every field truthfully and carefully. Provide only the information and documents requested through an authorised channel. If you do not understand a field, ask the HR representative or verification contact instead of guessing.",
+          "Address verification may involve confirming where you currently live and whether the details in the application are accurate. Keep your phone reachable, respond to legitimate verification calls and follow official instructions if an officer or authorised representative needs to contact you. Do not pay an unofficial agent who promises to guarantee a favourable result.",
+          "Disclose previous employment and any information specifically requested in the verification form. If you have a past legal matter or a record that the form asks about, answer accurately and seek clarification from the authorised HR or legal contact if you are unsure how to describe it. Never submit a false declaration or conceal information that is specifically required.",
+          "Protect your personal information. Share identity numbers, bank details and document scans only with the verified employer or authorised verification provider using the stated secure method. Avoid sending sensitive documents to unknown WhatsApp numbers, public groups or unverified email addresses. Ask how the information will be used and who can access it.",
+          "Before the interview or joining date, arrange your documents in the order on the employer's checklist. Keep a copy of the resume and a list of previous employment dates for reference. If a document is pending, tell HR what is pending, why it is delayed and when you expect to provide it. A clear explanation is better than a false claim that everything is ready.",
+          "A professional candidate understands that verification is not a formality to bypass. It helps the employer assess suitability and maintain site security. Submit truthful information, cooperate respectfully, keep records of what you submit and contact the official HR representative if you receive conflicting or suspicious instructions."
+        ],
+        "hi": [
+          "सिक्योरिटी की नौकरी के लिए आवेदन तब बेहतर होता है जब आपका रिज्यूमे साफ, सही और जांचने में आसान हो। नियोक्ता को कई आवेदन मिल सकते हैं, इसलिए अपना नाम, संपर्क विवरण, शिक्षा, काम का अनुभव, कौशल और संबंधित प्रशिक्षण सरल तथा व्यवस्थित तरीके से लिखें। रिज्यूमे को इतना सजावटी न बनाएं कि जरूरी जानकारी ढूंढना मुश्किल हो जाए।",
+          "अपना पूरा नाम ठीक उसी तरह लिखें जैसा पहचान दस्तावेजों में है। ऐसा फोन नंबर और ईमेल दें जिसे आप नियमित रूप से देखते हों। संपर्क विवरण सही रखें और यदि वॉइसमेल इस्तेमाल करते हैं तो उसमें पेशेवर संदेश रखें। बिना अनुमति किसी दूसरे व्यक्ति का नंबर न दें।",
+          "वर्तमान पता और जरूरत होने पर स्थायी पता लिखें। जानकारी आपके दिए जाने वाले दस्तावेजों से मेल खानी चाहिए। यदि आप हाल ही में स्थान बदलकर आए हैं, तो अंतर ईमानदारी से समझाएं और नियोक्ता के अनुसार पता प्रमाण दें। कार्यस्थल के पास दिखने के लिए झूठा पता न लिखें।",
+          "अपनी शिक्षा और संबंधित प्रशिक्षण सही तरीके से लिखें। जहां जरूरी हो वहां संस्थान, योग्यता और वर्ष बताएं। सिक्योरिटी ट्रेनिंग, फायर सेफ्टी, फर्स्ट एड, ग्राहक सेवा, कंप्यूटर या भाषा कौशल का उल्लेख तभी करें जब आपने प्रशिक्षण पूरा किया हो या उस कौशल को वास्तव में दिखा सकते हों।",
+          "हर पिछली नौकरी के लिए नियोक्ता या एजेंसी का नाम, जरूरत के अनुसार साइट या असाइनमेंट, पद, काम की अवधि और मुख्य जिम्मेदारियां लिखें। तारीखें स्पष्ट रखें और संभव हो तो काम के बीच के अंतर का कारण बताएं। यदि आप ठेकेदार के माध्यम से काम करते थे, तो ठेकेदार का सही नाम लिखें; क्लाइंट संस्था को अपना सीधा नियोक्ता न बताएं।",
+          "यदि आप नए उम्मीदवार हैं, तो एक पेज का रिज्यूमे बनाएं जिसमें शिक्षा, व्यावहारिक कौशल, समय की पाबंदी, बातचीत, जरूरत के अनुसार शारीरिक तैयारी और सीखने की इच्छा शामिल हो। पहले का सिक्योरिटी अनुभव, क्लाइंट का नाम, प्रमाणपत्र या संदर्भ झूठे न लिखें। ईमानदारी से आपकी विश्वसनीयता बनी रहती है।",
+          "दस्तावेजों की एक फाइल तैयार रखें। नियोक्ता की मांग के अनुसार इसमें पहचान प्रमाण, पता प्रमाण, हाल की फोटो, शिक्षा प्रमाणपत्र, अनुभव या रिलीविंग लेटर, प्रशिक्षण प्रमाणपत्र, वेतन के लिए बैंक विवरण और नियोक्ता के दिए हुए फॉर्म शामिल हो सकते हैं। सही सूची अलग-अलग हो सकती है; दस्तावेज देने से पहले आधिकारिक चेकलिस्ट मांगें।",
+          "मांग होने पर मूल दस्तावेज जांच के लिए साथ ले जाएं, लेकिन आम तौर पर निर्देश के अनुसार फोटोकॉपी या सुरक्षित डिजिटल कॉपी दें। मूल प्रमाणपत्र किसी अनजान व्यक्ति के पास या बिना लिखित रसीद के न छोड़ें। यदि किसी खास वैध प्रक्रिया के लिए मूल दस्तावेज रखना जरूरी बताया जाए, तो कारण, रसीद और वापसी की तारीख पूछें तथा अधिकृत HR से पुष्टि करें।",
+          "हर कॉपी जमा करने से पहले जांचें। नाम, जन्मतिथि और पता पढ़ने योग्य हों तथा आवेदन से मेल खाते हों। दस्तावेज में बदलाव न करें, प्रमाणपत्र की फोटो एडिट न करें, वास्तविक अंतर न छिपाएं और फर्जी अनुभव पत्र न बनाएं। यदि वर्तनी या पते में वास्तविक अंतर है, तो बताएं और HR से पूछें कि उसे कैसे दर्ज करना है।",
+          "पुलिस वेरिफिकेशन एक पृष्ठभूमि जांच प्रक्रिया है, जो सिक्योरिटी की नौकरी, साइट प्रवेश या नियोक्ता की नीति के अनुसार जरूरी हो सकती है। प्रक्रिया और जिम्मेदार अधिकारी राज्य, जिला, नियोक्ता और काम के प्रकार के अनुसार अलग हो सकते हैं। नियोक्ता और संबंधित पुलिस प्राधिकरण के वर्तमान निर्देश अपनाएं; यह न मानें कि हर जगह एक ही प्रक्रिया है।",
+          "नियोक्ता आपसे वेरिफिकेशन फॉर्म भरने और पहचान, पता तथा अन्य विवरण देने को कह सकता है। हर जानकारी सही और ध्यान से भरें। केवल अधिकृत माध्यम से मांगी गई जानकारी और दस्तावेज दें। कोई कॉलम समझ न आए तो अनुमान लगाने के बजाय HR प्रतिनिधि या वेरिफिकेशन संपर्क से पूछें।",
+          "पता सत्यापन में यह जांचा जा सकता है कि आप वर्तमान में कहां रहते हैं और आवेदन में दी गई जानकारी सही है या नहीं। अपना फोन चालू और उपलब्ध रखें, वैध सत्यापन कॉल का जवाब दें और अधिकारी या अधिकृत प्रतिनिधि के संपर्क के लिए आधिकारिक निर्देश अपनाएं। अनौपचारिक एजेंट को पैसे न दें जो अनुकूल रिपोर्ट की गारंटी देने का दावा करे।",
+          "पिछली नौकरी और वेरिफिकेशन फॉर्म में विशेष रूप से मांगी गई जानकारी बताएं। यदि कोई पुराना कानूनी मामला या रिकॉर्ड है जिसके बारे में फॉर्म पूछता है, तो सही जवाब दें। उसे कैसे लिखना है यह स्पष्ट न हो तो अधिकृत HR या कानूनी संपर्क से पूछें। झूठा घोषणा-पत्र न दें और मांगी गई जानकारी न छिपाएं।",
+          "अपनी निजी जानकारी सुरक्षित रखें। पहचान संख्या, बैंक विवरण और दस्तावेजों की स्कैन कॉपी केवल सत्यापित नियोक्ता या अधिकृत वेरिफिकेशन सेवा को बताए गए सुरक्षित माध्यम से दें। अनजान WhatsApp नंबर, सार्वजनिक समूह या अप्रमाणित ईमेल पर संवेदनशील दस्तावेज न भेजें। पूछें कि जानकारी का उपयोग कैसे होगा और उसे कौन देख सकता है।",
+          "इंटरव्यू या जॉइनिंग से पहले नियोक्ता की चेकलिस्ट के क्रम में दस्तावेज व्यवस्थित करें। रिज्यूमे की एक कॉपी और पिछली नौकरियों की तारीखों की सूची साथ रखें। कोई दस्तावेज लंबित हो तो HR को बताएं कि कौन-सा दस्तावेज बाकी है, देरी का कारण क्या है और कब तक मिल सकता है। सब तैयार होने का झूठा दावा करने से स्पष्ट जानकारी देना बेहतर है।",
+          "पेशेवर उम्मीदवार समझता है कि वेरिफिकेशन ऐसी औपचारिकता नहीं है जिसे दरकिनार किया जाए। इससे नियोक्ता उपयुक्तता समझता है और साइट की सुरक्षा बनाए रखने में मदद मिलती है। सही जानकारी दें, सम्मानपूर्वक सहयोग करें, जमा किए गए दस्तावेजों का रिकॉर्ड रखें और विरोधाभासी या संदिग्ध निर्देश मिलने पर आधिकारिक HR से संपर्क करें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Keep your resume clear, accurate and up to date.",
+          "Use the same name and truthful address details as your documents.",
+          "Describe previous employers, roles and dates honestly.",
+          "Prepare documents only according to the employer's official checklist.",
+          "Show originals for inspection when requested; protect them from unauthorised retention.",
+          "Follow the current police-verification instructions for your location and employer.",
+          "Share sensitive personal information only through verified, authorised channels.",
+          "Never use fake certificates, false declarations or unofficial agents promising guaranteed clearance."
+        ],
+        "hi": [
+          "रिज्यूमे साफ, सही और अपडेट रखें।",
+          "दस्तावेजों के अनुसार सही नाम और पता लिखें।",
+          "पिछले नियोक्ता, पद और काम की तारीखें ईमानदारी से बताएं।",
+          "नियोक्ता की आधिकारिक चेकलिस्ट के अनुसार ही दस्तावेज तैयार करें।",
+          "मांग पर मूल दस्तावेज दिखाएं; उन्हें अनधिकृत रूप से जमा न छोड़ें।",
+          "अपने स्थान और नियोक्ता के वर्तमान पुलिस वेरिफिकेशन निर्देश अपनाएं।",
+          "संवेदनशील निजी जानकारी केवल सत्यापित और अधिकृत माध्यम से दें।",
+          "फर्जी प्रमाणपत्र, झूठे घोषणा-पत्र या गारंटी देने वाले अनौपचारिक एजेंट से बचें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A mismatch in the address proof",
+          "hi": "पते के प्रमाण में अंतर"
+        },
+        "text": {
+          "en": "A candidate's resume shows his current rented address, while an older identity document shows his permanent village address. The recruiter asks why the addresses differ. A professional answer is: “I currently live at the rented address for work. The other address is my permanent address. I can provide the available supporting documents and complete the employer's verification form accurately.” He does not edit the document or invent a story. He asks HR which current address proof is acceptable under the employer's process.",
+          "hi": "एक उम्मीदवार के रिज्यूमे में काम के लिए उसका वर्तमान किराये का पता लिखा है, जबकि पुराने पहचान दस्तावेज में गांव का स्थायी पता है। भर्ती अधिकारी पूछता है कि दोनों पते अलग क्यों हैं। पेशेवर जवाब है: “मैं काम के कारण अभी किराये के पते पर रहता हूँ। दूसरा मेरा स्थायी पता है। उपलब्ध सहायक दस्तावेज दे सकता हूँ और नियोक्ता का वेरिफिकेशन फॉर्म सही तरीके से भरूंगा।” वह दस्तावेज में बदलाव या झूठी कहानी नहीं बनाता। वह HR से पूछता है कि नियोक्ता की प्रक्रिया में कौन-सा वर्तमान पता प्रमाण स्वीकार होगा।"
+        }
+      },
+      "summary": {
+        "en": "A reliable security candidate presents a truthful resume, prepares the employer's required documents, protects original papers and personal data, and cooperates with the applicable police-verification process. Requirements vary, so follow official instructions and never use false documents or unofficial shortcuts.",
+        "hi": "भरोसेमंद सिक्योरिटी उम्मीदवार सही रिज्यूमे देता है, नियोक्ता के जरूरी दस्तावेज तैयार रखता है, मूल कागजात और निजी जानकारी सुरक्षित रखता है तथा लागू पुलिस वेरिफिकेशन प्रक्रिया में सहयोग करता है। नियम अलग हो सकते हैं, इसलिए आधिकारिक निर्देश अपनाएं और फर्जी दस्तावेज या अनौपचारिक शॉर्टकट न अपनाएं।"
+      }
     }
   ]
 }
