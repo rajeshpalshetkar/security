@@ -971,11 +971,86 @@
     {
       "id": "es-l1",
       "courseId": "english-speaking-001",
-      "durationMinutes": 10,
-      "status": "coming-soon",
+      "durationMinutes": 20,
       "title": {
-        "en": "Greeting Visitors Politely",
-        "hi": "आगंतुकों का विनम्र अभिवादन"
+        "en": "Basic English for Daily Security Duty",
+        "hi": "रोज़ाना सिक्योरिटी ड्यूटी के लिए बुनियादी अंग्रेज़ी"
+      },
+      "body": {
+        "en": [
+          "English is useful in security work because guards often speak with visitors, residents, delivery staff, contractors and senior officers. You do not need difficult vocabulary to communicate well. Short, polite and clear sentences are usually more effective than long sentences that are difficult to remember.",
+          "Begin with a calm greeting. Use 'Good morning', 'Good afternoon' or 'Good evening' according to the time. You can say, 'How may I help you?' or 'Welcome, sir' and 'Welcome, ma'am'. Speak clearly, keep a respectful tone and avoid shouting unless an emergency requires a loud warning.",
+          "Introduce your role when needed. Say, 'I am the security guard at the main gate' or 'I am on duty at the reception desk'. If you do not know the answer, do not guess. Say, 'Please wait a moment. I will check with my supervisor.' This is better than giving incorrect information.",
+          "Use polite words such as 'please', 'thank you', 'excuse me' and 'sorry'. For example: 'Please show your visitor pass', 'Thank you for your cooperation' and 'Excuse me, may I check your ID?' Politeness does not mean weakening security rules; it means applying them respectfully.",
+          "Learn simple instruction words used every day: stop, wait, come, go, show, sign, call, check, park and follow. Use them in complete sentences. Instead of only saying 'Wait', say 'Please wait here for a moment.' Instead of 'Sign', say 'Please sign the visitor register.'",
+          "For visitor entry, practise sentences such as 'May I know your name?', 'Whom would you like to meet?', 'Do you have an appointment?' and 'May I contact the person you are visiting?' Ask one question at a time so the visitor can understand and answer.",
+          "For identity and approval checks, say 'May I see your ID, please?', 'Your entry needs approval' or 'Please wait while I confirm your visit.' Do not promise entry before approval is received. If a visitor refuses a required check, explain the site procedure calmly and contact the supervisor.",
+          "For delivery staff and contractors, use clear phrases: 'Please wait at the delivery area', 'Please show your work order', 'Please contact the department concerned' and 'Entry is allowed after confirmation.' Follow the site's approved process; English phrases do not replace verification or permission.",
+          "Give directions using simple location words: left, right, straight, upstairs, downstairs, near, opposite and beside. Examples: 'Please go straight and turn left', 'The reception is on your right' and 'Please wait near the security desk.' If you are unsure of the route, call someone who can guide the visitor rather than pointing incorrectly.",
+          "Use respectful language when refusing or delaying a request. Say, 'I am sorry, entry is not permitted without approval', 'Please wait while I check' or 'I cannot allow access until the required confirmation is received.' Avoid rude expressions such as 'Go away' or 'You cannot come in' when a polite explanation is possible.",
+          "Learn to report simple problems in English. Say, 'The main gate barrier is not working', 'There is water on the floor near the lift', 'A visitor is waiting for approval' or 'I need assistance at the main entrance.' Include the location and the type of help needed.",
+          "Practise useful time and number expressions. Say times slowly and clearly: 'The meeting is at ten thirty', 'The delivery arrived at nine fifteen' or 'Please wait for five minutes.' Repeat important numbers, vehicle registration details or room numbers when necessary to prevent misunderstanding, while protecting personal information.",
+          "Use radio and telephone language that is brief and professional. Start with the person or post you are calling, state your name or location, then give the message. Useful phrases include 'Control room, this is Main Gate', 'Please confirm', 'Message received' and 'I will update you shortly.' Do not use jokes or unnecessary conversation on duty channels.",
+          "If you do not understand someone, ask them politely to repeat or speak slowly. Say, 'Sorry, could you repeat that, please?', 'Could you speak a little more slowly?' or 'Let me confirm what you mean.' Do not pretend to understand a safety instruction. Repeat it back when the information is important.",
+          "Pronunciation improves with regular practice. Speak at a steady pace, finish each word and avoid rushing. Practise common words used at work, such as visitor, identity, permission, register, emergency, supervisor, entrance and assistance. You can write a difficult word in a notebook and practise saying it before the shift.",
+          "Build confidence through short role-play every day. Practise greeting a visitor, asking for identification, checking approval, giving directions and reporting a problem. First read the sentence, then say it without looking, and finally use it in a realistic conversation with a colleague. Correct one or two mistakes at a time.",
+          "Remember that communication must remain accurate and within your authority. Never say that approval has been received if it has not. Do not disclose private information, argue with visitors or use English to threaten someone. If a situation is serious, use the site's emergency procedure and ask for support even if your English is limited."
+        ],
+        "hi": [
+          "सिक्योरिटी के काम में अंग्रेज़ी उपयोगी है, क्योंकि गार्ड को विजिटर, निवासी, डिलीवरी कर्मचारी, ठेकेदार और वरिष्ठ अधिकारियों से बात करनी पड़ती है। अच्छी बातचीत के लिए कठिन शब्द जरूरी नहीं हैं। छोटे, विनम्र और स्पष्ट वाक्य लंबे और याद रखने में कठिन वाक्यों से अधिक प्रभावी होते हैं।",
+          "शांत और विनम्र अभिवादन से शुरुआत करें। समय के अनुसार 'Good morning', 'Good afternoon' या 'Good evening' कहें। आप 'How may I help you?' यानी मैं आपकी क्या सहायता कर सकता हूं? या 'Welcome, sir' और 'Welcome, ma'am' कह सकते हैं। स्पष्ट बोलें और सम्मानजनक स्वर रखें। आपात स्थिति में चेतावनी देने के लिए जरूरत के अनुसार ऊंची आवाज का उपयोग करें।",
+          "जरूरत पड़ने पर अपनी भूमिका बताएं। कहें, 'I am the security guard at the main gate' यानी मैं मुख्य गेट पर सिक्योरिटी गार्ड हूं, या 'I am on duty at the reception desk' यानी मेरी ड्यूटी रिसेप्शन पर है। उत्तर पता न हो तो अनुमान न लगाएं। कहें, 'Please wait a moment. I will check with my supervisor.' यानी कृपया रुकिए, मैं सुपरवाइज़र से पूछता हूं।",
+          "Please, thank you, excuse me और sorry जैसे विनम्र शब्द सीखें। उदाहरण: 'Please show your visitor pass' यानी कृपया विजिटर पास दिखाएं; 'Thank you for your cooperation' यानी सहयोग के लिए धन्यवाद; 'Excuse me, may I check your ID?' यानी क्षमा कीजिए, क्या मैं आपका पहचान पत्र जांच सकता हूं? विनम्रता का अर्थ सुरक्षा नियम कमजोर करना नहीं, बल्कि उनका सम्मानपूर्वक पालन कराना है।",
+          "रोजमर्रा के निर्देशों में stop, wait, come, go, show, sign, call, check, park और follow जैसे शब्द उपयोग होते हैं। इन्हें पूरे वाक्य में बोलें। केवल 'Wait' कहने के बजाय 'Please wait here for a moment' कहें। केवल 'Sign' के बजाय 'Please sign the visitor register' कहें।",
+          "विजिटर प्रवेश के लिए इन वाक्यों का अभ्यास करें: 'May I know your name?' यानी आपका नाम जान सकता हूं?; 'Whom would you like to meet?' यानी आप किससे मिलना चाहते हैं?; 'Do you have an appointment?' यानी क्या आपकी मुलाकात तय है? एक बार में एक प्रश्न पूछें ताकि विजिटर आसानी से समझकर जवाब दे सके।",
+          "पहचान और अनुमति जांचते समय कहें: 'May I see your ID, please?', 'Your entry needs approval' या 'Please wait while I confirm your visit.' अनुमति मिलने से पहले प्रवेश का वादा न करें। विजिटर जरूरी जांच से मना करे तो साइट प्रक्रिया शांतिपूर्वक समझाएं और सुपरवाइज़र से संपर्क करें।",
+          "डिलीवरी कर्मचारियों और ठेकेदारों के लिए स्पष्ट वाक्य उपयोग करें: 'Please wait at the delivery area', 'Please show your work order', 'Please contact the department concerned' और 'Entry is allowed after confirmation.' साइट की स्वीकृत प्रक्रिया का पालन करें; अंग्रेज़ी के वाक्य सत्यापन या अनुमति का विकल्प नहीं हैं।",
+          "रास्ता बताने के लिए left, right, straight, upstairs, downstairs, near, opposite और beside जैसे शब्द सीखें। उदाहरण: 'Please go straight and turn left', 'The reception is on your right' और 'Please wait near the security desk.' रास्ता पता न हो तो गलत दिशा बताने के बजाय सही व्यक्ति से सहायता लें।",
+          "किसी अनुरोध को मना करते या रोकते समय सम्मानजनक भाषा रखें। कहें, 'I am sorry, entry is not permitted without approval', 'Please wait while I check' या 'I cannot allow access until the required confirmation is received.' जहां विनम्र स्पष्टीकरण संभव हो, वहां रूखे शब्द न बोलें।",
+          "साधारण समस्या की सूचना अंग्रेज़ी में देना सीखें। कहें, 'The main gate barrier is not working', 'There is water on the floor near the lift', 'A visitor is waiting for approval' या 'I need assistance at the main entrance.' संदेश में स्थान और किस प्रकार की सहायता चाहिए, यह स्पष्ट करें।",
+          "समय और नंबर स्पष्ट बोलने का अभ्यास करें। समय धीरे और सही बताएं: 'The meeting is at ten thirty', 'The delivery arrived at nine fifteen' या 'Please wait for five minutes.' गलतफहमी से बचने के लिए जरूरी नंबर, वाहन नंबर या कमरे का नंबर दोहराकर पुष्टि करें; निजी जानकारी की गोपनीयता बनाए रखें।",
+          "रेडियो और फोन पर संक्षिप्त तथा पेशेवर भाषा उपयोग करें। पहले जिस पोस्ट या व्यक्ति को कॉल कर रहे हैं उसका नाम लें, फिर अपना नाम या स्थान बताकर संदेश दें। उपयोगी वाक्य हैं: 'Control room, this is Main Gate', 'Please confirm', 'Message received' और 'I will update you shortly.' ड्यूटी चैनल पर मजाक या अनावश्यक बातचीत न करें।",
+          "किसी की बात समझ न आए तो विनम्रता से दोहराने या धीरे बोलने को कहें। कहें, 'Sorry, could you repeat that, please?', 'Could you speak a little more slowly?' या 'Let me confirm what you mean.' सुरक्षा निर्देश समझ न आए तो समझने का दिखावा न करें। जरूरी जानकारी को दोहराकर पुष्टि करें।",
+          "नियमित अभ्यास से उच्चारण बेहतर होता है। स्थिर गति से बोलें, शब्द पूरे बोलें और जल्दबाजी न करें। visitor, identity, permission, register, emergency, supervisor, entrance और assistance जैसे काम के शब्दों का अभ्यास करें। कठिन शब्द नोटबुक में लिखकर शिफ्ट से पहले बोलने का अभ्यास करें।",
+          "हर दिन छोटे रोल-प्ले से आत्मविश्वास बढ़ाएं। विजिटर का अभिवादन, पहचान पूछना, अनुमति जांचना, रास्ता बताना और समस्या की सूचना देना अभ्यास करें। पहले वाक्य पढ़ें, फिर बिना देखे बोलें और अंत में सहकर्मी के साथ वास्तविक बातचीत जैसा अभ्यास करें। एक बार में एक-दो गलतियां सुधारें।",
+          "याद रखें कि बातचीत सही जानकारी और अपने अधिकार की सीमा में होनी चाहिए। अनुमति मिली न हो तो मिली हुई न बताएं। निजी जानकारी उजागर न करें, विजिटर से बहस न करें और अंग्रेज़ी में धमकी न दें। स्थिति गंभीर हो तो साइट की आपात प्रक्रिया अपनाएं और अंग्रेज़ी सीमित होने पर भी सहायता मांगें।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Use short, clear and polite sentences instead of difficult or lengthy expressions.",
+          "Greet visitors and introduce your role respectfully.",
+          "Practise visitor questions, ID checks and approval-related phrases.",
+          "Give simple directions and explain delays or refusals politely.",
+          "Report hazards and requests for assistance with a clear location.",
+          "Use concise, professional language on radio and telephone calls.",
+          "Ask people to repeat or speak slowly; never pretend to understand a safety instruction.",
+          "Practise aloud every day while keeping information accurate and confidential."
+        ],
+        "hi": [
+          "कठिन या लंबे वाक्यों के बजाय छोटे, स्पष्ट और विनम्र वाक्य बोलें।",
+          "विजिटर का अभिवादन करें और अपनी भूमिका सम्मान से बताएं।",
+          "विजिटर से प्रश्न, ID जांच और अनुमति से जुड़े वाक्यों का अभ्यास करें।",
+          "सरल रास्ता बताएं और देरी या मना करने का कारण विनम्रता से समझाएं।",
+          "खतरे या सहायता की जरूरत बताते समय स्थान स्पष्ट करें।",
+          "रेडियो और फोन पर संक्षिप्त तथा पेशेवर भाषा उपयोग करें।",
+          "बात दोहराने या धीरे बोलने को कहें; सुरक्षा निर्देश समझने का दिखावा न करें।",
+          "रोज जोर से बोलकर अभ्यास करें और जानकारी की सटीकता तथा गोपनीयता रखें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A Visitor Arrives Without an Appointment",
+          "hi": "बिना अपॉइंटमेंट के विजिटर आया"
+        },
+        "text": {
+          "en": "A visitor walks to the gate and says, 'I want to meet the manager.' The guard replies, 'Good morning, sir. May I know your name?' The visitor gives his name. The guard asks, 'Do you have an appointment?' The visitor says no. The guard responds, 'I am sorry. Your entry needs approval. Please wait here while I contact the manager.' The guard calls the authorised contact and waits for confirmation. When approval is received, the guard explains the next step and completes the required entry record. If approval is not received, the guard politely explains that entry cannot be allowed yet and informs the supervisor. The guard never says that permission has been granted before it is confirmed.",
+          "hi": "एक विजिटर गेट पर आकर कहता है, 'I want to meet the manager.' गार्ड जवाब देता है, 'Good morning, sir. May I know your name?' विजिटर अपना नाम बताता है। गार्ड पूछता है, 'Do you have an appointment?' विजिटर कहता है कि नहीं। गार्ड कहता है, 'I am sorry. Your entry needs approval. Please wait here while I contact the manager.' गार्ड अधिकृत संपर्क को फोन करता है और पुष्टि की प्रतीक्षा करता है। अनुमति मिलने पर अगला चरण समझाकर जरूरी प्रवेश रिकॉर्ड पूरा करता है। अनुमति न मिले तो विनम्रता से बताता है कि अभी प्रवेश नहीं दिया जा सकता और सुपरवाइज़र को सूचना देता है। पुष्टि से पहले अनुमति मिलने की बात कभी नहीं कहता।"
+        }
+      },
+      "summary": {
+        "en": "Daily security English is built from simple greetings, polite questions, clear instructions, directions and short reports. Practise useful phrases aloud, ask for clarification when needed and communicate only verified information. Fluency grows through regular workplace practice; accuracy, courtesy and security procedure must always come first.",
+        "hi": "रोजाना की सिक्योरिटी अंग्रेज़ी सरल अभिवादन, विनम्र प्रश्न, स्पष्ट निर्देश, रास्ता बताने और छोटी रिपोर्ट से बनती है। उपयोगी वाक्य जोर से बोलकर अभ्यास करें, जरूरत पर स्पष्टीकरण मांगें और केवल पुष्ट जानकारी दें। नियमित अभ्यास से आत्मविश्वास बढ़ता है; सटीकता, विनम्रता और सुरक्षा प्रक्रिया हमेशा प्राथमिक रहें।"
       }
     },
     {
