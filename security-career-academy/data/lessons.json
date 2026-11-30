@@ -1511,6 +1511,89 @@
         "en": "A reliable security candidate presents a truthful resume, prepares the employer's required documents, protects original papers and personal data, and cooperates with the applicable police-verification process. Requirements vary, so follow official instructions and never use false documents or unofficial shortcuts.",
         "hi": "भरोसेमंद सिक्योरिटी उम्मीदवार सही रिज्यूमे देता है, नियोक्ता के जरूरी दस्तावेज तैयार रखता है, मूल कागजात और निजी जानकारी सुरक्षित रखता है तथा लागू पुलिस वेरिफिकेशन प्रक्रिया में सहयोग करता है। नियम अलग हो सकते हैं, इसलिए आधिकारिक निर्देश अपनाएं और फर्जी दस्तावेज या अनौपचारिक शॉर्टकट न अपनाएं।"
       }
+    },
+    {
+      "id": "ip-l5",
+      "courseId": "interview-prep-001",
+      "durationMinutes": 22,
+      "title": {
+        "en": "Interview Practice and Professional Confidence",
+        "hi": "इंटरव्यू अभ्यास और पेशेवर आत्मविश्वास"
+      },
+      "body": {
+        "en": [
+          "Interview confidence is not about speaking loudly or giving memorised answers. It comes from preparation, honest examples, clear communication and understanding the responsibilities of a security role. Your aim is to help the interviewer see that you can be trusted to follow instructions and act responsibly.",
+          "Start by reviewing the job advertisement and the employer's basic information. Understand the work location, shift pattern if stated, duties, required documents and experience criteria. Prepare questions about the reporting supervisor, training, uniform, duty timings and written employment terms. Do not rely only on verbal promises.",
+          "Prepare a 30-to-60-second introduction. Include your name, relevant experience or fresher status, one or two job-related strengths and why you are interested in the role. Keep it natural. Do not recite a long personal history or disclose unrelated private details.",
+          "Practise common questions aloud: Tell me about yourself; why do you want this job; what are a guard's duties; how would you verify a visitor; what would you do during a fire alarm; and how do you report an incident? Give a direct answer first, then add a short example where useful.",
+          "Use a simple structure for experience-based answers: describe the situation, explain your responsibility, state the action you personally took and share the result or lesson. Keep the example factual. If you have not faced that situation, explain the safe steps you would take according to training and site procedure.",
+          "Practise scenario questions without trying to sound heroic. A guard should not claim to fight everyone, detain people without authority or handle emergencies alone. Explain how you would observe, protect people, raise the alarm, notify the supervisor and follow the authorised response plan.",
+          "Record yourself answering a few questions on your phone. Listen for unclear words, very fast speech, repeated fillers and answers that wander away from the question. Practise again with shorter sentences. If you prefer, practise with a trusted friend who can ask questions in a realistic interview style.",
+          "If the interview is in English and your English is limited, use simple correct sentences rather than memorised complicated phrases. You can politely ask the interviewer to repeat or clarify a question. If the employer permits another language, explain your abilities honestly. Never pretend to understand a safety instruction that you have not understood.",
+          "Body language should support your words. Greet the interviewer respectfully, sit when invited, maintain comfortable eye contact, keep your posture attentive and avoid checking your phone. You do not need exaggerated gestures or a forced smile. Calm, respectful behaviour is more convincing.",
+          "Listen to the full question before answering. If you need a moment, pause briefly. If you do not know an answer, say so honestly and explain how you would check the correct procedure or ask the supervisor. Guessing about fire equipment, access rules or emergency action can create risk.",
+          "Prepare your clothes and document folder the previous evening. Choose clean, neat clothing suitable for the employer's instructions, keep footwear presentable and check the travel route. Aim to arrive around 10 to 15 minutes early, allowing time for registration without entering restricted areas before being invited.",
+          "During the interview, be respectful to everyone you meet, including reception and security staff. Do not argue about previous employers, criticise former colleagues or exaggerate your achievements. If asked why you left a job, give a brief factual explanation and focus on what you learned.",
+          "Before accepting a job, clarify the actual employer, worksite, salary structure, payment date, duty hours, weekly off, overtime rules, leave, uniform or equipment charges and reporting contact. Read the appointment letter or terms before signing. Ask for a copy and do not sign blank forms.",
+          "Watch for recruitment warning signs: requests for unexplained cash deposits, guaranteed jobs in exchange for payment, pressure to hand over original certificates, unclear employer identity or demands for sensitive banking credentials. Verify the recruiter through official company contacts and do not share OTPs, PINs or passwords.",
+          "After the interview, thank the interviewer and note any follow-up date or document request. If you receive an offer, verify the details in writing before joining. If you are not selected, review which questions were difficult, improve those answers and continue applying. One interview result does not define your ability or future.",
+          "Build confidence through regular practice, not by memorising a script word for word. Prepare truthful examples, understand your limits, speak clearly and show willingness to learn. A professional security candidate demonstrates reliability, alertness, courtesy and sound judgement from the first greeting to the final answer."
+        ],
+        "hi": [
+          "इंटरव्यू में आत्मविश्वास का मतलब ऊंची आवाज में बोलना या रटे हुए जवाब देना नहीं है। आत्मविश्वास तैयारी, सच्चे उदाहरण, स्पष्ट बातचीत और सिक्योरिटी की जिम्मेदारियों को समझने से आता है। आपका उद्देश्य भर्ती अधिकारी को यह दिखाना है कि आप निर्देशों का पालन करने और जिम्मेदारी से काम करने योग्य हैं।",
+          "सबसे पहले नौकरी का विज्ञापन और नियोक्ता की सामान्य जानकारी पढ़ें। काम की जगह, विज्ञापन में दी गई शिफ्ट, जिम्मेदारियां, जरूरी दस्तावेज और अनुभव की शर्तें समझें। रिपोर्टिंग सुपरवाइजर, प्रशिक्षण, यूनिफॉर्म, ड्यूटी समय और लिखित नौकरी की शर्तों के बारे में पूछने के लिए सवाल तैयार रखें। केवल मौखिक वादों पर भरोसा न करें।",
+          "30 से 60 सेकंड का परिचय तैयार करें। इसमें अपना नाम, संबंधित अनुभव या फ्रेशर होने की जानकारी, नौकरी से जुड़ी एक-दो खूबियां और इस काम में रुचि का कारण बताएं। बात स्वाभाविक रखें। लंबी निजी कहानी या असंबंधित निजी जानकारी न बताएं।",
+          "आम सवालों के जवाब बोलकर अभ्यास करें: अपने बारे में बताइए; यह नौकरी क्यों चाहिए; गार्ड की जिम्मेदारियां क्या हैं; आगंतुक की जांच कैसे करेंगे; फायर अलार्म पर क्या करेंगे; और घटना की रिपोर्ट कैसे देंगे? पहले सीधा जवाब दें, फिर जरूरत होने पर छोटा उदाहरण जोड़ें।",
+          "अनुभव वाले जवाब के लिए सरल तरीका अपनाएं: स्थिति बताएं, अपनी जिम्मेदारी समझाएं, आपने खुद क्या कदम उठाया और उसका परिणाम या सीख बताएं। उदाहरण तथ्य पर आधारित हो। यदि आपने ऐसी स्थिति का सामना नहीं किया है, तो प्रशिक्षण और साइट की प्रक्रिया के अनुसार सुरक्षित कदम बताएं।",
+          "परिस्थिति-आधारित सवालों में हीरो बनने की कोशिश न करें। गार्ड को यह दावा नहीं करना चाहिए कि वह सब से लड़ लेगा, बिना अधिकार लोगों को रोककर रखेगा या आपातकाल अकेले संभालेगा। बताएं कि आप स्थिति देखेंगे, लोगों को सुरक्षित रखेंगे, अलार्म देंगे, सुपरवाइजर को सूचना देंगे और अधिकृत आपातकालीन योजना अपनाएंगे।",
+          "अपने फोन पर कुछ जवाब रिकॉर्ड करें। सुनें कि शब्द स्पष्ट हैं या नहीं, आप बहुत तेज तो नहीं बोल रहे, बार-बार अनावश्यक शब्द तो नहीं दोहरा रहे और जवाब सवाल से भटक तो नहीं रहा। फिर छोटे वाक्यों में दोबारा अभ्यास करें। चाहें तो किसी भरोसेमंद व्यक्ति से वास्तविक इंटरव्यू की तरह सवाल पूछने को कहें।",
+          "यदि इंटरव्यू अंग्रेजी में है और आपकी अंग्रेजी सीमित है, तो कठिन रटे हुए वाक्यों के बजाय सरल और सही वाक्य बोलें। जरूरत हो तो विनम्रता से सवाल दोहराने या स्पष्ट करने को कहें। यदि नियोक्ता दूसरी भाषा की अनुमति देता है, तो अपनी क्षमता ईमानदारी से बताएं। सुरक्षा संबंधी निर्देश समझ न आएं तो समझने का दिखावा न करें।",
+          "आपकी बॉडी लैंग्वेज आपके शब्दों का साथ देनी चाहिए। भर्ती अधिकारी का सम्मानपूर्वक अभिवादन करें, कहने पर बैठें, सहज नजर संपर्क रखें, ध्यान देने वाली मुद्रा में बैठें और फोन न देखें। बनावटी हाव-भाव या जबरदस्ती मुस्कुराने की जरूरत नहीं है। शांत और सम्मानजनक व्यवहार अधिक प्रभावी होता है।",
+          "जवाब देने से पहले पूरा सवाल सुनें। सोचने के लिए एक पल चाहिए तो रुकें। जवाब न पता हो तो ईमानदारी से कहें और समझाएं कि सही प्रक्रिया कैसे जांचेंगे या सुपरवाइजर से कैसे पूछेंगे। फायर उपकरण, प्रवेश नियम या आपातकालीन कार्रवाई के बारे में अनुमान लगाना जोखिम पैदा कर सकता है।",
+          "इंटरव्यू से पिछली शाम कपड़े और दस्तावेजों की फाइल तैयार रखें। नियोक्ता के निर्देश के अनुसार साफ-सुथरे कपड़े चुनें, जूते ठीक रखें और यात्रा का रास्ता जांच लें। लगभग 10 से 15 मिनट पहले पहुंचने का लक्ष्य रखें, ताकि पंजीकरण हो सके और अनुमति मिलने से पहले किसी प्रतिबंधित क्षेत्र में न जाना पड़े।",
+          "इंटरव्यू के दौरान रिसेप्शन और सिक्योरिटी स्टाफ सहित सभी लोगों से सम्मानपूर्वक व्यवहार करें। पुराने नियोक्ता से बहस न करें, पूर्व सहकर्मियों की बुराई न करें और अपनी उपलब्धियां बढ़ा-चढ़ाकर न बताएं। नौकरी छोड़ने का कारण पूछा जाए तो संक्षिप्त और तथ्यात्मक जवाब दें तथा अपनी सीख पर ध्यान दें।",
+          "नौकरी स्वीकार करने से पहले वास्तविक नियोक्ता, कार्यस्थल, वेतन संरचना, भुगतान की तारीख, ड्यूटी घंटे, साप्ताहिक छुट्टी, ओवरटाइम नियम, छुट्टी, यूनिफॉर्म या उपकरण के शुल्क और रिपोर्टिंग संपर्क की पुष्टि करें। नियुक्ति पत्र या शर्तें पढ़कर ही हस्ताक्षर करें। उसकी कॉपी मांगें और खाली फॉर्म पर हस्ताक्षर न करें।",
+          "भर्ती में धोखाधड़ी के संकेत पहचानें: बिना स्पष्ट कारण पैसे जमा कराने की मांग, भुगतान के बदले नौकरी की गारंटी, मूल प्रमाणपत्र जमा रखने का दबाव, नियोक्ता की अस्पष्ट पहचान या बैंकिंग की गोपनीय जानकारी मांगना। आधिकारिक कंपनी संपर्क से भर्ती करने वाले की पुष्टि करें और OTP, PIN या पासवर्ड साझा न करें।",
+          "इंटरव्यू के बाद भर्ती अधिकारी को धन्यवाद दें और अगली तारीख या दस्तावेज की मांग नोट करें। ऑफर मिलने पर जॉइन करने से पहले लिखित विवरण जांचें। चयन न हो तो कठिन सवालों की समीक्षा करें, जवाब बेहतर बनाएं और आवेदन जारी रखें। एक इंटरव्यू का परिणाम आपकी क्षमता या भविष्य तय नहीं करता।",
+          "आत्मविश्वास रटने से नहीं, नियमित अभ्यास से बनता है। सच्चे उदाहरण तैयार रखें, अपनी सीमाएं समझें, स्पष्ट बोलें और सीखने की इच्छा दिखाएं। एक पेशेवर सिक्योरिटी उम्मीदवार पहले अभिवादन से आखिरी जवाब तक भरोसेमंद, सतर्क, विनम्र और समझदारी वाला व्यवहार दिखाता है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Prepare a natural 30-to-60-second self-introduction.",
+          "Practise common and situational questions aloud.",
+          "Use truthful examples and explain your own actions clearly.",
+          "Speak simply; ask for clarification when needed.",
+          "Listen fully, stay calm and avoid guessing about safety procedures.",
+          "Arrive early with neat clothing and organised documents.",
+          "Clarify written job terms and verify the employer before joining.",
+          "Build confidence through repeated practice, not memorised claims."
+        ],
+        "hi": [
+          "30 से 60 सेकंड का स्वाभाविक परिचय तैयार करें।",
+          "आम और परिस्थिति-आधारित सवालों का बोलकर अभ्यास करें।",
+          "सच्चे उदाहरण दें और अपनी कार्रवाई स्पष्ट बताएं।",
+          "सरल भाषा बोलें; जरूरत पर सवाल स्पष्ट करने को कहें।",
+          "पूरा सवाल सुनें, शांत रहें और सुरक्षा प्रक्रिया का अनुमान न लगाएं।",
+          "साफ कपड़ों और व्यवस्थित दस्तावेजों के साथ समय से पहले पहुंचें।",
+          "लिखित नौकरी की शर्तें समझें और जॉइन करने से पहले नियोक्ता की पुष्टि करें।",
+          "रटे हुए दावों से नहीं, नियमित अभ्यास से आत्मविश्वास बढ़ाएं।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A question you cannot answer",
+          "hi": "ऐसा सवाल जिसका जवाब आपको नहीं पता"
+        },
+        "text": {
+          "en": "The interviewer asks which extinguisher should be used for a particular fire, but you are not sure of the correct classification. Instead of guessing, you say: “I do not want to give an unsafe answer. I would identify the fire only within my training, follow the site's fire plan, raise the alarm and seek guidance from the trained fire-safety team. I would use an extinguisher only if I am trained and it is safe to do so.” This shows honesty, safety awareness and professional judgement.",
+          "hi": "भर्ती अधिकारी पूछता है कि किसी खास आग के लिए कौन-सा अग्निशामक इस्तेमाल करना चाहिए, लेकिन आपको सही वर्गीकरण निश्चित रूप से पता नहीं है। अनुमान लगाने के बजाय आप कहते हैं: “मैं असुरक्षित जवाब नहीं देना चाहता। मैं अपनी ट्रेनिंग की सीमा में आग की स्थिति पहचानूंगा, साइट की फायर योजना अपनाऊंगा, अलार्म दूंगा और प्रशिक्षित फायर-सेफ्टी टीम से मार्गदर्शन लूंगा। अग्निशामक का उपयोग तभी करूंगा जब मुझे प्रशिक्षण हो और ऐसा करना सुरक्षित हो।” इससे ईमानदारी, सुरक्षा की समझ और पेशेवर निर्णय क्षमता दिखाई देती है।"
+        }
+      },
+      "summary": {
+        "en": "Professional confidence grows through preparation and honest practice. Speak clearly, listen carefully, respect your limits, verify job terms and demonstrate the calm judgement expected from a responsible security professional.",
+        "hi": "पेशेवर आत्मविश्वास तैयारी और ईमानदार अभ्यास से बढ़ता है। स्पष्ट बोलें, ध्यान से सुनें, अपनी सीमाओं का सम्मान करें, नौकरी की शर्तें जांचें और जिम्मेदार सिक्योरिटी कर्मचारी से अपेक्षित शांत निर्णय क्षमता दिखाएं।"
+      }
     }
   ]
 }
