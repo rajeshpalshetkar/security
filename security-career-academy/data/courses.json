@@ -90,7 +90,7 @@
       "id": "interview-prep-001",
       "category": "interview-prep",
       "level": "intermediate",
-      "durationMinutes": 64,
+      "durationMinutes": 86,
       "featured": true,
       "icon": "briefcase",
       "gradient": [
@@ -115,7 +115,8 @@
           "lessons": [
             "ip-l1",
             "ip-l2",
-            "ip-l3"
+            "ip-l3",
+            "ip-l4"
           ]
         }
       ]
