@@ -2313,6 +2313,95 @@
         "en": "Strong team leadership combines clear expectations, fair decisions, coaching, respectful conflict resolution and evidence-based performance review. Address problems early, listen to all sides, protect confidentiality and escalate serious concerns through formal channels. Support staff wellbeing and develop skills so the team can deliver reliable security service consistently.",
         "hi": "मजबूत टीम नेतृत्व में स्पष्ट अपेक्षाएं, निष्पक्ष निर्णय, कोचिंग, सम्मानजनक विवाद समाधान और प्रमाण आधारित प्रदर्शन समीक्षा शामिल हैं। समस्याओं पर समय से ध्यान दें, सभी पक्षों को सुनें, गोपनीयता रखें और गंभीर मामलों को औपचारिक प्रक्रिया से आगे भेजें। कर्मचारियों के स्वास्थ्य और कौशल विकास का समर्थन करें ताकि टीम लगातार भरोसेमंद सुरक्षा सेवा दे सके।"
       }
+    },
+    {
+      "id": "es-l3",
+      "courseId": "english-speaking-001",
+      "durationMinutes": 20,
+      "title": {
+        "en": "English for Gate and Access Control",
+        "hi": "गेट और प्रवेश नियंत्रण के लिए अंग्रेज़ी"
+      },
+      "body": {
+        "en": [
+          "Gate and access-control duty requires clear communication because every entry decision affects the safety of people, property and operations. A guard must speak politely while following the approved entry rules. English phrases help you communicate with visitors, residents, employees, delivery personnel and contractors, but they do not replace identity checks or authorisation.",
+          "Begin every interaction with a professional greeting such as 'Good morning', 'Good afternoon' or 'Good evening'. Then identify the person's purpose: 'Are you entering as a visitor, employee or contractor?' Ask calmly and avoid assuming that someone is authorised because they look familiar or are in a hurry.",
+          "At the gate, ask for identification using a respectful sentence: 'May I please see your ID card?' or 'Could you show me your visitor pass?' If the person does not have the required ID, explain the next step: 'I am sorry, ID verification is required. Please contact your host or the reception desk.' Never retain an identity document unless the site's written procedure specifically permits it.",
+          "For employees, use phrases such as 'Please show your staff ID', 'Please scan your access card' and 'Your card is not reading. Please try once again.' If the card still fails, do not let the person follow another employee through the gate. Contact the authorised help desk or supervisor and follow the site's manual verification process.",
+          "For visitors, confirm the host and destination. Ask 'Whom are you here to meet?', 'Which department are you visiting?' and 'Has your visit been approved?' Explain that entry depends on confirmation from the authorised host or department. A visitor's claim that they have visited before is not a substitute for current approval.",
+          "Use accurate phrases while checking the visitor register: 'Please tell me your full name', 'May I have your contact number, as required by the entry process?' and 'Please sign here.' Collect only the information required by the approved policy. Keep the register positioned so other visitors cannot read personal details.",
+          "When the access system is working, explain the process: 'Please scan your pass here', 'Please wait until the green light appears' or 'The barrier will open after verification.' Do not ask people to force a barrier or bypass a turnstile. If a device displays an error, keep the entrance controlled and report the fault.",
+          "When a card or pass is rejected, use neutral language. Say 'Your access card is not authorised for this area' or 'The system has not verified your entry.' Avoid accusing the person of wrongdoing. Check the approved access list or contact the responsible department before taking further action.",
+          "Different areas may have different access levels. Use phrases such as 'This area is restricted', 'You need additional authorisation to enter this floor' and 'Please wait while I confirm your access.' Never lend your own access card, share a PIN or allow tailgating, where one authorised person holds a door open for an unauthorised person.",
+          "For vehicles, ask 'May I check your vehicle pass, please?', 'Is this vehicle registered at this site?' and 'Do you have permission to enter?' Follow the vehicle-search and parking rules applicable to the site. Do not stand in the vehicle's path or attempt to stop a moving vehicle by putting yourself in danger.",
+          "When a delivery arrives, ask 'Which company are you from?', 'Who is the delivery for?' and 'Do you have an entry approval?' Direct the delivery person to the designated waiting or receiving point. Do not allow a courier, food-delivery worker or service provider to enter residential or staff-only areas without the required approval.",
+          "For contractors and maintenance workers, confirm the work order, department approval and permitted work area. Useful phrases include 'Please show your work permit', 'Which area are you assigned to?' and 'Please wait for the site representative.' Follow rules for tools, materials, timing and escort requirements where applicable.",
+          "If a person tries to enter behind another person, respond clearly: 'One person at a time, please', 'Please use your own access card' or 'I need to verify each person's entry.' Do not physically confront or grab the person unless a lawful, trained emergency response requires it. Call a supervisor or backup if the person refuses to cooperate.",
+          "When entry is approved, give the next instruction: 'Your entry is approved. Please wear this visitor badge', 'Please proceed to reception' or 'Please use the designated entrance.' Tell the visitor where the pass must be displayed and whether it must be returned when leaving.",
+          "When entry is not approved, remain courteous and firm. Say 'I am unable to allow entry without approval', 'Please contact your host' or 'My supervisor can explain the procedure.' Do not argue, threaten, accept pressure or make an unauthorised exception. Record and report repeated attempts according to site procedure.",
+          "If the access-control equipment fails, switch to the site's approved manual process. Inform the supervisor, maintain a controlled entry point, verify each person through authorised records and maintain the required manual log. Never announce that everyone may enter simply because the scanner, boom barrier or network is not working.",
+          "During an emergency, normal access rules may change only under the direction of the incident commander or authorised emergency team. Use short urgent instructions such as 'Keep the gate clear', 'Do not use the lift', 'Move to the assembly point' or 'Emergency vehicles are arriving.' Do not block emergency responders; guide them through the designated route.",
+          "Practise the phrases aloud in realistic gate situations. One person can act as a visitor, employee, delivery worker or contractor while the other acts as the guard. Practise asking for ID, checking approval, explaining a rejected card and refusing unauthorised entry. Focus on clarity, calmness and correct procedure rather than memorising long speeches.",
+          "A reliable access-control conversation follows this sequence: greet, identify the category of entrant, check identity, verify purpose and authorisation, give the approved instruction, and record the entry as required. If a situation is unclear, pause the entry and contact the supervisor. Polite English supports security; it must never weaken security."
+        ],
+        "hi": [
+          "गेट और प्रवेश नियंत्रण की ड्यूटी में स्पष्ट बातचीत जरूरी है, क्योंकि प्रवेश का हर निर्णय लोगों, संपत्ति और कामकाज की सुरक्षा को प्रभावित करता है। गार्ड को विनम्रता से बोलते हुए स्वीकृत प्रवेश नियमों का पालन करना चाहिए। अंग्रेज़ी के वाक्य विजिटर, निवासी, कर्मचारी, डिलीवरी कर्मी और ठेकेदार से बातचीत में मदद करते हैं, लेकिन वे पहचान जांच या अनुमति का विकल्प नहीं हैं।",
+          "हर बातचीत की शुरुआत पेशेवर अभिवादन से करें, जैसे 'Good morning', 'Good afternoon' या 'Good evening'। फिर व्यक्ति के आने का उद्देश्य पूछें: 'Are you entering as a visitor, employee or contractor?' शांत स्वर में पूछें। किसी को परिचित दिखने या जल्दी में होने के कारण अधिकृत न मानें।",
+          "गेट पर सम्मानपूर्वक पहचान पत्र मांगें: 'May I please see your ID card?' या 'Could you show me your visitor pass?' यदि जरूरी पहचान पत्र नहीं है, तो अगला चरण समझाएं: 'I am sorry, ID verification is required. Please contact your host or the reception desk.' साइट की लिखित प्रक्रिया में स्पष्ट अनुमति न हो तो किसी का पहचान पत्र अपने पास न रखें।",
+          "कर्मचारियों के लिए कहें 'Please show your staff ID', 'Please scan your access card' और 'Your card is not reading. Please try once again.' कार्ड फिर भी काम न करे तो व्यक्ति को किसी दूसरे कर्मचारी के पीछे से अंदर न जाने दें। अधिकृत हेल्प डेस्क या सुपरवाइज़र से संपर्क करें और साइट की मैनुअल सत्यापन प्रक्रिया अपनाएं।",
+          "विजिटर के लिए मेजबान और गंतव्य की पुष्टि करें। पूछें 'Whom are you here to meet?', 'Which department are you visiting?' और 'Has your visit been approved?' समझाएं कि प्रवेश अधिकृत मेजबान या विभाग की पुष्टि पर निर्भर है। पहले यहां आ चुके होने का दावा वर्तमान अनुमति का विकल्प नहीं है।",
+          "विजिटर रजिस्टर भरवाते समय सही वाक्य बोलें: 'Please tell me your full name', 'May I have your contact number, as required by the entry process?' और 'Please sign here.' केवल स्वीकृत नीति के अनुसार जरूरी जानकारी लें। रजिस्टर इस तरह रखें कि दूसरे विजिटर निजी विवरण न पढ़ सकें।",
+          "प्रवेश प्रणाली ठीक काम कर रही हो तो प्रक्रिया समझाएं: 'Please scan your pass here', 'Please wait until the green light appears' या 'The barrier will open after verification.' किसी को बैरियर जबरदस्ती खोलने या टर्नस्टाइल पार करने का शॉर्टकट न बताएं। डिवाइस में त्रुटि आए तो प्रवेश नियंत्रित रखें और खराबी की रिपोर्ट करें।",
+          "कार्ड या पास अस्वीकार होने पर निष्पक्ष भाषा का उपयोग करें। कहें 'Your access card is not authorised for this area' या 'The system has not verified your entry.' व्यक्ति पर गलत काम का आरोप न लगाएं। आगे की कार्रवाई से पहले स्वीकृत एक्सेस सूची जांचें या जिम्मेदार विभाग से संपर्क करें।",
+          "अलग-अलग क्षेत्रों में प्रवेश के अलग अधिकार हो सकते हैं। कहें 'This area is restricted', 'You need additional authorisation to enter this floor' और 'Please wait while I confirm your access.' अपना कार्ड किसी को न दें, PIN साझा न करें और किसी अधिकृत व्यक्ति के पीछे अनधिकृत व्यक्ति को अंदर न आने दें।",
+          "वाहनों के लिए पूछें 'May I check your vehicle pass, please?', 'Is this vehicle registered at this site?' और 'Do you have permission to enter?' साइट के वाहन जांच और पार्किंग नियमों का पालन करें। वाहन के रास्ते में खड़े न हों और उसे रोकने के लिए खुद को खतरे में न डालें।",
+          "डिलीवरी आने पर पूछें 'Which company are you from?', 'Who is the delivery for?' और 'Do you have an entry approval?' डिलीवरी कर्मी को निर्धारित प्रतीक्षा या सामान प्राप्ति स्थान पर भेजें। जरूरी अनुमति के बिना कुरियर, फूड डिलीवरी कर्मी या सेवा प्रदाता को रिहायशी अथवा केवल कर्मचारियों वाले क्षेत्र में न जाने दें।",
+          "ठेकेदार और मरम्मत कर्मियों के लिए वर्क ऑर्डर, विभाग की अनुमति और निर्धारित कार्यक्षेत्र की पुष्टि करें। उपयोगी वाक्य हैं 'Please show your work permit', 'Which area are you assigned to?' और 'Please wait for the site representative.' जहां लागू हो, औजार, सामग्री, समय और साथ ले जाने के नियमों का पालन करें।",
+          "यदि कोई व्यक्ति दूसरे के पीछे-पीछे अंदर जाने की कोशिश करे तो स्पष्ट कहें: 'One person at a time, please', 'Please use your own access card' या 'I need to verify each person's entry.' प्रशिक्षित और वैध आपात प्रक्रिया की आवश्यकता न हो तो व्यक्ति को पकड़कर या शारीरिक बल से न रोकें। सहयोग न मिलने पर सुपरवाइज़र या अतिरिक्त सहायता बुलाएं।",
+          "प्रवेश की अनुमति मिलने पर अगला निर्देश दें: 'Your entry is approved. Please wear this visitor badge', 'Please proceed to reception' या 'Please use the designated entrance.' विजिटर को बताएं कि बैज कहां लगाना है और जाते समय उसे लौटाना है या नहीं।",
+          "अनुमति न मिलने पर विनम्र लेकिन दृढ़ रहें। कहें 'I am unable to allow entry without approval', 'Please contact your host' या 'My supervisor can explain the procedure.' बहस, धमकी, दबाव या अनधिकृत छूट से बचें। बार-बार प्रवेश का प्रयास होने पर साइट प्रक्रिया के अनुसार रिकॉर्ड और रिपोर्ट करें।",
+          "प्रवेश नियंत्रण उपकरण खराब हो जाए तो साइट की स्वीकृत मैनुअल प्रक्रिया अपनाएं। सुपरवाइज़र को सूचना दें, प्रवेश बिंदु नियंत्रित रखें, अधिकृत रिकॉर्ड से हर व्यक्ति की पुष्टि करें और जरूरी मैनुअल लॉग रखें। स्कैनर, बूम बैरियर या नेटवर्क खराब होने के कारण सभी को प्रवेश देने की घोषणा कभी न करें।",
+          "आपात स्थिति में सामान्य प्रवेश नियम केवल घटना प्रभारी या अधिकृत आपात टीम के निर्देश पर बदल सकते हैं। छोटे और तत्काल निर्देश दें, जैसे 'Keep the gate clear', 'Do not use the lift', 'Move to the assembly point' या 'Emergency vehicles are arriving.' आपात सेवाओं का रास्ता न रोकें और उन्हें निर्धारित मार्ग दिखाएं।",
+          "वास्तविक गेट परिस्थितियों में इन वाक्यों का जोर से अभ्यास करें। एक व्यक्ति विजिटर, कर्मचारी, डिलीवरी कर्मी या ठेकेदार बने और दूसरा गार्ड। पहचान पत्र मांगना, अनुमति जांचना, अस्वीकृत कार्ड समझाना और अनधिकृत प्रवेश रोकना अभ्यास करें। लंबे भाषण याद करने के बजाय स्पष्टता, संयम और सही प्रक्रिया पर ध्यान दें।",
+          "प्रवेश नियंत्रण की भरोसेमंद बातचीत का क्रम है: अभिवादन, आने वाले व्यक्ति की श्रेणी पहचानना, पहचान जांचना, उद्देश्य और अनुमति की पुष्टि, स्वीकृत निर्देश देना और जरूरी रिकॉर्ड रखना। स्थिति स्पष्ट न हो तो प्रवेश रोककर सुपरवाइज़र से संपर्क करें। विनम्र अंग्रेज़ी सुरक्षा में मदद करती है; उसे कमजोर नहीं करना चाहिए।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Greet every entrant professionally and identify whether they are a visitor, employee, contractor or delivery worker.",
+          "Request the correct ID or pass politely and follow the site's approved verification process.",
+          "Confirm the host, destination and current authorisation before allowing visitor entry.",
+          "Never bypass access cards, barriers, turnstiles or restricted-area controls.",
+          "Use neutral language when a card is rejected; verify through authorised channels.",
+          "Control vehicle, courier and contractor access according to site-specific rules.",
+          "Prevent tailgating calmly; call a supervisor or backup if a person refuses to cooperate.",
+          "During system failure or emergencies, follow the approved manual or incident procedure and keep emergency routes clear."
+        ],
+        "hi": [
+          "हर व्यक्ति का पेशेवर अभिवादन करें और पहचानें कि वह विजिटर, कर्मचारी, ठेकेदार या डिलीवरी कर्मी है।",
+          "सही पहचान पत्र या पास विनम्रता से मांगें और साइट की स्वीकृत सत्यापन प्रक्रिया अपनाएं।",
+          "विजिटर को प्रवेश देने से पहले मेजबान, गंतव्य और वर्तमान अनुमति की पुष्टि करें।",
+          "एक्सेस कार्ड, बैरियर, टर्नस्टाइल या प्रतिबंधित क्षेत्र के नियंत्रण को कभी बायपास न करें।",
+          "कार्ड अस्वीकार होने पर निष्पक्ष भाषा बोलें और अधिकृत माध्यम से जांच करें।",
+          "वाहन, कुरियर और ठेकेदार का प्रवेश साइट के नियमों के अनुसार नियंत्रित करें।",
+          "पीछे-पीछे अनधिकृत प्रवेश को शांतिपूर्वक रोकें; सहयोग न मिलने पर सुपरवाइज़र या सहायता बुलाएं।",
+          "सिस्टम खराबी या आपात स्थिति में स्वीकृत मैनुअल अथवा घटना प्रक्रिया अपनाएं और आपात मार्ग खाली रखें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "An Employee's Access Card Is Rejected",
+          "hi": "कर्मचारी का एक्सेस कार्ड अस्वीकार होना"
+        },
+        "text": {
+          "en": "An employee approaches the turnstile and scans a card, but the reader shows a red light. The guard says, 'Good morning. Your access card is not reading. Please try once again.' The second attempt fails. The guard continues, 'I am sorry, your entry has not been verified. Please wait here while I contact the supervisor.' The employee says that they are late and asks to follow a colleague inside. The guard replies, 'I understand, but each person must use their own authorised access. I cannot allow entry without verification.' The supervisor checks the authorised system and confirms that the card needs support-desk assistance. The guard directs the employee to the approved help desk and records the equipment issue as required. The guard remains respectful without bypassing access control.",
+          "hi": "एक कर्मचारी टर्नस्टाइल पर कार्ड स्कैन करता है, लेकिन रीडर पर लाल बत्ती दिखाई देती है। गार्ड कहता है, 'Good morning. Your access card is not reading. Please try once again.' दूसरी कोशिश भी असफल होती है। गार्ड आगे कहता है, 'I am sorry, your entry has not been verified. Please wait here while I contact the supervisor.' कर्मचारी देर होने की बात कहकर सहकर्मी के पीछे अंदर जाने को कहता है। गार्ड जवाब देता है, 'I understand, but each person must use their own authorised access. I cannot allow entry without verification.' सुपरवाइज़र अधिकृत सिस्टम जांचकर बताता है कि कार्ड के लिए हेल्प डेस्क की सहायता जरूरी है। गार्ड कर्मचारी को स्वीकृत हेल्प डेस्क का रास्ता बताता है और प्रक्रिया के अनुसार उपकरण की समस्या दर्ज करता है। गार्ड ने सम्मान बनाए रखते हुए प्रवेश नियंत्रण को बायपास नहीं किया।"
+        }
+      },
+      "summary": {
+        "en": "Use polite, precise English at every access point. Identify the entrant, request the required ID, verify the purpose and authorisation, and then give the correct instruction. Never share cards or PINs, permit tailgating, bypass a barrier or invent approval. If equipment fails or a person disputes the decision, follow the site's manual process and contact the supervisor.",
+        "hi": "हर प्रवेश बिंदु पर विनम्र और स्पष्ट अंग्रेज़ी बोलें। व्यक्ति की श्रेणी पहचानें, जरूरी पहचान पत्र मांगें, उद्देश्य और अनुमति की पुष्टि करें और फिर सही निर्देश दें। कार्ड या PIN साझा न करें, अनधिकृत व्यक्ति को पीछे से प्रवेश न दें, बैरियर बायपास न करें और अनुमति का अनुमान न लगाएं। उपकरण खराब हो या कोई निर्णय पर आपत्ति करे तो साइट की मैनुअल प्रक्रिया अपनाएं और सुपरवाइज़र से संपर्क करें।"
+      }
     }
   ]
 }
