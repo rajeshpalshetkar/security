@@ -167,48 +167,86 @@
     {
       "id": "fs-l3",
       "courseId": "fire-safety-001",
-      "durationMinutes": 8,
+      "durationMinutes": 20,
       "title": {
-        "en": "Using an Extinguisher: The PASS Method",
-        "hi": "अग्निशामक का उपयोग: PASS विधि"
+        "en": "PASS Technique and Safe Extinguisher Use",
+        "hi": "PASS तकनीक और अग्निशामक का सुरक्षित उपयोग"
       },
       "body": {
         "en": [
-          "Use an extinguisher only on a small fire that has just started, and only if you have a clear exit behind you. If the fire is larger than a dustbin or the room is filling with smoke, leave and raise the alarm.",
-          "PASS stands for Pull, Aim, Squeeze, Sweep. Pull the safety pin. Aim the nozzle at the base of the fire, not at the flames. Squeeze the handle. Sweep the nozzle from side to side until the fire is out.",
-          "Stand about two to three metres away and keep your back towards your escape route. Even after the flames disappear, watch the spot in case the fire starts again, and report the use of the extinguisher so it can be refilled."
+          "An extinguisher is a first-response tool for a small, newly developing fire. It is not a substitute for the building fire alarm, evacuation plan or fire service. A security guard's first responsibility is to protect people, raise the alarm and follow the site's emergency procedure.",
+          "Before considering an attempt, raise the alarm and alert the control room or supervisor according to the site procedure. Call the fire service through the designated emergency process. Do not delay an alarm or evacuation in order to find or operate an extinguisher.",
+          "Use an extinguisher only when the fire is still small and limited, you have been trained or instructed for that equipment, the extinguisher is suitable for the type of fire, and you can act without exposing yourself or others to danger. If any of these conditions is missing, withdraw and evacuate.",
+          "Keep a clear escape route behind you at all times. Never move so that the fire is between you and the exit. Do not enter a smoke-filled room, a hot or rapidly worsening area, or a place where visibility is falling. Smoke and toxic gases can incapacitate a person very quickly.",
+          "PASS is a commonly taught sequence for many portable extinguishers: Pull, Aim, Squeeze and Sweep. It is a memory aid, not permission to fight every fire. Always read the extinguisher label and follow the manufacturer's instructions because operating details and safe distance can vary by model and agent.",
+          "PULL: Hold the extinguisher upright if its label instructs you to do so. Remove the safety pin or tamper seal as shown on the unit. Some models have a clip or locking arrangement that must be released first. Do not point the discharge horn or nozzle at yourself or another person.",
+          "AIM: Direct the nozzle or hose towards the base of the fire, where the fuel is burning, rather than towards the top of the flames. Keep a safe distance stated on the label. Do not approach closer simply because the first discharge appears ineffective.",
+          "SQUEEZE: Press the operating handle to release the extinguishing agent. Use a firm, controlled action. If the handle does not operate normally, the unit appears damaged, or the agent does not discharge, do not waste time struggling with it; retreat and use the evacuation procedure.",
+          "SWEEP: Move the nozzle slowly from side to side across the base of the fire, covering the burning area. Continue only while the fire remains small, the agent is discharging effectively and your exit remains clear. Stop immediately if flames grow, smoke increases or heat becomes intense.",
+          "Different extinguishers behave differently. Water, foam, dry powder, carbon dioxide and wet chemical units are not interchangeable. Use only the type and rating identified as suitable on the extinguisher label and in the site's fire plan. If the fire type or unit suitability is uncertain, do not attempt to use it.",
+          "Electrical equipment that may still be energised requires special care. Never use water or an extinguisher whose label does not approve it for that hazard. Isolate the power only if this can be done safely by an authorised person; never touch damaged cables, equipment or a person in contact with electricity.",
+          "Cooking oil and fat fires, flammable gas fires and combustible-metal fires can be especially dangerous. Do not use water on burning cooking oil. Do not extinguish a gas flame if the fuel supply cannot be safely controlled, because unburned gas may accumulate. Metal fires need a specifically rated Class D agent. Guards should evacuate and call trained responders unless specifically trained and equipped under the site's plan.",
+          "Be aware of agent-specific hazards. A carbon dioxide horn can become extremely cold; avoid touching the discharge horn during use. Carbon dioxide can displace oxygen, so it is hazardous in small or poorly ventilated spaces. Dry powder can create a dense cloud, reduce visibility and irritate breathing. Follow the label and training.",
+          "If the fire is not controlled quickly, the extinguisher empties, the discharge stops, the route becomes threatened or you feel unsafe, stop immediately. Leave by the safe route, close doors behind you if safe to do so, guide others to the assembly point and report any missing persons to the incident controller.",
+          "After a small fire appears extinguished, do not assume the danger has passed. Keep people away and watch from a safe location for signs of re-ignition. Do not touch hot material or restart equipment. Fire services or authorised personnel should confirm the area is safe before normal activity resumes.",
+          "Report every extinguisher use, even a short discharge. Tell the supervisor which unit was used, its location, the fire type, the actions taken and any injury or damage. A used or partly discharged extinguisher must be removed from service and inspected, refilled or replaced by a competent person before it is returned to its designated position.",
+          "A guard's role is disciplined, early action—not heroics. Know the alarm points, exits, assembly point, emergency numbers, extinguisher locations and site-specific instructions during induction. Attend drills, report blocked access or missing equipment, and never attempt maintenance or refilling unless authorised and qualified."
         ],
         "hi": [
-          "अग्निशामक का उपयोग केवल उस छोटी आग पर करें जो अभी शुरू हुई हो, और केवल तब जब आपके पीछे निकलने का साफ़ रास्ता हो। अगर आग कूड़ेदान से बड़ी है या कमरे में धुआँ भर रहा है, तो वहाँ से निकलें और अलार्म बजाएं।",
-          "PASS का मतलब है: खींचें (Pull), निशाना लगाएं (Aim), दबाएं (Squeeze), घुमाएं (Sweep)। सेफ़्टी पिन खींचें। नोज़ल का निशाना लपटों पर नहीं, आग की जड़ पर लगाएं। हैंडल दबाएं। आग बुझने तक नोज़ल को दाएँ-बाएँ घुमाते रहें।",
-          "लगभग दो से तीन मीटर दूर खड़े हों और पीठ अपने भागने के रास्ते की ओर रखें। लपटें बुझने के बाद भी उस जगह पर नज़र रखें कि आग दोबारा न भड़के, और अग्निशामक के उपयोग की सूचना दें ताकि उसे दोबारा भरा जा सके।"
+          "अग्निशामक यंत्र छोटी और अभी-अभी शुरू हुई आग पर प्रारंभिक कार्रवाई के लिए होता है। यह भवन के फायर अलार्म, निकासी योजना या अग्निशमन सेवा का विकल्प नहीं है। सुरक्षा गार्ड की पहली जिम्मेदारी लोगों की सुरक्षा, अलार्म देना और स्थल की आपातकालीन प्रक्रिया का पालन करना है।",
+          "किसी भी कार्रवाई पर विचार करने से पहले निर्धारित प्रक्रिया के अनुसार अलार्म बजाएं और कंट्रोल रूम या सुपरवाइज़र को सूचना दें। तय आपातकालीन व्यवस्था से अग्निशमन सेवा को बुलाएं। अग्निशामक ढूँढ़ने या चलाने के लिए अलार्म अथवा निकासी में देरी न करें।",
+          "अग्निशामक का उपयोग तभी करें जब आग छोटी और सीमित हो, आपको उस उपकरण का प्रशिक्षण या स्पष्ट निर्देश मिला हो, यंत्र आग के प्रकार के लिए उपयुक्त हो और कार्रवाई में आप या अन्य लोग खतरे में न पड़ें। इनमें से कोई भी शर्त पूरी न हो तो पीछे हटें और निकासी करें।",
+          "अपने पीछे निकलने का रास्ता हमेशा खुला रखें। ऐसी जगह न जाएँ जहाँ आग और निकास के बीच आप फँस जाएँ। धुएँ से भरे कमरे, अत्यधिक गर्म या तेजी से बिगड़ते क्षेत्र और कम होती दृश्यता वाली जगह में प्रवेश न करें। धुआँ और जहरीली गैसें व्यक्ति को बहुत जल्दी अक्षम कर सकती हैं।",
+          "PASS कई पोर्टेबल अग्निशामकों के लिए सिखाया जाने वाला क्रम है: Pull, Aim, Squeeze और Sweep। यह याद रखने की विधि है, हर आग से लड़ने की अनुमति नहीं। यंत्र का लेबल पढ़ें और निर्माता के निर्देश मानें, क्योंकि संचालन और सुरक्षित दूरी मॉडल तथा एजेंट के अनुसार बदल सकती है।",
+          "PULL यानी पिन खींचना: यदि लेबल में निर्देश हो तो यंत्र को सीधा रखें। यूनिट पर बताए तरीके से सेफ्टी पिन या टैम्पर सील हटाएँ। कुछ मॉडलों में पहले क्लिप या लॉक खोलना पड़ता है। डिस्चार्ज हॉर्न या नोज़ल को अपनी या किसी दूसरे व्यक्ति की ओर न करें।",
+          "AIM यानी निशाना लगाना: नोज़ल या होज़ को आग की लपटों के ऊपर नहीं, बल्कि उस आधार की ओर करें जहाँ ईंधन जल रहा है। लेबल पर दी गई सुरक्षित दूरी बनाए रखें। पहली बार एजेंट असरदार न लगे तो केवल इसी कारण आग के और पास न जाएँ।",
+          "SQUEEZE यानी हैंडल दबाना: एजेंट छोड़ने के लिए ऑपरेटिंग हैंडल दबाएँ। नियंत्रित और मजबूत दबाव दें। यदि हैंडल सामान्य रूप से काम न करे, यंत्र क्षतिग्रस्त दिखे या एजेंट बाहर न आए, तो उससे जूझते हुए समय न गँवाएँ; पीछे हटें और निकासी प्रक्रिया अपनाएँ।",
+          "SWEEP यानी दाएँ-बाएँ घुमाना: नोज़ल को आग के आधार पर धीरे-धीरे एक ओर से दूसरी ओर घुमाएँ, ताकि जलते हुए क्षेत्र को कवर किया जा सके। यह तभी जारी रखें जब आग छोटी हो, एजेंट प्रभावी ढंग से निकल रहा हो और निकास खुला हो। लपटें बढ़ें, धुआँ बढ़े या गर्मी तेज हो तो तुरंत रुकें।",
+          "अलग-अलग अग्निशामक अलग तरीके से काम करते हैं। पानी, फोम, ड्राई पाउडर, कार्बन डाइऑक्साइड और वेट केमिकल एक-दूसरे के विकल्प नहीं हैं। केवल वही प्रकार और रेटिंग इस्तेमाल करें जिसे यंत्र के लेबल और स्थल की अग्नि योजना में उपयुक्त बताया गया हो। आग का प्रकार या यंत्र की उपयुक्तता स्पष्ट न हो तो उपयोग न करें।",
+          "यदि बिजली के उपकरण में करंट हो सकता है तो विशेष सावधानी जरूरी है। पानी या ऐसा यंत्र कभी न चलाएँ जिसके लेबल पर उस खतरे के लिए अनुमति न हो। बिजली अलग करना केवल अधिकृत व्यक्ति ही करे और वह भी तभी जब सुरक्षित हो। क्षतिग्रस्त तार, उपकरण या बिजली के संपर्क में आए व्यक्ति को न छुएँ।",
+          "खाना पकाने के तेल या वसा, ज्वलनशील गैस और धातु की आग विशेष रूप से खतरनाक हो सकती है। जलते तेल पर पानी न डालें। यदि गैस की आपूर्ति सुरक्षित रूप से बंद नहीं की जा सकती तो गैस की लौ न बुझाएँ, क्योंकि बिना जली गैस जमा हो सकती है। धातु की आग के लिए विशेष Class D एजेंट चाहिए। स्थल की योजना के अंतर्गत विशेष प्रशिक्षण और उपकरण न हों तो लोगों को निकालें और प्रशिक्षित दल को बुलाएँ।",
+          "एजेंट से जुड़े जोखिम समझें। कार्बन डाइऑक्साइड का हॉर्न बहुत ठंडा हो सकता है; उपयोग के दौरान उसे न छुएँ। कार्बन डाइऑक्साइड छोटी या कम हवादार जगह में ऑक्सीजन घटा सकती है। ड्राई पाउडर का घना बादल दृश्यता कम कर सकता है और साँस में जलन पैदा कर सकता है। लेबल और प्रशिक्षण का पालन करें।",
+          "यदि आग जल्दी नियंत्रित न हो, यंत्र खाली हो जाए, एजेंट निकलना बंद हो जाए, निकास खतरे में पड़ जाए या आपको असुरक्षित लगे तो तुरंत प्रयास रोकें। सुरक्षित रास्ते से बाहर निकलें, यदि सुरक्षित हो तो पीछे दरवाज़े बंद करें, लोगों को असेंबली पॉइंट तक पहुँचाएँ और लापता व्यक्तियों की सूचना घटना नियंत्रक को दें।",
+          "छोटी आग बुझती हुई दिखे तब भी यह न मानें कि खतरा समाप्त हो गया है। लोगों को दूर रखें और सुरक्षित स्थान से दोबारा आग भड़कने के संकेत देखें। गर्म सामग्री को न छुएँ और उपकरण दोबारा चालू न करें। सामान्य गतिविधि शुरू होने से पहले अग्निशमन सेवा या अधिकृत कर्मियों को क्षेत्र सुरक्षित घोषित करना चाहिए।",
+          "अग्निशामक का थोड़ा-सा भी उपयोग हो तो उसकी रिपोर्ट करें। सुपरवाइज़र को बताएं कि कौन-सा यंत्र, किस स्थान पर इस्तेमाल हुआ, आग किस प्रकार की थी, क्या कार्रवाई की गई और कोई चोट या नुकसान हुआ या नहीं। इस्तेमाल हुआ या आंशिक रूप से खाली यंत्र सेवा से हटाया जाए और सक्षम व्यक्ति से जाँच, रिफिल या बदलवाने के बाद ही वापस रखा जाए।",
+          "गार्ड की भूमिका अनुशासित और समय पर कार्रवाई करना है, हीरो बनना नहीं। प्रशिक्षण के समय अलार्म पॉइंट, निकास, असेंबली पॉइंट, आपातकालीन नंबर, अग्निशामक के स्थान और स्थल के विशेष निर्देश जानें। मॉक ड्रिल में भाग लें, रास्ता बंद होने या उपकरण गायब होने की सूचना दें और अनुमति व योग्यता के बिना मरम्मत या रिफिल न करें।"
         ]
       },
       "keyPoints": {
         "en": [
-          "Pull, Aim, Squeeze, Sweep.",
-          "Aim at the base of the fire.",
-          "Always keep an exit behind you. Do not fight a large fire."
+          "Raise the alarm and call for help before any attempt; never delay evacuation.",
+          "PASS means Pull, Aim at the base, Squeeze and Sweep.",
+          "Attempt only a small, incipient fire with a suitable labelled extinguisher and a clear exit behind you.",
+          "Follow the unit label and training; safe distance and operating details vary by model.",
+          "Never use water on burning cooking oil or on electrical equipment that may be live.",
+          "Withdraw if smoke, heat or flames increase, the extinguisher fails, or your escape route is threatened.",
+          "Keep people away after the flames disappear; watch for re-ignition from a safe place.",
+          "Report every use; a discharged extinguisher must be serviced or replaced by a competent person."
         ],
         "hi": [
-          "खींचें, निशाना लगाएं, दबाएं, घुमाएं।",
-          "आग की जड़ पर निशाना लगाएं।",
-          "हमेशा पीछे निकास रखें। बड़ी आग से न लड़ें।"
+          "किसी भी प्रयास से पहले अलार्म दें और सहायता बुलाएँ; निकासी में कभी देरी न करें।",
+          "PASS का अर्थ है पिन खींचना, आग के आधार पर निशाना लगाना, हैंडल दबाना और दाएँ-बाएँ घुमाना।",
+          "केवल छोटी शुरुआती आग पर, उपयुक्त लेबल वाले यंत्र से और पीछे खुला निकास होने पर ही प्रयास करें।",
+          "यंत्र के लेबल और प्रशिक्षण का पालन करें; सुरक्षित दूरी और संचालन मॉडल के अनुसार बदलते हैं।",
+          "जलते खाना पकाने के तेल या संभवतः चालू बिजली के उपकरण पर पानी का उपयोग न करें।",
+          "धुआँ, गर्मी या लपटें बढ़ें, यंत्र काम न करे या निकास खतरे में हो तो पीछे हटें।",
+          "लपटें बुझने के बाद लोगों को दूर रखें और सुरक्षित स्थान से दोबारा आग भड़कने पर नज़र रखें।",
+          "हर उपयोग की रिपोर्ट करें; इस्तेमाल हुए यंत्र की सर्विस या बदलाव सक्षम व्यक्ति से करवाएँ।"
         ]
       },
       "scenario": {
         "title": {
-          "en": "Fire in a lobby dustbin",
-          "hi": "लॉबी के कूड़ेदान में आग"
+          "en": "A small paper-bin fire near reception",
+          "hi": "रिसेप्शन के पास कागज़ के डिब्बे में छोटी आग"
         },
         "text": {
-          "en": "A discarded cigarette sets a lobby dustbin on fire. The flames are small and the exit is behind you. You pull the pin, aim at the base, squeeze and sweep. The fire goes out in seconds. You then inform your supervisor and note the incident in the register.",
-          "hi": "फेंकी हुई सिगरेट से लॉबी के कूड़ेदान में आग लग जाती है। लपटें छोटी हैं और आपके पीछे निकास है। आप पिन खींचते हैं, जड़ पर निशाना लगाते हैं, हैंडल दबाते हैं और घुमाते हैं। आग कुछ सेकंड में बुझ जाती है। इसके बाद आप सुपरवाइज़र को बताते हैं और घटना रजिस्टर में दर्ज करते हैं।"
+          "en": "A paper bin near reception catches fire. You activate the alarm, inform the control room and check that people are moving away. The fire is still small, the correct labelled extinguisher is immediately available, you have been trained to use it and the exit is clear behind you. You follow the unit label and PASS: pull the pin, aim at the base, squeeze and sweep. When smoke begins to thicken, you stop, withdraw and keep the area clear. You report the extinguisher use and incident to the supervisor. The unit is taken out of service for competent inspection and refill.",
+          "hi": "रिसेप्शन के पास रखे कागज़ के डिब्बे में आग लग जाती है। आप अलार्म सक्रिय करते हैं, कंट्रोल रूम को सूचना देते हैं और देखते हैं कि लोग दूर जा रहे हैं। आग अभी छोटी है, सही लेबल वाला अग्निशामक पास में है, आपको उसका प्रशिक्षण मिला है और पीछे का निकास खुला है। आप यंत्र के निर्देश और PASS क्रम का पालन करते हैं: पिन खींचते हैं, आधार पर निशाना लगाते हैं, हैंडल दबाते हैं और नोज़ल घुमाते हैं। धुआँ घना होने लगता है तो आप प्रयास रोककर पीछे हटते हैं और क्षेत्र खाली रखते हैं। आप सुपरवाइज़र को उपयोग और घटना की रिपोर्ट देते हैं। यंत्र को सक्षम व्यक्ति की जाँच और रिफिल के लिए सेवा से हटाया जाता है।"
         }
       },
       "summary": {
-        "en": "PASS works on small fires only. Aim low, stay at a safe distance and never block your own escape.",
-        "hi": "PASS केवल छोटी आग पर काम करता है। नीचे निशाना लगाएं, सुरक्षित दूरी रखें और अपना निकलने का रास्ता कभी बंद न होने दें।"
+        "en": "PASS is a controlled method for a suitable extinguisher on a small, early-stage fire—not a reason to take risks. Raise the alarm first, keep an exit behind you, follow the label and withdraw as soon as conditions worsen. Report every use.",
+        "hi": "PASS छोटी शुरुआती आग पर उपयुक्त अग्निशामक चलाने की नियंत्रित विधि है, जोखिम लेने का कारण नहीं। पहले अलार्म दें, पीछे निकास खुला रखें, लेबल के निर्देश मानें और स्थिति बिगड़ते ही पीछे हटें। हर उपयोग की रिपोर्ट करें।"
       }
     },
     {
