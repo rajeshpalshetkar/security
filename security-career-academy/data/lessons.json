@@ -1902,6 +1902,91 @@
         "en": "Site inspection checks whether real practices match the approved security plan, post orders and SOPs. Inspect people, posts, equipment, access controls, emergency readiness and records. Report facts rather than blame, prioritise risk, assign corrective actions and verify completion. Consistent inspection and clear instructions make security operations safer, measurable and more reliable.",
         "hi": "साइट निरीक्षण में जांचा जाता है कि वास्तविक कामकाज स्वीकृत सुरक्षा योजना, पोस्ट ऑर्डर और SOP के अनुसार है या नहीं। कर्मचारियों, पोस्ट, उपकरण, प्रवेश नियंत्रण, आपात तैयारी और रिकॉर्ड की जांच करें। दोषारोपण के बजाय तथ्य लिखें, जोखिम को प्राथमिकता दें, सुधार की जिम्मेदारी तय करें और पूरा होने की पुष्टि करें। नियमित निरीक्षण और स्पष्ट निर्देश सुरक्षा व्यवस्था को अधिक सुरक्षित, मापने योग्य और भरोसेमंद बनाते हैं।"
       }
+    },
+    {
+      "id": "sv-l5",
+      "courseId": "supervisor-001",
+      "durationMinutes": 22,
+      "title": {
+        "en": "Client Coordination and Complaint Handling",
+        "hi": "क्लाइंट समन्वय और शिकायत निवारण"
+      },
+      "body": {
+        "en": [
+          "A security supervisor represents the security operation in daily contact with the client, facility team, residents, employees, visitors and service partners. Good coordination builds confidence because people receive clear information, timely updates and consistent action. The supervisor must remain professional even when the client is upset or an issue cannot be resolved immediately.",
+          "Understand who the authorised client representatives are and what decisions each person can make. Maintain an updated contact and escalation list for routine matters, urgent security concerns, facilities issues and emergencies. Do not share confidential information or accept operational changes from an unknown person without verifying authority through the approved channel.",
+          "Agree on the communication method and reporting frequency with the client. Routine updates may be shared through an approved email, meeting, log or official messaging group. Urgent matters should use the designated phone or emergency channel. Avoid mixing personal conversations with official reporting, and keep a record of important instructions and decisions.",
+          "Listen carefully before responding to a complaint. Allow the person to explain what happened without interruption. Note the date, time, location, people involved, what was expected and what actually occurred. Ask neutral questions to clarify facts, but do not argue, blame a guard immediately or promise an outcome before checking.",
+          "Acknowledge the concern respectfully. A useful response is to confirm that the issue has been understood and explain the next step. Acknowledgement does not mean admitting fault before investigation. Avoid dismissive language such as 'this is not our problem' or defensive statements that make the person feel ignored.",
+          "Classify the complaint by subject and urgency. It may concern access control, visitor behaviour, staff conduct, response delay, parking, delivery movement, patrol coverage, lost property, safety hazards or communication. A complaint involving immediate danger, violence, fire, medical emergency or a serious security breach must be handled through the emergency procedure first, not left in a routine complaint queue.",
+          "Take immediate steps to make the situation safe. If a hazard is present, warn affected people, protect the area within your authority and contact the relevant emergency or technical team. Do not put a guard or complainant at risk to gather information. Preserve the scene and relevant records when an incident may require formal investigation.",
+          "Check evidence before deciding what happened. Review the duty roster, visitor or vehicle register, occurrence book, patrol record, radio log, access-control record and available CCTV through authorised personnel and procedures. Speak separately with relevant staff and witnesses where appropriate. CCTV and personal records must only be accessed or shared by authorised persons and for a legitimate purpose.",
+          "Separate facts, explanations and assumptions in your notes. Record what each person directly observed, what was reported by someone else and what remains unverified. Do not alter registers, delete messages or coach witnesses to give a particular version. If records need correction, follow the official correction procedure and preserve the audit trail.",
+          "Resolve matters within your authority and the agreed service standards. For example, you may clarify a visitor-entry process, arrange a refresher briefing, correct a roster communication or request a maintenance inspection. Do not promise compensation, disciplinary action, policy exceptions or technical repairs unless you are authorised to approve them.",
+          "When the matter belongs to another department, coordinate rather than simply forwarding the complaint. Identify the responsible person, share only necessary details, agree on the next action and follow up. For a damaged access reader, for example, inform facilities or the authorised technical team, arrange an approved temporary control and keep the client informed until normal operation is confirmed.",
+          "Communicate progress even when a final solution takes time. Tell the complainant who is handling the matter, what action has been taken and when the next update is expected. If a deadline cannot be met, explain the reason and provide a revised update time. Never claim that an issue is fixed until the responsible person has verified it.",
+          "Close the complaint only after checking the outcome. Confirm whether the immediate risk was controlled, the corrective action was completed and the complainant or authorised client contact was updated. Record the closure date, action taken and any pending preventive measure. If the person is not satisfied, explain the escalation route without becoming argumentative.",
+          "Look for repeated complaints and underlying causes. Similar complaints about visitor delays may indicate unclear approval steps, poor shift handover or insufficient staffing at peak times. A recurring equipment complaint may require preventive maintenance. Use trends to recommend training, process changes or resources rather than treating every report as an isolated event.",
+          "Protect privacy and maintain a respectful boundary. Share complaint details only with people who need them to investigate or resolve the issue. Do not discuss allegations in public, circulate personal details in informal groups or retaliate against someone for raising a concern. Follow the organisation's confidentiality, record-retention and grievance procedures.",
+          "Maintain a professional service attitude while preserving security standards. Be calm, courteous, factual and solution-focused. A client request must still be checked against site rules, law and safety requirements. If an instruction conflicts with an approved security procedure, explain the risk respectfully and seek clarification from the authorised decision-maker rather than silently ignoring the procedure.",
+          "At the end of a significant complaint, review what the team can learn. Brief the relevant guards on the corrected process without exposing private details, update the appropriate post instruction through the authorised route and monitor whether the problem returns. Effective complaint handling is not just about ending a difficult conversation; it is about restoring confidence and preventing recurrence."
+        ],
+        "hi": [
+          "सिक्योरिटी सुपरवाइज़र रोजमर्रा के काम में क्लाइंट, फैसिलिटी टीम, निवासी, कर्मचारी, विजिटर और सेवा भागीदारों के सामने सुरक्षा व्यवस्था का प्रतिनिधित्व करता है। अच्छा समन्वय भरोसा बनाता है, क्योंकि लोगों को स्पष्ट जानकारी, समय पर अपडेट और एकसमान कार्रवाई मिलती है। क्लाइंट नाराज हो या समस्या तुरंत हल न हो सके, तब भी सुपरवाइज़र को पेशेवर रहना चाहिए।",
+          "समझें कि क्लाइंट के अधिकृत प्रतिनिधि कौन हैं और कौन व्यक्ति किस प्रकार का निर्णय ले सकता है। सामान्य मामलों, जरूरी सुरक्षा चिंता, फैसिलिटी समस्या और आपात स्थिति के लिए अपडेटेड संपर्क तथा एस्केलेशन सूची रखें। गोपनीय जानकारी साझा न करें और स्वीकृत माध्यम से अधिकार की पुष्टि किए बिना किसी अनजान व्यक्ति का ऑपरेशनल बदलाव स्वीकार न करें।",
+          "क्लाइंट के साथ संचार का माध्यम और रिपोर्टिंग की आवृत्ति तय करें। सामान्य अपडेट स्वीकृत ईमेल, मीटिंग, लॉग या आधिकारिक मैसेजिंग ग्रुप से दिए जा सकते हैं। जरूरी मामलों में निर्धारित फोन या आपात चैनल इस्तेमाल करें। निजी बातचीत को आधिकारिक रिपोर्टिंग से अलग रखें और महत्वपूर्ण निर्देशों तथा निर्णयों का रिकॉर्ड बनाएं।",
+          "शिकायत का जवाब देने से पहले ध्यान से सुनें। व्यक्ति को बिना बीच में रोके घटना बताने दें। तारीख, समय, स्थान, संबंधित लोग, क्या अपेक्षित था और वास्तव में क्या हुआ, यह नोट करें। तथ्य स्पष्ट करने के लिए निष्पक्ष प्रश्न पूछें, लेकिन बहस न करें, तुरंत गार्ड को दोषी न ठहराएं और जांच से पहले परिणाम का वादा न करें।",
+          "चिंता को सम्मानपूर्वक स्वीकार करें। उपयोगी जवाब यह है कि आपने समस्या समझ ली है और अगला कदम क्या होगा, यह बताएं। शिकायत स्वीकार करना जांच से पहले गलती मान लेना नहीं है। 'यह हमारी समस्या नहीं है' जैसे टालने वाले या रक्षात्मक वाक्य न बोलें, जिनसे व्यक्ति को लगे कि उसकी बात अनसुनी की जा रही है।",
+          "शिकायत को विषय और तात्कालिकता के अनुसार वर्गीकृत करें। मामला प्रवेश नियंत्रण, विजिटर व्यवहार, स्टाफ आचरण, प्रतिक्रिया में देरी, पार्किंग, डिलीवरी आवागमन, पेट्रोलिंग, खोई वस्तु, सुरक्षा खतरे या संचार से जुड़ा हो सकता है। तत्काल खतरे, हिंसा, आग, मेडिकल इमरजेंसी या गंभीर सुरक्षा उल्लंघन की स्थिति में पहले आपात प्रक्रिया अपनाएं; इसे सामान्य शिकायत सूची में लंबित न रखें।",
+          "स्थिति को सुरक्षित बनाने के लिए तुरंत कदम उठाएं। खतरा मौजूद हो तो प्रभावित लोगों को चेतावनी दें, अपने अधिकार के भीतर क्षेत्र को सुरक्षित करें और संबंधित आपातकालीन या तकनीकी टीम से संपर्क करें। जानकारी जुटाने के लिए किसी गार्ड या शिकायतकर्ता को जोखिम में न डालें। औपचारिक जांच की संभावना हो तो घटनास्थल और संबंधित रिकॉर्ड सुरक्षित रखें।",
+          "निष्कर्ष निकालने से पहले उपलब्ध प्रमाण जांचें। ड्यूटी रोस्टर, विजिटर या वाहन रजिस्टर, ऑकरेन्स बुक, पेट्रोलिंग रिकॉर्ड, रेडियो लॉग, एक्सेस कंट्रोल रिकॉर्ड और अधिकृत प्रक्रिया के तहत उपलब्ध CCTV देखें। जरूरत के अनुसार संबंधित कर्मचारियों और गवाहों से अलग-अलग बात करें। CCTV और निजी रिकॉर्ड केवल अधिकृत व्यक्ति, वैध उद्देश्य और स्वीकृत प्रक्रिया से देखें या साझा करें।",
+          "अपने नोट्स में तथ्य, स्पष्टीकरण और अनुमान अलग रखें। किस व्यक्ति ने स्वयं क्या देखा, किसने किसी दूसरे से जानकारी पाई और कौन-सी बात अभी पुष्ट नहीं है, यह स्पष्ट लिखें। रजिस्टर न बदलें, संदेश न मिटाएं और गवाहों को किसी खास बयान के लिए न सिखाएं। रिकॉर्ड सुधारना हो तो आधिकारिक प्रक्रिया अपनाएं और ऑडिट रिकॉर्ड सुरक्षित रखें।",
+          "अपने अधिकार और तय सेवा मानकों के भीतर समस्या हल करें। उदाहरण के लिए विजिटर प्रवेश प्रक्रिया समझाना, दोबारा ब्रीफिंग कराना, रोस्टर की सूचना सुधारना या मेंटेनेंस निरीक्षण मांगना आपके दायरे में हो सकता है। अनुमति के बिना मुआवजे, अनुशासनात्मक कार्रवाई, नीति में छूट या तकनीकी मरम्मत का वादा न करें।",
+          "समस्या दूसरे विभाग की हो तो केवल शिकायत आगे भेजकर जिम्मेदारी समाप्त न करें। जिम्मेदार व्यक्ति पहचानें, जरूरी जानकारी साझा करें, अगली कार्रवाई तय करें और फॉलो-अप करें। एक्सेस रीडर खराब हो तो फैसिलिटी या अधिकृत तकनीकी टीम को बताएं, स्वीकृत अस्थायी नियंत्रण लगवाएं और सामान्य व्यवस्था बहाल होने की पुष्टि तक क्लाइंट को अपडेट देते रहें।",
+          "अंतिम समाधान में समय लगे तब भी प्रगति की जानकारी दें। शिकायतकर्ता को बताएं कि मामला कौन संभाल रहा है, अब तक क्या कार्रवाई हुई है और अगला अपडेट कब मिलेगा। तय समय में काम पूरा न हो सके तो कारण बताकर नया अपडेट समय दें। जिम्मेदार व्यक्ति की पुष्टि के बिना समस्या ठीक होने का दावा न करें।",
+          "समाधान की पुष्टि के बाद ही शिकायत बंद करें। जांचें कि तत्काल जोखिम नियंत्रित हुआ, सुधारात्मक कार्रवाई पूरी हुई और शिकायतकर्ता या अधिकृत क्लाइंट प्रतिनिधि को अपडेट मिला। बंद करने की तारीख, कार्रवाई और लंबित रोकथाम उपाय दर्ज करें। व्यक्ति संतुष्ट न हो तो बहस किए बिना एस्कलेशन का रास्ता समझाएं।",
+          "बार-बार आने वाली शिकायतों और उनके मूल कारणों को पहचानें। विजिटर की देरी की शिकायत से अनुमति प्रक्रिया अस्पष्ट होना, खराब हैंडओवर या व्यस्त समय में कम स्टाफ का पता चल सकता है। उपकरण संबंधी बार-बार की शिकायत के लिए प्रिवेंटिव मेंटेनेंस जरूरी हो सकता है। हर शिकायत को अलग घटना मानने के बजाय प्रशिक्षण, प्रक्रिया या संसाधन सुधार की सिफारिश करें।",
+          "गोपनीयता और सम्मानजनक व्यवहार बनाए रखें। शिकायत का विवरण केवल उन्हीं लोगों को दें जिन्हें जांच या समाधान के लिए जरूरत है। सार्वजनिक जगह पर आरोपों की चर्चा न करें, अनौपचारिक ग्रुप में निजी विवरण न फैलाएं और शिकायत करने वाले व्यक्ति के खिलाफ बदले की कार्रवाई न करें। संगठन की गोपनीयता, रिकॉर्ड रखने और शिकायत प्रक्रिया का पालन करें।",
+          "सुरक्षा मानकों को बनाए रखते हुए सेवा भाव रखें। शांत, विनम्र, तथ्यात्मक और समाधान-केंद्रित रहें। क्लाइंट के अनुरोध को भी साइट नियम, कानून और सुरक्षा आवश्यकताओं के अनुसार जांचना जरूरी है। कोई निर्देश स्वीकृत सुरक्षा प्रक्रिया से टकराए तो जोखिम सम्मानपूर्वक समझाएं और प्रक्रिया को चुपचाप अनदेखा करने के बजाय अधिकृत निर्णयकर्ता से स्पष्टीकरण लें।",
+          "महत्वपूर्ण शिकायत के बाद टीम के लिए सीख की समीक्षा करें। निजी विवरण उजागर किए बिना संबंधित गार्डों को सही प्रक्रिया समझाएं, अधिकृत माध्यम से संबंधित पोस्ट निर्देश अपडेट करें और देखें कि समस्या दोबारा तो नहीं आती। प्रभावी शिकायत निवारण केवल कठिन बातचीत समाप्त करना नहीं, बल्कि भरोसा बहाल करना और समस्या की पुनरावृत्ति रोकना है।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Know authorised client contacts, decision limits and the correct escalation route.",
+          "Listen without interruption; record time, place, people, expectation and actual event.",
+          "Acknowledge the concern respectfully without making unverified promises or admissions.",
+          "Prioritise emergencies and immediate safety risks before routine complaint handling.",
+          "Check authorised records and evidence; distinguish facts from assumptions.",
+          "Resolve within your authority and coordinate actively with the responsible department.",
+          "Give progress updates and close only after corrective action and communication are verified.",
+          "Protect privacy, analyse recurring causes and use complaints to improve service."
+        ],
+        "hi": [
+          "क्लाइंट के अधिकृत संपर्क, निर्णय की सीमा और सही एस्केलेशन प्रक्रिया जानें।",
+          "बिना टोके सुनें; समय, स्थान, संबंधित व्यक्ति, अपेक्षा और वास्तविक घटना दर्ज करें।",
+          "बिना पुष्ट जानकारी के वादा या गलती स्वीकार किए बिना चिंता को सम्मान से स्वीकार करें।",
+          "सामान्य शिकायत से पहले आपात स्थिति और तत्काल सुरक्षा जोखिम संभालें।",
+          "अधिकृत रिकॉर्ड और प्रमाण जांचें; तथ्य तथा अनुमान अलग रखें।",
+          "अपने अधिकार में समाधान करें और जिम्मेदार विभाग से सक्रिय समन्वय रखें।",
+          "प्रगति अपडेट दें और सुधार तथा सूचना की पुष्टि के बाद ही शिकायत बंद करें।",
+          "गोपनीयता रखें, बार-बार के कारण पहचानें और शिकायतों से सेवा सुधारें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "A Resident Complains About an Unverified Delivery Entry",
+          "hi": "बिना पुष्टि डिलीवरी प्रवेश पर निवासी की शिकायत"
+        },
+        "text": {
+          "en": "A resident tells the supervisor that a delivery worker was allowed beyond the designated point without approval. The supervisor listens, notes the approximate time and location, and acknowledges the concern. The supervisor checks the visitor or delivery register, available access record and the duty deployment through authorised channels, then speaks separately with the guard and relevant staff. The review shows that the approval call was not recorded clearly. The supervisor informs the authorised client contact, reinforces the verification and recording steps in a team briefing, and asks the responsible manager to review whether the process needs clarification. The resident receives an update, and the complaint is closed only after the corrective action and follow-up check are recorded. The supervisor does not disclose another employee's private details or make a disciplinary promise.",
+          "hi": "एक निवासी सुपरवाइज़र से शिकायत करता है कि डिलीवरी कर्मचारी को अनुमति के बिना निर्धारित स्थान से आगे जाने दिया गया। सुपरवाइज़र उसकी बात सुनता है, अनुमानित समय और स्थान नोट करता है तथा चिंता को स्वीकार करता है। वह अधिकृत माध्यम से विजिटर या डिलीवरी रजिस्टर, उपलब्ध एक्सेस रिकॉर्ड और ड्यूटी तैनाती जांचता है, फिर गार्ड और संबंधित कर्मचारियों से अलग-अलग बात करता है। जांच में पता चलता है कि अनुमति के लिए किया गया फोन स्पष्ट रूप से दर्ज नहीं हुआ था। सुपरवाइज़र अधिकृत क्लाइंट प्रतिनिधि को जानकारी देता है, टीम ब्रीफिंग में सत्यापन और रिकॉर्डिंग के चरण दोबारा समझाता है तथा जिम्मेदार मैनेजर से प्रक्रिया स्पष्ट करने की जरूरत की समीक्षा करने को कहता है। निवासी को अपडेट दिया जाता है और सुधार तथा फॉलो-अप जांच दर्ज होने के बाद ही शिकायत बंद होती है। सुपरवाइज़र किसी कर्मचारी की निजी जानकारी साझा नहीं करता और अनुशासनात्मक कार्रवाई का वादा नहीं करता।"
+        }
+      },
+      "summary": {
+        "en": "Effective client coordination depends on listening, clear communication, verified facts, timely updates and respectful follow-through. Classify complaints by risk, protect people first, investigate through authorised records and resolve within your authority. Coordinate with other departments, document corrective action, protect privacy and use recurring complaints to improve the security service.",
+        "hi": "प्रभावी क्लाइंट समन्वय सुनने, स्पष्ट संवाद, पुष्ट तथ्यों, समय पर अपडेट और सम्मानजनक फॉलो-अप पर निर्भर करता है। शिकायत को जोखिम के अनुसार वर्गीकृत करें, पहले लोगों की सुरक्षा करें, अधिकृत रिकॉर्ड से जांच करें और अपने अधिकार में समाधान करें। दूसरे विभागों से समन्वय रखें, सुधार दर्ज करें, गोपनीयता बचाएं और बार-बार आने वाली शिकायतों से सुरक्षा सेवा बेहतर बनाएं।"
+      }
     }
   ]
 }
