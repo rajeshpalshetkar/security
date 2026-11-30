@@ -1819,6 +1819,89 @@
         "en": "A useful guard briefing is prepared, specific, two-way and recorded where required. Explain deployment, post orders, current risks, communication and professional conduct. Check understanding, correct issues respectfully and follow up during the shift. Consistent briefings help every guard work with clarity, discipline and confidence.",
         "hi": "अच्छी गार्ड ब्रीफिंग तैयारी के साथ, स्पष्ट, संवादपूर्ण और जहां जरूरी हो वहां रिकॉर्ड की जाती है। तैनाती, पोस्ट ऑर्डर, मौजूदा जोखिम, संचार और व्यावसायिक व्यवहार समझाएं। समझ की जांच करें, समस्याओं को सम्मानपूर्वक सुधारें और शिफ्ट के दौरान पालन देखें। नियमित ब्रीफिंग से हर गार्ड स्पष्टता, अनुशासन और आत्मविश्वास के साथ काम करता है।"
       }
+    },
+    {
+      "id": "sv-l4",
+      "courseId": "supervisor-001",
+      "durationMinutes": 23,
+      "title": {
+        "en": "Site Inspection, Post Orders and SOP",
+        "hi": "साइट निरीक्षण, पोस्ट ऑर्डर और SOP"
+      },
+      "body": {
+        "en": [
+          "A security supervisor must know whether the site is being protected in the way the organisation has approved. Site inspection is a planned check of people, posts, equipment, access points, records and working practices. It is not simply a walk around to find mistakes. Its purpose is to identify risk early, confirm standards and ensure that guards can perform their duties safely and consistently.",
+          "Begin with the site's security plan and risk assessment. Understand the property layout, entry and exit points, restricted areas, emergency routes, vulnerable locations, operating hours and client-specific requirements. A supervisor who does not understand the site cannot reliably judge whether a post is properly staffed or whether an instruction is being followed.",
+          "A post order is a written instruction for a particular security post. It explains the post's purpose, location, responsibilities, routine checks, reporting line, equipment and actions in common situations. Post orders should be clear enough that a trained guard can understand what to do without relying on informal messages or guesswork.",
+          "A Standard Operating Procedure, or SOP, describes an approved process for carrying out a task consistently. Examples include visitor entry, vehicle checking, contractor access, key control, patrols, lost property, alarm response and incident reporting. Post orders explain the responsibilities at a particular location; an SOP generally explains the steps for a process that may apply across several posts.",
+          "Before inspecting, decide what needs to be checked and why. Use a checklist based on site risks and approved instructions. Plan to inspect every important post, but vary the timing where appropriate so the team maintains alertness throughout the shift. Do not use inspection as a surprise exercise that distracts guards from an emergency or a critical task.",
+          "Check whether each post is occupied by the assigned guard and whether relief has been arranged for breaks. Observe the guard's alertness, uniform, identification, understanding of the post order and readiness to communicate. Ask practical questions about the post's duties rather than testing staff with unrelated trivia.",
+          "Inspect physical security controls. Look at gates, doors, locks, barriers, turnstiles, boundary fencing, lighting, CCTV views, alarm indicators and access-control devices. Check for visible damage, obstruction, unusual openings or signs of tampering. Do not attempt repairs or operate technical systems beyond your training and authority; report defects to the responsible department.",
+          "Review whether access procedures are being followed. Check that visitors, contractors and delivery personnel are verified and authorised according to the site SOP. Confirm that required entries, passes, approvals or escort arrangements are recorded. Protect personal information and do not expose visitor registers or identity documents to people who have no authorised need to see them.",
+          "Check emergency readiness. Confirm that designated exits and escape routes are not blocked, emergency equipment is accessible, assembly-point information is known and alarm or emergency contact instructions are available. Report missing, expired, damaged or inaccessible equipment immediately through the site's escalation process. Never create a false impression that equipment is operational if it has not been tested by an authorised person.",
+          "Examine records for completeness and accuracy. Depending on the site, this may include visitor registers, vehicle logs, key registers, patrol logs, occurrence books, handover notes, material movement records and incident reports. Look for missing time entries, unexplained corrections, blank fields and inconsistent details. Do not alter a record to make it appear compliant; correct errors only through the approved method with a clear audit trail.",
+          "Observe patrol quality and coverage. Confirm that patrols follow the authorised route and frequency, that checkpoints are recorded honestly and that guards know how to report hazards. A tick or digital scan alone does not prove that an area was properly observed. Ask about any inaccessible location or missed patrol and document the reason and corrective action.",
+          "Compare actual practice with the latest approved SOP and post order. Check the document's version or issue date where available. Old copies, handwritten changes or conflicting instructions can cause serious errors. If a procedure is unclear, stop relying on personal interpretation and seek clarification from the authorised manager before issuing a new direction.",
+          "When you find a deficiency, describe it objectively. Record what was observed, the exact location, date and time, the relevant instruction or standard, the risk created and any immediate action taken. Separate facts from opinions. For example, write 'north gate latch did not engage during the check at 14:10' rather than 'gate staff are careless'.",
+          "Prioritise findings by risk. An open emergency exit, failed access barrier or unstaffed critical post may need immediate action and escalation. A faded notice or minor housekeeping issue may be assigned for routine correction. Follow the site's reporting chain, set a responsible owner and a reasonable completion time, and do not close a finding until the corrective action has been verified.",
+          "Communicate inspection results constructively. Explain the required standard, why it matters and what needs to change. Recognise good practice as well as gaps. If a guard needs training, arrange coaching and follow-up rather than merely repeating the criticism. Repeated non-compliance should be documented and handled through the organisation's disciplinary process.",
+          "Keep inspection records secure and useful. A good inspection report identifies the site, shift, inspector, posts checked, observations, risk level, immediate controls, person notified and pending actions. Share it only with authorised recipients. At the next inspection, review open actions so that the same defect is not repeatedly reported without resolution."
+        ],
+        "hi": [
+          "सिक्योरिटी सुपरवाइज़र को यह सुनिश्चित करना होता है कि साइट की सुरक्षा संगठन द्वारा स्वीकृत तरीके से हो रही है। साइट निरीक्षण लोगों, पोस्ट, उपकरणों, प्रवेश बिंदुओं, रिकॉर्ड और कार्यप्रणाली की योजनाबद्ध जांच है। यह केवल गलतियां खोजने के लिए चक्कर लगाना नहीं है। इसका उद्देश्य जोखिम को समय पर पहचानना, मानकों की पुष्टि करना और गार्डों को सुरक्षित तथा एकसमान तरीके से काम करने में सक्षम बनाना है।",
+          "साइट की सुरक्षा योजना और जोखिम आकलन से शुरुआत करें। परिसर का नक्शा, प्रवेश और निकास, प्रतिबंधित क्षेत्र, आपातकालीन रास्ते, संवेदनशील स्थान, काम के घंटे और क्लाइंट की विशेष आवश्यकताएं समझें। जो सुपरवाइज़र साइट को नहीं समझता, वह यह भरोसे से नहीं जांच सकता कि पोस्ट पर सही तैनाती है या निर्देशों का पालन हो रहा है।",
+          "पोस्ट ऑर्डर किसी विशेष सुरक्षा पोस्ट के लिए लिखित निर्देश होते हैं। इनमें पोस्ट का उद्देश्य, स्थान, जिम्मेदारियां, नियमित जांच, रिपोर्टिंग अधिकारी, उपकरण और सामान्य परिस्थितियों में की जाने वाली कार्रवाई बताई जाती है। पोस्ट ऑर्डर इतने स्पष्ट होने चाहिए कि प्रशिक्षित गार्ड अनौपचारिक संदेश या अनुमान पर निर्भर हुए बिना अपना काम समझ सके।",
+          "स्टैंडर्ड ऑपरेटिंग प्रोसीजर यानी SOP किसी काम को एकसमान तरीके से करने की स्वीकृत प्रक्रिया बताता है। उदाहरण के लिए विजिटर प्रवेश, वाहन जांच, ठेकेदार प्रवेश, चाबी नियंत्रण, पेट्रोलिंग, खोई वस्तु, अलार्म प्रतिक्रिया और घटना रिपोर्टिंग। पोस्ट ऑर्डर किसी खास स्थान की जिम्मेदारी बताते हैं, जबकि SOP ऐसी प्रक्रिया के चरण बताता है जो कई पोस्टों पर लागू हो सकती है।",
+          "निरीक्षण से पहले तय करें कि क्या जांचना है और क्यों। साइट के जोखिम और स्वीकृत निर्देशों पर आधारित चेकलिस्ट इस्तेमाल करें। हर महत्वपूर्ण पोस्ट का निरीक्षण करें, लेकिन जरूरत के अनुसार समय में बदलाव रखें ताकि पूरी शिफ्ट में सतर्कता बनी रहे। निरीक्षण को ऐसा अचानक अभ्यास न बनाएं जो गार्ड को आपात स्थिति या महत्वपूर्ण काम से भटका दे।",
+          "जांचें कि हर पोस्ट पर निर्धारित गार्ड मौजूद है और ब्रेक के लिए रिलीफ की व्यवस्था है। गार्ड की सतर्कता, यूनिफॉर्म, पहचान पत्र, पोस्ट ऑर्डर की समझ और संचार की तैयारी देखें। पोस्ट की वास्तविक जिम्मेदारियों पर व्यावहारिक प्रश्न पूछें, असंबंधित सवालों से कर्मचारियों को परेशान न करें।",
+          "भौतिक सुरक्षा व्यवस्था का निरीक्षण करें। गेट, दरवाजे, ताले, बैरियर, टर्नस्टाइल, बाउंड्री फेंसिंग, लाइटिंग, CCTV दृश्य, अलार्म संकेतक और एक्सेस कंट्रोल उपकरण देखें। टूट-फूट, रुकावट, असामान्य खुलापन या छेड़छाड़ के संकेत पहचानें। अपनी ट्रेनिंग और अधिकार से बाहर जाकर मरम्मत या तकनीकी सिस्टम चलाने की कोशिश न करें; खराबी संबंधित विभाग को बताएं।",
+          "जांचें कि प्रवेश प्रक्रिया का पालन हो रहा है या नहीं। विजिटर, ठेकेदार और डिलीवरी कर्मचारियों का सत्यापन तथा अनुमति साइट SOP के अनुसार होनी चाहिए। जरूरी एंट्री, पास, स्वीकृति या एस्कॉर्ट व्यवस्था रिकॉर्ड में है या नहीं, इसकी पुष्टि करें। निजी जानकारी सुरक्षित रखें और विजिटर रजिस्टर या पहचान दस्तावेज ऐसे व्यक्ति को न दिखाएं जिसे अधिकृत जरूरत नहीं है।",
+          "आपातकालीन तैयारी जांचें। निर्धारित निकास और बचाव रास्ते खाली हों, आपातकालीन उपकरण उपलब्ध हों, असेंबली पॉइंट की जानकारी कर्मचारियों को हो और अलार्म या आपातकालीन संपर्क निर्देश उपलब्ध हों। गायब, एक्सपायरी, क्षतिग्रस्त या पहुंच से बाहर उपकरण की सूचना तुरंत साइट की एस्केलेशन प्रक्रिया से दें। अधिकृत व्यक्ति द्वारा जांचे बिना किसी उपकरण को चालू बताकर गलत भरोसा न दें।",
+          "रिकॉर्ड की पूर्णता और सटीकता देखें। साइट के अनुसार इसमें विजिटर रजिस्टर, वाहन लॉग, चाबी रजिस्टर, पेट्रोलिंग लॉग, ऑकरेन्स बुक, हैंडओवर नोट, सामग्री आवागमन रिकॉर्ड और घटना रिपोर्ट शामिल हो सकते हैं। समय की अधूरी एंट्री, बिना कारण काट-छांट, खाली कॉलम और आपस में न मिलने वाले विवरण देखें। रिकॉर्ड को सही दिखाने के लिए बदलें नहीं; गलती केवल स्वीकृत तरीके से और स्पष्ट ऑडिट रिकॉर्ड के साथ सुधारें।",
+          "पेट्रोलिंग की गुणवत्ता और कवरेज देखें। पुष्टि करें कि गार्ड स्वीकृत रास्ते और समय-सारणी के अनुसार गश्त करते हैं, चेकपॉइंट ईमानदारी से दर्ज करते हैं और खतरे की सूचना देना जानते हैं। केवल टिक या डिजिटल स्कैन यह साबित नहीं करता कि क्षेत्र को ठीक से देखा गया। किसी बंद स्थान या छूटी हुई पेट्रोलिंग का कारण पूछें और सुधारात्मक कार्रवाई दर्ज करें।",
+          "वास्तविक कार्यप्रणाली की तुलना नवीनतम स्वीकृत SOP और पोस्ट ऑर्डर से करें। जहां उपलब्ध हो, दस्तावेज का संस्करण या जारी होने की तारीख देखें। पुराने दस्तावेज, हाथ से किए बदलाव या एक-दूसरे से टकराते निर्देश गंभीर गलती करा सकते हैं। प्रक्रिया स्पष्ट न हो तो अपनी ओर से अर्थ निकालने के बजाय अधिकृत मैनेजर से स्पष्टीकरण लें।",
+          "कमी मिलने पर उसे तथ्यात्मक तरीके से लिखें। क्या देखा गया, सही स्थान, तारीख और समय, संबंधित निर्देश या मानक, उससे पैदा हुआ जोखिम और तुरंत की गई कार्रवाई दर्ज करें। तथ्य और राय अलग रखें। उदाहरण के लिए '14:10 बजे जांच के दौरान उत्तर गेट की कुंडी बंद नहीं हुई' लिखें, न कि 'गेट के कर्मचारी लापरवाह हैं'।",
+          "निष्कर्षों को जोखिम के अनुसार प्राथमिकता दें। खुला आपातकालीन निकास, खराब प्रवेश बैरियर या बिना कर्मचारी की महत्वपूर्ण पोस्ट पर तुरंत कार्रवाई और सूचना जरूरी हो सकती है। फीका नोटिस या छोटी सफाई की समस्या सामान्य सुधार के लिए दी जा सकती है। रिपोर्टिंग प्रक्रिया अपनाएं, जिम्मेदार व्यक्ति और उचित समय तय करें तथा सुधार की पुष्टि किए बिना कमी बंद न करें।",
+          "निरीक्षण के परिणाम रचनात्मक तरीके से बताएं। अपेक्षित मानक, उसका महत्व और जरूरी बदलाव समझाएं। अच्छी कार्यप्रणाली की सराहना भी करें। गार्ड को प्रशिक्षण चाहिए तो केवल आलोचना दोहराने के बजाय कोचिंग और दोबारा जांच की व्यवस्था करें। बार-बार नियम न मानने की स्थिति दर्ज करें और संगठन की अनुशासन प्रक्रिया अपनाएं।",
+          "निरीक्षण रिकॉर्ड सुरक्षित और उपयोगी रखें। अच्छी रिपोर्ट में साइट, शिफ्ट, निरीक्षक, जांची गई पोस्ट, निरीक्षण, जोखिम स्तर, तत्काल नियंत्रण, सूचित अधिकारी और लंबित कार्रवाई का विवरण होता है। इसे केवल अधिकृत लोगों के साथ साझा करें। अगले निरीक्षण में पुराने लंबित सुधार देखें ताकि वही कमी बार-बार लिखी जाए लेकिन उसका समाधान न हो, ऐसा न हो।"
+        ]
+      },
+      "keyPoints": {
+        "en": [
+          "Understand the site layout, risk assessment and approved security plan before inspecting.",
+          "Know the difference: post orders define a post's duties; SOPs define approved process steps.",
+          "Use a risk-based checklist and inspect staffing, alertness, equipment and access controls.",
+          "Verify visitor, contractor, patrol, key-control and emergency procedures against current instructions.",
+          "Check records for completeness and accuracy; never falsify or casually alter entries.",
+          "Describe deficiencies with objective facts, location, time, risk and immediate action.",
+          "Prioritise high-risk findings, escalate them and verify corrective action before closure.",
+          "Keep inspection reports secure, review pending actions and coach staff where needed."
+        ],
+        "hi": [
+          "निरीक्षण से पहले साइट का नक्शा, जोखिम आकलन और स्वीकृत सुरक्षा योजना समझें।",
+          "अंतर समझें: पोस्ट ऑर्डर पोस्ट की जिम्मेदारी बताते हैं; SOP प्रक्रिया के स्वीकृत चरण बताता है।",
+          "जोखिम आधारित चेकलिस्ट से स्टाफ, सतर्कता, उपकरण और प्रवेश नियंत्रण जांचें।",
+          "विजिटर, ठेकेदार, पेट्रोलिंग, चाबी नियंत्रण और आपात प्रक्रिया की वर्तमान निर्देशों से पुष्टि करें।",
+          "रिकॉर्ड की पूर्णता और सटीकता जांचें; एंट्री गलत न बनाएं और बिना प्रक्रिया बदलाव न करें।",
+          "कमी को तथ्य, स्थान, समय, जोखिम और तत्काल कार्रवाई सहित दर्ज करें।",
+          "उच्च जोखिम वाली कमियों को प्राथमिकता दें, आगे बताएं और सुधार की पुष्टि के बाद ही बंद करें।",
+          "निरीक्षण रिपोर्ट सुरक्षित रखें, लंबित कार्रवाई देखें और जरूरत पर कर्मचारियों को प्रशिक्षण दें।"
+        ]
+      },
+      "scenario": {
+        "title": {
+          "en": "Inspection Finds a Defective Main-Gate Barrier",
+          "hi": "निरीक्षण में मुख्य गेट का खराब बैरियर मिला"
+        },
+        "text": {
+          "en": "During a routine inspection, the supervisor notices that the main-gate boom barrier does not close fully and vehicles can pass without the expected control. The supervisor records the time and exact condition, informs the control room and authorised manager, and arranges an approved temporary vehicle-check procedure with a guard positioned safely. The supervisor does not attempt an unauthorised electrical repair or leave the gate unattended. The defect is reported to maintenance, the temporary control is explained to the team and recorded, and the supervisor follows up until an authorised person confirms the repair and the normal process can safely resume.",
+          "hi": "नियमित निरीक्षण के दौरान सुपरवाइज़र देखता है कि मुख्य गेट का बूम बैरियर पूरी तरह बंद नहीं हो रहा और वाहन अपेक्षित नियंत्रण के बिना निकल सकते हैं। वह समय और खराबी की सही स्थिति दर्ज करता है, कंट्रोल रूम तथा अधिकृत मैनेजर को सूचना देता है और सुरक्षित स्थान पर गार्ड तैनात करके स्वीकृत अस्थायी वाहन जांच प्रक्रिया शुरू करवाता है। वह बिना अनुमति बिजली की मरम्मत करने या गेट को बिना कर्मचारी छोड़ने की कोशिश नहीं करता। खराबी मेंटेनेंस विभाग को बताई जाती है, अस्थायी नियंत्रण टीम को समझाकर रिकॉर्ड किया जाता है और अधिकृत व्यक्ति द्वारा मरम्मत की पुष्टि होने तक सुपरवाइज़र फॉलो-अप करता है।"
+        }
+      },
+      "summary": {
+        "en": "Site inspection checks whether real practices match the approved security plan, post orders and SOPs. Inspect people, posts, equipment, access controls, emergency readiness and records. Report facts rather than blame, prioritise risk, assign corrective actions and verify completion. Consistent inspection and clear instructions make security operations safer, measurable and more reliable.",
+        "hi": "साइट निरीक्षण में जांचा जाता है कि वास्तविक कामकाज स्वीकृत सुरक्षा योजना, पोस्ट ऑर्डर और SOP के अनुसार है या नहीं। कर्मचारियों, पोस्ट, उपकरण, प्रवेश नियंत्रण, आपात तैयारी और रिकॉर्ड की जांच करें। दोषारोपण के बजाय तथ्य लिखें, जोखिम को प्राथमिकता दें, सुधार की जिम्मेदारी तय करें और पूरा होने की पुष्टि करें। नियमित निरीक्षण और स्पष्ट निर्देश सुरक्षा व्यवस्था को अधिक सुरक्षित, मापने योग्य और भरोसेमंद बनाते हैं।"
+      }
     }
   ]
 }
